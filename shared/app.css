@@ -113,3 +113,7 @@ button.link{background:none;border:0;padding:0;margin:0;color:var(--mut);font:in
 #sres .sd{flex:none;font-size:.78rem;font-weight:700;color:var(--acc)}
 #sres mark{background:none;color:var(--acc);font-weight:800;text-decoration:underline;text-underline-offset:2px}
 #sres li.none{justify-content:center;color:var(--mut);cursor:default;padding:14px}
+
+.drink{margin:18px auto 0;max-width:34rem;text-align:center;font:600 .8rem/1.35 system-ui,sans-serif;color:var(--mut)}
+#mapdrink{padding:4px 10px;background:var(--card);border-bottom:1px solid var(--mut);text-align:center;font:600 .72rem system-ui,sans-serif;color:var(--mut)}
+.cwarn{margin:8px 0 0;font:600 .8rem/1.35 system-ui,sans-serif;color:var(--acc)}
