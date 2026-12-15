@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Termos de uso e localização · Bússola do Bar</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#f4ecdc;--fg:#2a1d12;--mut:#7a6650;--card:#fffaf0;--acc:#c2410c}
+@media (prefers-color-scheme:dark){:root{--bg:#14100c;--fg:#f3e6cf;--mut:#a8957a;--card:#201912;--acc:#f0a531}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 Georgia,"Times New Roman",serif;padding:18px 16px 40px}
+main{max-width:760px;margin:0 auto}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;font-family:system-ui,sans-serif;font-size:.9rem}
+.top a{color:var(--acc);font-weight:600}
+#langs{display:flex;gap:6px}
+#langs button{font:600 .78rem system-ui,sans-serif;padding:5px 12px;border-radius:999px;border:1px solid var(--mut);background:transparent;color:var(--fg);cursor:pointer}
+#langs button[aria-pressed="true"]{background:var(--acc);color:var(--card);border-color:var(--acc)}
+h1{font-size:1.6rem;margin:18px 0 4px}
+h2{font-size:1.1rem;margin:26px 0 6px;color:var(--acc)}
+.meta{color:var(--mut);font:.85rem system-ui,sans-serif}
+.box{background:var(--card);border:1px solid var(--mut);border-radius:14px;padding:12px 16px;margin:14px 0;font-family:system-ui,sans-serif;font-size:.92rem}
+table{border-collapse:collapse;width:100%;font:.88rem/1.4 system-ui,sans-serif;margin:8px 0}
+th,td{border:1px solid var(--mut);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--card)}
+mark{background:#fde68a;color:#2a1d12;padding:0 3px;border-radius:3px}
+ul{padding-left:20px}li{margin-bottom:4px}
+.l{display:none}
+html[data-l="pt"] .pt,html[data-l="en"] .en,html[data-l="es"] .es{display:block}
+html[data-l="pt"] span.pt,html[data-l="en"] span.en,html[data-l="es"] span.es{display:inline}
+</style>
+</head>
+<body>
+<main>
+<div class="top">
+  <a href="index.html" id="back"><span class="l pt">← Voltar ao app</span><span class="l en">← Back to the app</span><span class="l es">← Volver a la app</span></a>
+  <div id="langs" role="group" aria-label="Idioma / Language"><button type="button" data-l="pt">PT</button><button type="button" data-l="en">EN</button><button type="button" data-l="es">ES</button></div>
+</div>
+
+<!-- ============ PORTUGUÊS ============ -->
+<section class="l pt" lang="pt-BR">
+<h1>Termos de uso e de uso da localização</h1>
+<p class="meta">Bússola do Bar · Floripa — versão 1 — vigente desde 14/12/2026</p>
+<div class="box"><b>Resumo:</b> o app usa o <b>GPS e o sensor de direção do seu aparelho</b> só para apontar o bar mais próximo. A sua posição é calculada <b>no seu aparelho</b>: não a enviamos para nenhum servidor nosso nem a guardamos. Você só começa a usar a localização depois de <b>aceitar</b>, e pode <b>revogar</b> quando quiser.</div>
+
+<h2>1. Quem é o responsável</h2>
+<p>Responsável pelo app: <mark>[NOME DO RESPONSÁVEL]</mark>. Contato para dúvidas e pedidos sobre seus dados: <mark>[E-MAIL OU WHATSAPP DE CONTATO]</mark>.</p>
+
+<h2>2. O que é o app</h2>
+<p>A Bússola do Bar mostra uma bússola que aponta, em linha reta, para o bar ou boteco mais próximo de Florianópolis (SC), lista os bares mais próximos e exibe um mapa com os bares cadastrados. É um serviço gratuito e informativo.</p>
+
+<h2>3. Como o app usa a sua localização</h2>
+<p>Ao aceitar, o app pode usar os itens abaixo. Só usamos o que está aqui, e só enquanto a página está aberta.</p>
+<table>
+<tr><th>O que</th><th>Como</th><th>Para quê</th></tr>
+<tr><td>Localização por GPS (API de Geolocalização do navegador)</td><td>Leitura contínua enquanto a página está aberta, com o recurso de alta precisão desligado (o aparelho pode usar Wi-Fi/rede em vez do GPS puro). Aparece o pedido de permissão do navegador.</td><td>Calcular a distância e a direção até cada bar, apontar a bússola, ordenar a lista de bares mais próximos, avisar se você está longe de Florianópolis (mais de 40 km) e abrir a rota.</td></tr>
+<tr><td>Sensor de direção / orientação do aparelho</td><td>Leitura enquanto a página está aberta. No iPhone, o sistema pede uma permissão específica.</td><td>Girar o mostrador para o norte real, para que o ponteiro aponte para o bar certo.</td></tr>
+<tr><td>Escolha manual de bairro</td><td>Você escolhe o bairro numa lista; usamos o ponto médio dos bares daquele bairro. <b>Não usa o GPS.</b></td><td>Mostrar os bares mais próximos sem precisar da sua localização real.</td></tr>
+<tr><td>Ponto azul e círculo de precisão no mapa</td><td>Desenhados no mapa, no seu aparelho.</td><td>Mostrar onde você está em relação aos bares.</td></tr>
+</table>
+<p>Se você não aceitar, o app continua funcionando com a escolha manual de bairro e com o mapa, sem GPS e sem sensor.</p>
+
+<h2>4. Onde a sua posição é processada e guardada</h2>
+<ul>
+<li><b>No seu aparelho.</b> Os cálculos de distância e direção são feitos no próprio navegador. Não há banco de dados nem conta de usuário, e a sua posição <b>não é enviada</b> aos nossos servidores.</li>
+<li><b>Não guardamos histórico de posições.</b> Ao fechar a página, a posição some da memória.</li>
+<li><b>Guardado no seu navegador (localStorage):</b> o registro do seu aceite (versão dos termos, data/hora e idioma) e a sua preferência de idioma. Para apagar, use “Revogar consentimento” no rodapé do app ou limpe os dados do site no navegador.</li>
+<li>Não usamos cookies de publicidade nem ferramentas de análise (analytics).</li>
+</ul>
+
+<h2>5. Terceiros que recebem dados técnicos</h2>
+<p>Para o app funcionar, o seu navegador se comunica com serviços de terceiros, que recebem dados técnicos como o <b>endereço IP</b> e o tipo de aparelho/navegador, conforme as políticas deles. Nós não controlamos esses serviços.</p>
+<table>
+<tr><th>Serviço</th><th>Quando</th><th>O que recebe</th></tr>
+<tr><td>Hospedagem do site (Vercel)</td><td>Ao abrir o app</td><td>IP, navegador e páginas/arquivos pedidos (registros técnicos padrão). <b>Não recebe a sua posição.</b></td></tr>
+<tr><td>Imagens do mapa: Esri (ArcGIS), OpenStreetMap France e OpenStreetMap</td><td>Ao abrir o mapa</td><td>IP e as coordenadas das “peças” de mapa pedidas, que revelam a <b>área aproximada</b> que você está vendo. Se o mapa está centralizado em você, essa área pode indicar sua localização aproximada. Não enviamos a sua posição exata.</td></tr>
+<tr><td>Bibliotecas do mapa (Leaflet) via cdnjs / Cloudflare</td><td>Ao abrir o mapa</td><td>IP e navegador.</td></tr>
+<tr><td>Google Maps</td><td>Só se você tocar em “Como chegar” ou “Ver no Google”</td><td>O link leva <b>apenas o destino</b> (o bar). O Google Maps abre em outra aba e pode pedir a sua localização segundo os termos do próprio Google.</td></tr>
+<tr><td>WhatsApp (Meta)</td><td>Só se você usar “Seu bar não está aqui? Contate-me”</td><td>O texto da mensagem com o nome do bar que você digitou. Ao enviar, o WhatsApp recebe o seu número. <b>Não enviamos a sua localização.</b></td></tr>
+</table>
+
+<h2>6. Dados dos bares</h2>
+<p>Nomes, endereços, coordenadas, notas, faixas de preço e trechos de avaliações foram coletados do Google Maps (Google Places) em 14/12/2026. Os comentários são opiniões de terceiros, reduzidos a trechos e traduzidos automaticamente para português, inglês e espanhol, e podem conter imprecisões. Os dados podem estar desatualizados: bares mudam de endereço, preço, horário ou fecham. Este app não é afiliado ao Google. Para incluir ou corrigir um bar, use o botão de contato.</p>
+
+<h2>7. Uso responsável</h2>
+<ul>
+<li><b>Maiores de 18 anos.</b> O app trata de bares e bebidas alcoólicas e é destinado a pessoas com 18 anos ou mais.</li>
+<li>A bússola aponta em <b>linha reta</b> e não considera ruas, mar, morros ou propriedades privadas. Siga a sinalização e a rota do mapa.</li>
+<li>Não use o celular enquanto dirige. <b>Se beber, não dirija.</b> Beba com moderação.</li>
+<li>A precisão do GPS e do sensor varia conforme o aparelho, o clima e o local (ambientes fechados e ímãs próximos atrapalham a bússola). O app é oferecido “como está”, sem garantia de precisão ou disponibilidade.</li>
+</ul>
+
+<h2>8. Seus direitos e como revogar o consentimento</h2>
+<p>Pela Lei Geral de Proteção de Dados (LGPD, Lei 13.709/2018), você pode, a qualquer momento: confirmar se tratamos dados seus, pedir acesso, correção ou eliminação, e <b>revogar o consentimento</b>.</p>
+<ul>
+<li><b>No app:</b> toque em “Revogar consentimento” no rodapé. O app para de ler o GPS e o sensor e apaga o seu aceite guardado.</li>
+<li><b>No aparelho:</b> desative a permissão de Localização e de Movimento/Orientação para este site nas configurações do navegador ou do sistema.</li>
+<li><b>Pedidos:</b> fale com o responsável pelo contato da seção 1.</li>
+</ul>
+<p>A revogação não afeta o que já foi feito enquanto o consentimento estava válido.</p>
+
+<h2>9. Mudanças e lei aplicável</h2>
+<p>Se estes termos mudarem de forma relevante, o app pedirá um novo aceite. Aplica-se a lei brasileira; fica eleito o foro da Comarca de Florianópolis/SC, ressalvados os direitos do consumidor.</p>
+</section>
+
+<!-- ============ ENGLISH ============ -->
+<section class="l en" lang="en">
+<h1>Terms of use and location use</h1>
+<p class="meta">Bar Compass · Floripa — version 1 — effective 12/14/2026</p>
+<div class="box"><b>Summary:</b> the app uses your <b>device’s GPS and direction sensor</b> only to point to the nearest bar. Your position is computed <b>on your device</b>: we do not send it to any server of ours or store it. Location use starts only after you <b>accept</b>, and you can <b>withdraw</b> consent at any time.</div>
+
+<h2>1. Who is responsible</h2>
+<p>Responsible for the app: <mark>[NAME OF RESPONSIBLE PERSON]</mark>. Contact for questions and requests about your data: <mark>[EMAIL OR WHATSAPP CONTACT]</mark>.</p>
+
+<h2>2. What the app is</h2>
+<p>Bar Compass shows a compass that points, in a straight line, to the nearest bar or boteco in Florianópolis (SC, Brazil), lists the nearest bars and shows a map of the bars on file. It is a free, informational service.</p>
+
+<h2>3. How the app uses your location</h2>
+<p>If you accept, the app may use the items below. We use only what is listed here, and only while the page is open.</p>
+<table>
+<tr><th>What</th><th>How</th><th>What for</th></tr>
+<tr><td>GPS location (the browser’s Geolocation API)</td><td>Continuous reading while the page is open, with the high-accuracy option off (your device may use Wi-Fi/network instead of pure GPS). Your browser shows its own permission prompt.</td><td>To compute distance and direction to each bar, point the compass, sort the list of nearest bars, warn you if you are far from Florianópolis (over 40 km) and open the route.</td></tr>
+<tr><td>Direction / orientation sensor</td><td>Read while the page is open. On iPhone the system asks for a specific permission.</td><td>To turn the dial to true north so the needle points to the right bar.</td></tr>
+<tr><td>Manual neighborhood choice</td><td>You pick a neighborhood from a list; we use the midpoint of that neighborhood’s bars. <b>It does not use GPS.</b></td><td>To show the nearest bars without needing your real location.</td></tr>
+<tr><td>Blue dot and accuracy circle on the map</td><td>Drawn on the map, on your device.</td><td>To show where you are relative to the bars.</td></tr>
+</table>
+<p>If you do not accept, the app still works with manual neighborhood choice and the map, without GPS or the sensor.</p>
+
+<h2>4. Where your position is processed and stored</h2>
+<ul>
+<li><b>On your device.</b> Distance and direction are computed in your browser. There is no database or user account, and your position is <b>not sent</b> to our servers.</li>
+<li><b>We keep no location history.</b> When you close the page, the position leaves memory.</li>
+<li><b>Stored in your browser (localStorage):</b> the record of your acceptance (terms version, date/time and language) and your language preference. To delete it, use “Withdraw consent” in the app footer or clear the site data in your browser.</li>
+<li>We use no advertising cookies and no analytics tools.</li>
+</ul>
+
+<h2>5. Third parties that receive technical data</h2>
+<p>For the app to work, your browser talks to third-party services, which receive technical data such as your <b>IP address</b> and device/browser type, under their own policies. We do not control those services.</p>
+<table>
+<tr><th>Service</th><th>When</th><th>What it receives</th></tr>
+<tr><td>Site hosting (Vercel)</td><td>When you open the app</td><td>IP, browser and the pages/files requested (standard technical logs). <b>It does not receive your position.</b></td></tr>
+<tr><td>Map images: Esri (ArcGIS), OpenStreetMap France and OpenStreetMap</td><td>When you open the map</td><td>IP and the coordinates of the map “tiles” requested, which reveal the <b>approximate area</b> you are viewing. If the map is centered on you, that area can indicate your approximate location. We do not send your exact position.</td></tr>
+<tr><td>Map libraries (Leaflet) via cdnjs / Cloudflare</td><td>When you open the map</td><td>IP and browser.</td></tr>
+<tr><td>Google Maps</td><td>Only if you tap “Directions” or “See on Google”</td><td>The link carries <b>only the destination</b> (the bar). Google Maps opens in another tab and may ask for your location under Google’s own terms.</td></tr>
+<tr><td>WhatsApp (Meta)</td><td>Only if you use “Your bar is not here? Contact me”</td><td>The message text with the bar name you typed. When you send it, WhatsApp receives your number. <b>We do not send your location.</b></td></tr>
+</table>
+
+<h2>6. Bar data</h2>
+<p>Names, addresses, coordinates, ratings, price ranges and review excerpts were collected from Google Maps (Google Places) on 12/14/2026. Comments are third-party opinions, shortened to excerpts and machine-translated into Portuguese, English and Spanish, and may contain inaccuracies. Data may be out of date: bars change address, prices, hours or close. This app is not affiliated with Google. To add or correct a bar, use the contact button.</p>
+
+<h2>7. Responsible use</h2>
+<ul>
+<li><b>18 and over.</b> The app is about bars and alcoholic drinks and is intended for people aged 18 or older.</li>
+<li>The compass points in a <b>straight line</b> and ignores streets, sea, hills and private property. Follow signs and the map route.</li>
+<li>Do not use your phone while driving. <b>If you drink, don’t drive.</b> Drink in moderation.</li>
+<li>GPS and sensor accuracy vary with the device, weather and place (indoors and nearby magnets disturb the compass). The app is provided “as is”, with no guarantee of accuracy or availability.</li>
+</ul>
+
+<h2>8. Your rights and how to withdraw consent</h2>
+<p>Under Brazil’s General Data Protection Law (LGPD, Law 13,709/2018), you may at any time: confirm whether we process your data, request access, correction or deletion, and <b>withdraw consent</b>.</p>
+<ul>
+<li><b>In the app:</b> tap “Withdraw consent” in the footer. The app stops reading GPS and the sensor and deletes your stored acceptance.</li>
+<li><b>On your device:</b> turn off the Location and Motion/Orientation permissions for this site in your browser or system settings.</li>
+<li><b>Requests:</b> contact the responsible person using the details in section 1.</li>
+</ul>
+<p>Withdrawal does not affect what was done while consent was valid.</p>
+
+<h2>9. Changes and governing law</h2>
+<p>If these terms change in a relevant way, the app will ask for acceptance again. Brazilian law applies; the courts of Florianópolis/SC are chosen as venue, without prejudice to consumer rights.</p>
+</section>
+
+<!-- ============ ESPAÑOL ============ -->
+<section class="l es" lang="es">
+<h1>Términos de uso y de uso de la ubicación</h1>
+<p class="meta">Brújula del Bar · Floripa — versión 1 — vigente desde 14/12/2026</p>
+<div class="box"><b>Resumen:</b> la app usa el <b>GPS y el sensor de dirección de tu dispositivo</b> solo para apuntar al bar más cercano. Tu posición se calcula <b>en tu dispositivo</b>: no la enviamos a ningún servidor nuestro ni la guardamos. Solo empiezas a usar la ubicación después de <b>aceptar</b>, y puedes <b>revocar</b> cuando quieras.</div>
+
+<h2>1. Quién es el responsable</h2>
+<p>Responsable de la app: <mark>[NOMBRE DEL RESPONSABLE]</mark>. Contacto para dudas y solicitudes sobre tus datos: <mark>[CORREO O WHATSAPP DE CONTACTO]</mark>.</p>
+
+<h2>2. Qué es la app</h2>
+<p>La Brújula del Bar muestra una brújula que apunta, en línea recta, al bar o boteco más cercano de Florianópolis (SC, Brasil), lista los bares más cercanos y muestra un mapa con los bares registrados. Es un servicio gratuito e informativo.</p>
+
+<h2>3. Cómo usa la app tu ubicación</h2>
+<p>Si aceptas, la app puede usar lo siguiente. Solo usamos lo que está aquí, y solo mientras la página está abierta.</p>
+<table>
+<tr><th>Qué</th><th>Cómo</th><th>Para qué</th></tr>
+<tr><td>Ubicación por GPS (API de Geolocalización del navegador)</td><td>Lectura continua mientras la página está abierta, con la alta precisión desactivada (el dispositivo puede usar Wi-Fi/red en vez de GPS puro). Tu navegador muestra su propia solicitud de permiso.</td><td>Calcular la distancia y la dirección a cada bar, apuntar la brújula, ordenar la lista de bares más cercanos, avisar si estás lejos de Florianópolis (más de 40 km) y abrir la ruta.</td></tr>
+<tr><td>Sensor de dirección / orientación del dispositivo</td><td>Lectura mientras la página está abierta. En iPhone el sistema pide un permiso específico.</td><td>Girar el cuadrante hacia el norte real para que la aguja apunte al bar correcto.</td></tr>
+<tr><td>Elección manual de barrio</td><td>Eliges un barrio de una lista; usamos el punto medio de los bares de ese barrio. <b>No usa el GPS.</b></td><td>Mostrar los bares más cercanos sin necesitar tu ubicación real.</td></tr>
+<tr><td>Punto azul y círculo de precisión en el mapa</td><td>Dibujados en el mapa, en tu dispositivo.</td><td>Mostrar dónde estás respecto a los bares.</td></tr>
+</table>
+<p>Si no aceptas, la app sigue funcionando con la elección manual de barrio y con el mapa, sin GPS y sin sensor.</p>
+
+<h2>4. Dónde se procesa y se guarda tu posición</h2>
+<ul>
+<li><b>En tu dispositivo.</b> Los cálculos de distancia y dirección se hacen en tu navegador. No hay base de datos ni cuenta de usuario, y tu posición <b>no se envía</b> a nuestros servidores.</li>
+<li><b>No guardamos historial de posiciones.</b> Al cerrar la página, la posición desaparece de la memoria.</li>
+<li><b>Guardado en tu navegador (localStorage):</b> el registro de tu aceptación (versión de los términos, fecha/hora e idioma) y tu preferencia de idioma. Para borrarlo, usa “Revocar consentimiento” en el pie de la app o borra los datos del sitio en el navegador.</li>
+<li>No usamos cookies de publicidad ni herramientas de analítica.</li>
+</ul>
+
+<h2>5. Terceros que reciben datos técnicos</h2>
+<p>Para que la app funcione, tu navegador se comunica con servicios de terceros, que reciben datos técnicos como tu <b>dirección IP</b> y el tipo de dispositivo/navegador, según sus propias políticas. No controlamos esos servicios.</p>
+<table>
+<tr><th>Servicio</th><th>Cuándo</th><th>Qué recibe</th></tr>
+<tr><td>Alojamiento del sitio (Vercel)</td><td>Al abrir la app</td><td>IP, navegador y páginas/archivos solicitados (registros técnicos estándar). <b>No recibe tu posición.</b></td></tr>
+<tr><td>Imágenes del mapa: Esri (ArcGIS), OpenStreetMap France y OpenStreetMap</td><td>Al abrir el mapa</td><td>IP y las coordenadas de las “teselas” de mapa solicitadas, que revelan el <b>área aproximada</b> que estás viendo. Si el mapa está centrado en ti, esa área puede indicar tu ubicación aproximada. No enviamos tu posición exacta.</td></tr>
+<tr><td>Bibliotecas del mapa (Leaflet) vía cdnjs / Cloudflare</td><td>Al abrir el mapa</td><td>IP y navegador.</td></tr>
+<tr><td>Google Maps</td><td>Solo si tocas “Cómo llegar” o “Ver en Google”</td><td>El enlace lleva <b>solo el destino</b> (el bar). Google Maps se abre en otra pestaña y puede pedir tu ubicación según los términos del propio Google.</td></tr>
+<tr><td>WhatsApp (Meta)</td><td>Solo si usas “¿Tu bar no está aquí? Contáctame”</td><td>El texto del mensaje con el nombre del bar que escribiste. Al enviarlo, WhatsApp recibe tu número. <b>No enviamos tu ubicación.</b></td></tr>
+</table>
+
+<h2>6. Datos de los bares</h2>
+<p>Nombres, direcciones, coordenadas, notas, rangos de precio y fragmentos de reseñas se recopilaron de Google Maps (Google Places) el 14/12/2026. Los comentarios son opiniones de terceros, reducidos a fragmentos y traducidos automáticamente al portugués, inglés y español, y pueden contener imprecisiones. Los datos pueden estar desactualizados: los bares cambian de dirección, precios, horarios o cierran. Esta app no está afiliada a Google. Para añadir o corregir un bar, usa el botón de contacto.</p>
+
+<h2>7. Uso responsable</h2>
+<ul>
+<li><b>Mayores de 18 años.</b> La app trata de bares y bebidas alcohólicas y está destinada a personas de 18 años o más.</li>
+<li>La brújula apunta en <b>línea recta</b> e ignora calles, mar, cerros o propiedad privada. Sigue la señalización y la ruta del mapa.</li>
+<li>No uses el celular mientras conduces. <b>Si bebes, no conduzcas.</b> Bebe con moderación.</li>
+<li>La precisión del GPS y del sensor varía según el dispositivo, el clima y el lugar (en interiores y cerca de imanes la brújula falla). La app se ofrece “tal cual”, sin garantía de precisión ni disponibilidad.</li>
+</ul>
+
+<h2>8. Tus derechos y cómo revocar el consentimiento</h2>
+<p>Según la Ley General de Protección de Datos de Brasil (LGPD, Ley 13.709/2018), puedes en cualquier momento: confirmar si tratamos tus datos, solicitar acceso, corrección o eliminación, y <b>revocar el consentimiento</b>.</p>
+<ul>
+<li><b>En la app:</b> toca “Revocar consentimiento” en el pie de página. La app deja de leer el GPS y el sensor y borra tu aceptación guardada.</li>
+<li><b>En el dispositivo:</b> desactiva los permisos de Ubicación y de Movimiento/Orientación para este sitio en la configuración del navegador o del sistema.</li>
+<li><b>Solicitudes:</b> contacta al responsable con los datos de la sección 1.</li>
+</ul>
+<p>La revocación no afecta lo realizado mientras el consentimiento era válido.</p>
+
+<h2>9. Cambios y ley aplicable</h2>
+<p>Si estos términos cambian de forma relevante, la app pedirá una nueva aceptación. Se aplica la ley brasileña; se elige el foro de la Comarca de Florianópolis/SC, sin perjuicio de los derechos del consumidor.</p>
+</section>
+</main>
+<script>
+(function(){
+  var L=["pt","en","es"],mem=null;
+  function get(){try{return localStorage.getItem("bdb_lang")}catch(e){return mem}}
+  function set(v){mem=v;try{localStorage.setItem("bdb_lang",v)}catch(e){}}
+  var q=(location.search.match(/[?&]lang=(pt|en|es)\b/)||[])[1],s=get(),n=String(navigator.language||"pt").slice(0,2).toLowerCase();
+  var cur=q||(L.indexOf(s)>=0?s:(L.indexOf(n)>=0?n:"pt"));
+  var titles={pt:"Termos de uso e localização · Bússola do Bar",en:"Terms of use and location · Bar Compass",es:"Términos de uso y ubicación · Brújula del Bar"};
+  function apply(l){
+    cur=l;var h=document.documentElement;h.setAttribute("data-l",l);h.lang={pt:"pt-BR",en:"en",es:"es"}[l];document.title=titles[l];
+    [].forEach.call(document.querySelectorAll("#langs button"),function(b){b.setAttribute("aria-pressed",b.getAttribute("data-l")===l?"true":"false")});
+    document.getElementById("back").href="index.html?lang="+l;
+  }
+  [].forEach.call(document.querySelectorAll("#langs button"),function(b){b.addEventListener("click",function(){set(b.getAttribute("data-l"));apply(b.getAttribute("data-l"))})});
+  apply(cur);
+})();
+</script>
+</body>
+</html>
