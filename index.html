@@ -330,10 +330,10 @@ function popupHTML(b){
 // Servidores de mapa, em ordem. Se um bloquear ou falhar, o app passa sozinho para o próximo.
 // (O OpenStreetMap.org bloqueia pedidos sem "Referer", por exemplo quando o HTML é aberto como arquivo.)
 var OSM='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
-function dark(){var t=document.documentElement.getAttribute("data-theme");return t?t==="dark":!!(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)}
+// Obs.: CARTO passou a exigir chave de API (devolve imagens com marca d'água), por isso saiu da lista.
 var TILES=[
-  {url:"https://{s}.basemaps.cartocdn.com/"+(dark()?"dark_all":"rastertiles/voyager")+"/{z}/{x}/{y}{r}.png",opt:{subdomains:"abcd",maxZoom:20,attribution:OSM+' &copy; <a href="https://carto.com/attributions">CARTO</a>'}},
-  {url:"https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",opt:{maxZoom:19,attribution:"Tiles &copy; Esri"}},
+  {url:"https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",opt:{maxZoom:19,attribution:'Tiles &copy; <a href="https://www.esri.com">Esri</a> — Esri, HERE, Garmin, OpenStreetMap'}},
+  {url:"https://{s}.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png",opt:{subdomains:"abc",maxZoom:19,attribution:OSM+' · HOT / OSM France'}},
   {url:"https://tile.openstreetmap.org/{z}/{x}/{y}.png",opt:{maxZoom:19,referrerPolicy:"strict-origin-when-cross-origin",attribution:OSM}}
 ];
 var tileLayer=null;
