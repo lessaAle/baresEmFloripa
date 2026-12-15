@@ -12,9 +12,10 @@ shared/app.css        estilos (compartilhado)
 florianopolis/        index.html + city.js (configuração) + bares.json
 palhoca/              index.html + city.js (configuração) + bares.json
 saojose/              index.html + city.js (configuração) + bares.json
+jaraguadosul/         index.html + city.js (configuração) + bares.json
 ```
 
-URLs no Vercel: `/florianopolis/`, `/palhoca/` e `/saojose/`.
+URLs no Vercel: `/florianopolis/`, `/palhoca/`, `/saojose/` e `/jaraguadosul/`.
 
 ### Adicionar uma cidade
 1. Copie a pasta `palhoca/` com o nome da nova cidade.

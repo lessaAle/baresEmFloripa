@@ -1,0 +1,694 @@
+{
+ "fonte": "Google Maps (Places)",
+ "coletado_em": "2026-12-15",
+ "cidade": "Jaraguá do Sul",
+ "idiomas": [
+  "pt",
+  "en",
+  "es"
+ ],
+ "escala_preco": "1 = barato … 4 = muito caro; null = o Google não informa",
+ "nota_traducao": "Comentários do Google reduzidos a trechos e traduzidos para pt/en/es (tradução assistida; pode conter imprecisões).",
+ "bares": [
+  {
+   "id": 1,
+   "nome": "Meu Boteco",
+   "bairro": "Centro",
+   "lat": -26.48717,
+   "lng": -49.081,
+   "nota": 4.7,
+   "avaliacoes": 476,
+   "preco": 2,
+   "endereco": "R. Reinoldo Rau, 366 - Centro, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJV-OfkQKV3pQRxbAF6rCtWqQ",
+   "comentarios": [
+    {
+     "pt": "Sensacional! Dono simpático, atendimento nota 10, cerveja gelada, ambiente descontraído e som bom.",
+     "en": "Fantastic! Friendly owner, 10/10 service, ice-cold beer, a relaxed place and good music.",
+     "es": "¡Sensacional! Dueño simpático, atención de diez, cerveza helada, ambiente relajado y buena música."
+    },
+    {
+     "pt": "Bar simples com ótimo clima para relaxar com amigos.",
+     "en": "A simple bar with a great vibe to chill with friends.",
+     "es": "Bar sencillo con un gran ambiente para relajar con amigos."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 2,
+   "nome": "Stannis Pub",
+   "bairro": "Centro",
+   "lat": -26.48236,
+   "lng": -49.08283,
+   "nota": 4.8,
+   "avaliacoes": 2442,
+   "preco": 2,
+   "endereco": "Av. Mal. Deodoro da Fonseca, 104U - Centro, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJQ27dNP6U3pQRMId3BtgbnAM",
+   "comentarios": [
+    {
+     "pt": "Pub imperdível, com cerveja própria premiada. Recomendo o kit degustação com vários rótulos em copos pequenos.",
+     "en": "A must-visit pub with its own award-winning beer. The tasting set with several labels in small glasses is a great idea.",
+     "es": "Pub imperdible, con cerveza propia premiada. Recomiendo el set de degustación con varias etiquetas en vasos pequeños."
+    },
+    {
+     "pt": "Música ao vivo ótima, karaokê em algumas noites, comida e hambúrgueres muito bons.",
+     "en": "Fantastic live music, karaoke on some nights, and very good food and burgers.",
+     "es": "Música en vivo fantástica, karaoke algunas noches, y comida y hamburguesas muy buenas."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 3,
+   "nome": "Bem Bacana Pub",
+   "bairro": "Vila Baependi",
+   "lat": -26.48094,
+   "lng": -49.07976,
+   "nota": 4.4,
+   "avaliacoes": 210,
+   "preco": 2,
+   "endereco": "R. Max Wilhelm, 60 - Vila Baependi, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJSaZEe-6V3pQRavYjnp7Ojls",
+   "comentarios": [
+    {
+     "pt": "Ambiente lindo e agradável, com vista para o rio, atendimento excepcional e comida espetacular.",
+     "en": "A beautiful, pleasant place with a river view, exceptional service and spectacular food.",
+     "es": "Ambiente lindo y agradable, con vista al río, atención excepcional y comida espectacular."
+    },
+    {
+     "pt": "Música boa, ótima variedade de comidas e bebidas. Não deixe de pedir o bolinho de linguiça.",
+     "en": "Good music and a great variety of food and drinks. Don't miss the sausage fritters.",
+     "es": "Buena música y gran variedad de comidas y bebidas. No te pierdas el bolinho de linguiça."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 4,
+   "nome": "Sinners Pub",
+   "bairro": "Centro",
+   "lat": -26.49204,
+   "lng": -49.0824,
+   "nota": 4.6,
+   "avaliacoes": 422,
+   "preco": 2,
+   "endereco": "R. Leopoldo Mahnke, 76 - Centro, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJNZR23TGV3pQRtmh9TwfENaw",
+   "comentarios": [
+    {
+     "pt": "Pub excelente, com ótima cerveja e drinks.",
+     "en": "Excellent pub with great beer and drinks.",
+     "es": "Pub excelente, con muy buena cerveza y tragos."
+    },
+    {
+     "pt": "Bar incrível, passei uma noite ótima.",
+     "en": "Awesome bar, I had a great time.",
+     "es": "Bar genial, pasé una gran noche."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 5,
+   "nome": "Vibar",
+   "bairro": "Centro",
+   "lat": -26.48411,
+   "lng": -49.08173,
+   "nota": 4.8,
+   "avaliacoes": 141,
+   "preco": 2,
+   "endereco": "R. Carlos Hafermann, 6 - Centro, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJ-6EaPFeV3pQR3b94or0JoTg",
+   "comentarios": [
+    {
+     "pt": "Espaço lindo, iluminação aconchegante e bebidas bonitas, com opções para todos os gostos. Bartenders simpáticos.",
+     "en": "A lovely space with cozy lighting and beautiful drinks for every taste. Friendly bartenders.",
+     "es": "Espacio lindo, iluminación acogedora y tragos hermosos para todos los gustos. Bármanes simpáticos."
+    },
+    {
+     "pt": "Melhor whisky sour da região e ótimo atendimento. Poderia ter mais banquetas.",
+     "en": "The best whisky sour in the region and great service. It could use more stools.",
+     "es": "El mejor whisky sour de la región y gran atención. Podría tener más taburetes."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 6,
+   "nome": "The Nens Bar",
+   "bairro": "Centro",
+   "lat": -26.47829,
+   "lng": -49.08785,
+   "nota": 4.6,
+   "avaliacoes": 723,
+   "preco": 1,
+   "endereco": "R. Felipe Schmidt, 79 - Centro, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJCygYklaU3pQRcyorpy9fSLc",
+   "comentarios": [
+    {
+     "pt": "Top",
+     "en": "Great",
+     "es": "Genial"
+    },
+    {
+     "pt": "Show!",
+     "en": "Awesome!",
+     "es": "¡Genial!"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 7,
+   "nome": "Choperia Arweg",
+   "bairro": "Vila Lalau",
+   "lat": -26.47641,
+   "lng": -49.05743,
+   "nota": 4.7,
+   "avaliacoes": 157,
+   "preco": 2,
+   "endereco": "Av. Pref. Waldemar Grubba, 2633 - Vila Lalau, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJW296LYuV3pQRG-NyDuozqbE",
+   "comentarios": [
+    {
+     "pt": "Ambiente bem decorado, ótimo atendimento, cardápio variado e drinks bonitos. Bom para estar com amigos e família.",
+     "en": "A well-decorated place with great service, a varied menu and lovely drinks. Good for friends and family.",
+     "es": "Ambiente bien decorado, gran atención, menú variado y tragos hermosos. Bueno para ir con amigos y familia."
+    },
+    {
+     "pt": "Há relatos de demora e desorganização nos dias cheios.",
+     "en": "Some reviews mention delays and disorganization on busy days.",
+     "es": "Hay reseñas que mencionan demoras y desorganización en los días de mucho movimiento."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 8,
+   "nome": "Rocha's Bar",
+   "bairro": "Vila Lalau",
+   "lat": -26.48445,
+   "lng": -49.05923,
+   "nota": 4.1,
+   "avaliacoes": 11,
+   "preco": 1,
+   "endereco": "R. Ernesto Lessman, 446 - Vila Lalau, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJcWjUBceV3pQRc3w3h-2t0BA",
+   "comentarios": [
+    {
+     "pt": "Ótimo atendimento, cerveja bem gelada e música da hora.",
+     "en": "Great service, very cold beer and fun music.",
+     "es": "Excelente atención, cerveza bien helada y buena música."
+    },
+    {
+     "pt": "Buteco com cancha de bocha, bom para quem gosta.",
+     "en": "A buteco with a bocce court, good if you like that.",
+     "es": "Buteco con cancha de bochas, bueno para quien le gusta."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 9,
+   "nome": "Boteco do Pré",
+   "bairro": "Vila Lalau",
+   "lat": -26.48575,
+   "lng": -49.05684,
+   "nota": 5.0,
+   "avaliacoes": 3,
+   "preco": null,
+   "endereco": "R. Carlos Eggert, 650 - Vila Lalau, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJKRqqMuGV3pQRHYZo_BUMy5c",
+   "comentarios": [
+    {
+     "pt": "Melhor buteco de Jaraguá do Sul.",
+     "en": "The best buteco in Jaraguá do Sul.",
+     "es": "El mejor buteco de Jaraguá do Sul."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 10,
+   "nome": "Karsten Bier Platz",
+   "bairro": "Chico de Paulo",
+   "lat": -26.47808,
+   "lng": -49.10163,
+   "nota": 4.8,
+   "avaliacoes": 272,
+   "preco": 3,
+   "endereco": "Rod. Pref. Engelbert Oechsler, 460 - Chico de Paulo, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJJVPI6p2V3pQR_l53yf2VQjE",
+   "comentarios": [
+    {
+     "pt": "Ambiente agradável e aconchegante, ótimos hambúrgueres e petiscos, e cardápio de chopp variado e gelado.",
+     "en": "A pleasant, cozy place with great burgers and snacks, and a varied, cold draft menu.",
+     "es": "Ambiente agradable y acogedor, excelentes hamburguesas y picadas, y carta de chopp variada y helada."
+    },
+    {
+     "pt": "Atendentes atenciosos e ágeis, com show ao vivo. Em dias lotados pode haver demora.",
+     "en": "Attentive, quick staff and live shows. On packed nights there can be delays.",
+     "es": "Personal atento y ágil, con shows en vivo. En noches llenas puede haber demoras."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 11,
+   "nome": "Wissen Malte & Lúpulo",
+   "bairro": "Centro",
+   "lat": -26.49164,
+   "lng": -49.08379,
+   "nota": 4.9,
+   "avaliacoes": 131,
+   "preco": 2,
+   "endereco": "Av. Mal. Deodoro da Fonseca, 1188, Sl 106 - Centro, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJGeNOE0WV3pQRVd2xPs2UwUE",
+   "comentarios": [
+    {
+     "pt": "Ótimas cervejas especiais em sistema de autosserviço, que permite provar a quantidade desejada. Perfeito para descobrir cervejas novas.",
+     "en": "Great specialty beers on self-service taps, so you can taste as much as you want. Perfect for discovering new beers.",
+     "es": "Excelentes cervezas especiales en autoservicio, para probar la cantidad que quieras. Perfecto para descubrir cervezas nuevas."
+    },
+    {
+     "pt": "Lugar bonito e moderno, com 10 torneiras e telas com informações de cada cerveja.",
+     "en": "A beautiful, modern place with 10 taps and screens with info on each beer.",
+     "es": "Lugar bonito y moderno, con 10 grifos y pantallas con información de cada cerveza."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 12,
+   "nome": "Praça KS",
+   "bairro": "Barra do Rio Cerro",
+   "lat": -26.51378,
+   "lng": -49.12354,
+   "nota": 4.5,
+   "avaliacoes": 136,
+   "preco": 2,
+   "endereco": "R. Maria Hruschka Rubini, 22 - Barra do Rio Cerro, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJI32SvrqT3pQReL3oVt1GS4A",
+   "comentarios": [
+    {
+     "pt": "Ambiente legal, caipirinha top, lanches gostosos e maionese caseira. Bom para happy hour.",
+     "en": "A nice place, great caipirinha, tasty snacks and homemade mayo. Good for happy hour.",
+     "es": "Lindo ambiente, caipirinha top, ricos snacks y mayonesa casera. Bueno para happy hour."
+    },
+    {
+     "pt": "Porções generosas, estrutura aconchegante e amplo estacionamento. A música poderia ser mais baixa.",
+     "en": "Generous portions, a cozy setting and plenty of parking. The music could be quieter.",
+     "es": "Porciones generosas, estructura acogedora y amplio estacionamiento. La música podría estar más baja."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 13,
+   "nome": "Bar do Frico",
+   "bairro": "Barra do Rio Cerro",
+   "lat": -26.50603,
+   "lng": -49.13738,
+   "nota": 4.5,
+   "avaliacoes": 20,
+   "preco": null,
+   "endereco": "R. Bertha Weege, 494 - Barra do Rio Cerro, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJDVaUKnKT3pQRwxdu6xwB3YE",
+   "comentarios": [
+    {
+     "pt": "Ambiente bom e aconchegante, lanches maravilhosos.",
+     "en": "A good, cozy place with wonderful snacks.",
+     "es": "Ambiente bueno y acogedor, snacks maravillosos."
+    },
+    {
+     "pt": "Chopp Maestro geladinho e ambiente agradável de frequentar.",
+     "en": "Cold Maestro draft and a pleasant place to hang out.",
+     "es": "Chopp Maestro helado y ambiente agradable para ir."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 14,
+   "nome": "Bar Irisolde",
+   "bairro": "Barra do Rio Cerro",
+   "lat": -26.51716,
+   "lng": -49.13136,
+   "nota": 4.6,
+   "avaliacoes": 16,
+   "preco": null,
+   "endereco": "R. Pastor Albert Schneider, 742 - Barra do Rio Cerro, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJ_6c7R12T3pQRbI6gsdKGRUU",
+   "comentarios": [
+    {
+     "pt": "Ótimo lugar para tomar uma cerveja, jogar sinuca e saborear um bolinho de carne.",
+     "en": "A great place for a beer, a game of pool and a meat fritter.",
+     "es": "Excelente lugar para tomar una cerveza, jugar al billar y probar un bolinho de carne."
+    },
+    {
+     "pt": "Cervejas geladas e bons amigos. Atendimento cortês.",
+     "en": "Cold beers and good friends. Courteous service.",
+     "es": "Cervezas heladas y buenos amigos. Atención cortés."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 15,
+   "nome": "Botafogo Assados e Bar",
+   "bairro": "Barra do Rio Cerro",
+   "lat": -26.51489,
+   "lng": -49.12806,
+   "nota": 4.6,
+   "avaliacoes": 343,
+   "preco": null,
+   "endereco": "R. Pastor Albert Schneider, 137 - Barra do Rio Cerro, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJO_LUU2eT3pQR_cMGVPF7FD8",
+   "comentarios": [
+    {
+     "pt": "Um dos melhores churrascos de igreja da cidade, com pão de alho e maionese elogiados.",
+     "en": "One of the best church-style barbecues in town, with praised garlic bread and mayo.",
+     "es": "Uno de los mejores asados estilo iglesia de la ciudad, con pan de ajo y mayonesa elogiados."
+    },
+    {
+     "pt": "Algumas avaliações apontam carne seca ou salgada em pedidos de delivery.",
+     "en": "Some reviews mention dry or salty meat in delivery orders.",
+     "es": "Algunas reseñas mencionan carne seca o salada en pedidos de delivery."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 16,
+   "nome": "Sampa Bar",
+   "bairro": "Nova Brasília",
+   "lat": -26.48829,
+   "lng": -49.09183,
+   "nota": 4.6,
+   "avaliacoes": 106,
+   "preco": null,
+   "endereco": "R. João Planincheck, 1081 - Nova Brasília, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJZ_c3XACV3pQRt-aLSlAljaw",
+   "comentarios": [
+    {
+     "pt": "Atendimento maravilhoso, comida deliciosa e drinks incríveis. Os bolinhos empanados são excelentes.",
+     "en": "Wonderful service, delicious food and amazing drinks. The breaded fritters are excellent.",
+     "es": "Atención maravillosa, comida deliciosa y tragos increíbles. Los bolinhos empanados son excelentes."
+    },
+    {
+     "pt": "Ambiente agradável, ótimo para ir com amigos e família.",
+     "en": "A pleasant place, great with friends and family.",
+     "es": "Ambiente agradable, ideal para ir con amigos y familia."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 17,
+   "nome": "Casa da Cerveja",
+   "bairro": "Nova Brasília",
+   "lat": -26.4925,
+   "lng": -49.09056,
+   "nota": 4.5,
+   "avaliacoes": 1290,
+   "preco": 1,
+   "endereco": "R. João Planincheck, 1571 - Nova Brasília, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJd4rZ11SV3pQRVkSMI8dS2SA",
+   "comentarios": [
+    {
+     "pt": "Ótima variedade de cervejas, perfeito para experimentar coisas novas. Equipe simpática e bom atendimento.",
+     "en": "A great variety of beers, perfect for trying new things. Friendly staff and good service.",
+     "es": "Gran variedad de cervezas, perfecto para probar cosas nuevas. Personal simpático y buena atención."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 18,
+   "nome": "Melindroso",
+   "bairro": "Nova Brasília",
+   "lat": -26.48346,
+   "lng": -49.08919,
+   "nota": 5.0,
+   "avaliacoes": 16,
+   "preco": 1,
+   "endereco": "R. Expedicionário Antônio Carlos Ferreira, 578 - Nova Brasília, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJY4dq_X-V3pQR-hv6gVe0VfY",
+   "comentarios": [
+    {
+     "pt": "Lugar tranquilo, bom para conversar e se divertir com os amigos. Atendimento incrível.",
+     "en": "A relaxed place, good for chatting and having fun with friends. Amazing service.",
+     "es": "Lugar tranquilo, bueno para conversar y divertirse con amigos. Atención increíble."
+    },
+    {
+     "pt": "Preços acessíveis, ambiente aconchegante e ótimos drinks.",
+     "en": "Affordable prices, a cozy place and great drinks.",
+     "es": "Precios accesibles, ambiente acogedor y excelentes tragos."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 19,
+   "nome": "Restrito Bar",
+   "bairro": "Nova Brasília",
+   "lat": -26.48331,
+   "lng": -49.09215,
+   "nota": 4.8,
+   "avaliacoes": 180,
+   "preco": 2,
+   "endereco": "R. Expedicionário Antônio Carlos Ferreira, 850, Sl 1 - Nova Brasília, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJbSWHxF6U3pQRUGvEfbFnB4U",
+   "comentarios": [
+    {
+     "pt": "Bar agradável, com área interna e externa coberta e várias torneiras de cervejas variadas, sempre com alguma premiada.",
+     "en": "A pleasant bar with indoor and covered outdoor areas and many varied beer taps, always with an award-winner.",
+     "es": "Bar agradable, con área interior y exterior cubierta y varios grifos de cervezas variadas, siempre con alguna premiada."
+    },
+    {
+     "pt": "Atendimento incrível e equipe que entende do que vende. Tem food truck com comida americana.",
+     "en": "Amazing service and staff who know their stuff. There's a food truck with American food.",
+     "es": "Atención increíble y personal que sabe lo que vende. Hay un food truck con comida americana."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 20,
+   "nome": "Restaurante e Choperia Tia Neide",
+   "bairro": "Nova Brasília",
+   "lat": -26.4839,
+   "lng": -49.08477,
+   "nota": 4.6,
+   "avaliacoes": 1748,
+   "preco": 2,
+   "endereco": "R. Expedicionário Antônio Carlos Ferreira, 197 - Nova Brasília, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJaalJ8v6U3pQRmkHeqUjBUng",
+   "comentarios": [
+    {
+     "pt": "Preço justo, pratos grandes, música ao vivo e chopp Königs Bier. O provolone empanado é excelente.",
+     "en": "Fair prices, big meals, live music and Königs Bier draft. The breaded provolone is excellent.",
+     "es": "Precio justo, platos grandes, música en vivo y chopp Königs Bier. El provolone empanado es excelente."
+    },
+    {
+     "pt": "Bom para happy hour em pequenos grupos.",
+     "en": "Good for happy hour with small groups.",
+     "es": "Bueno para happy hour en grupos pequeños."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 21,
+   "nome": "Via Green In Bar",
+   "bairro": "Ilha da Figueira",
+   "lat": -26.48548,
+   "lng": -49.04265,
+   "nota": 4.4,
+   "avaliacoes": 120,
+   "preco": 2,
+   "endereco": "R. Pref. Victor Bauer - Ilha da Figueira, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJRzk1hgGV3pQR8o1zKShyGsQ",
+   "comentarios": [
+    {
+     "pt": "Ambiente agradável, música boa, perfeito para happy hour. A caipirinha é maravilhosa e há lanches e porções.",
+     "en": "A pleasant place with good music, perfect for happy hour. The caipirinha is wonderful, plus snacks and portions.",
+     "es": "Ambiente agradable, buena música, perfecto para happy hour. La caipirinha es maravillosa y hay snacks y porciones."
+    },
+    {
+     "pt": "Algumas avaliações criticam a demora e o atendimento nos dias cheios.",
+     "en": "Some reviews criticize delays and service on busy days.",
+     "es": "Algunas reseñas critican la demora y la atención en los días de mucho movimiento."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 22,
+   "nome": "Boteco do Batata",
+   "bairro": "Czerniewicz",
+   "lat": -26.47235,
+   "lng": -49.08439,
+   "nota": 5.0,
+   "avaliacoes": 1,
+   "preco": null,
+   "endereco": "R. João Nunes, 10 - Czerniewicz, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJ1woZcwCV3pQRK54cd3vSBBI",
+   "comentarios": [
+    {
+     "pt": "Ótimo ambiente e cerveja gelada.",
+     "en": "Great place and cold beer.",
+     "es": "Excelente ambiente y cerveza helada."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 23,
+   "nome": "Manos Bar",
+   "bairro": "Jaraguá Esquerdo",
+   "lat": -26.50492,
+   "lng": -49.09675,
+   "nota": 4.6,
+   "avaliacoes": 11,
+   "preco": null,
+   "endereco": "R. João Januário Ayroso, 1855 - Jaraguá Esquerdo, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJ0cLHHcKU3pQRZODa8PY2cXo",
+   "comentarios": [
+    {
+     "pt": "Preço imbatível, ambiente perfeito para reunir os amigos e a cerveja mais gelada de Jaraguá do Sul.",
+     "en": "Unbeatable prices, a perfect place to gather friends and the coldest beer in Jaraguá do Sul.",
+     "es": "Precio imbatible, ambiente perfecto para reunir amigos y la cerveza más helada de Jaraguá do Sul."
+    },
+    {
+     "pt": "Melhor mesa de sinuca da cidade.",
+     "en": "The best pool table in town.",
+     "es": "La mejor mesa de billar de la ciudad."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 24,
+   "nome": "Clube de Bocha Arduino Pradi",
+   "bairro": "Jaraguá Esquerdo",
+   "lat": -26.50544,
+   "lng": -49.10409,
+   "nota": 4.9,
+   "avaliacoes": 17,
+   "preco": 2,
+   "endereco": "R. Adolorata Dalri Pradi, 100 - Jaraguá Esquerdo, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJATd9dJWU3pQREQWhUKr49zM",
+   "comentarios": [
+    {
+     "pt": "Associação com ótimo serviço de bar e cozinha. Lugar simples, frequentado por conhecidos.",
+     "en": "A club with great bar and kitchen service. A simple place, frequented by regulars.",
+     "es": "Asociación con excelente servicio de bar y cocina. Lugar sencillo, frecuentado por conocidos."
+    },
+    {
+     "pt": "Bom local para tomar uma cerveja e jogar papo fora. Espaço limpo.",
+     "en": "A good spot for a beer and a chat. Clean space.",
+     "es": "Buen lugar para tomar una cerveza y charlar. Espacio limpio."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 25,
+   "nome": "Bar e Lanchonete do Dionei",
+   "bairro": "Jaraguá Esquerdo",
+   "lat": -26.49548,
+   "lng": -49.0905,
+   "nota": 4.7,
+   "avaliacoes": 31,
+   "preco": null,
+   "endereco": "R. João Januário Ayroso, 234 - Jaraguá Esquerdo, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJF434mOWU3pQRuBkxz17UDz4",
+   "comentarios": [
+    {
+     "pt": "Bar raiz tradicional, com mesas de sinuca, jukebox e cerveja geladinha.",
+     "en": "A traditional down-to-earth bar with pool tables, a jukebox and cold beer.",
+     "es": "Bar de raíz tradicional, con mesas de billar, jukebox y cerveza helada."
+    },
+    {
+     "pt": "Excelente atendimento, boa conversa e bolinho gostoso.",
+     "en": "Excellent service, good conversation and tasty fritters.",
+     "es": "Excelente atención, buena conversación y rico bolinho."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 26,
+   "nome": "Esquina 407 Bar",
+   "bairro": "Vila Nova",
+   "lat": -26.49932,
+   "lng": -49.08763,
+   "nota": 4.0,
+   "avaliacoes": 8,
+   "preco": 2,
+   "endereco": "R. Walter Marquardt, 407 - Vila Nova, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJJ9xRjcyV3pQRzsCadyvHS-g",
+   "comentarios": [
+    {
+     "pt": "Lugar com energia ótima e DJ, bom para curtir e encontrar pessoas.",
+     "en": "A place with great energy and a DJ, good for hanging out and meeting people.",
+     "es": "Lugar con gran energía y DJ, bueno para disfrutar y conocer gente."
+    },
+    {
+     "pt": "Há reclamações sobre regras de vestimenta e o serviço dos drinks.",
+     "en": "There are complaints about the dress code and drink service.",
+     "es": "Hay quejas sobre el código de vestimenta y el servicio de tragos."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 27,
+   "nome": "Bar Amizade",
+   "bairro": "Amizade",
+   "lat": -26.45012,
+   "lng": -49.10211,
+   "nota": 4.7,
+   "avaliacoes": 6,
+   "preco": null,
+   "endereco": "R. Francisco Dutra, 221 - Amizade, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJd2Bzfh-U3pQRFZkLGi-1w3k",
+   "comentarios": [
+    {
+     "pt": "Bem localizado e não incomoda a vizinhança.",
+     "en": "Well located and doesn't bother the neighbors.",
+     "es": "Bien ubicado y no molesta a los vecinos."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 28,
+   "nome": "Bar do Baitaka",
+   "bairro": "João Pessoa",
+   "lat": -26.43485,
+   "lng": -49.07037,
+   "nota": 4.4,
+   "avaliacoes": 21,
+   "preco": 1,
+   "endereco": "R. Manoel Francisco da Costa, 5720 - João Pessoa, Jaraguá do Sul - SC",
+   "google_place_id": "ChIJ1VLrWJaX3pQRXSF-VeV2HlY",
+   "comentarios": [
+    {
+     "pt": "Ótimo lugar para tomar uma cerveja com os amigos. Frequentadores educados e respeitosos.",
+     "en": "A great place for a beer with friends. Polite, respectful regulars.",
+     "es": "Excelente lugar para tomar una cerveza con amigos. Clientes educados y respetuosos."
+    },
+    {
+     "pt": "Ambiente agradável, recomendo.",
+     "en": "A pleasant place, recommended.",
+     "es": "Ambiente agradable, lo recomiendo."
+    }
+   ],
+   "no_google": false
+  }
+ ]
+}

@@ -35,6 +35,7 @@ footer a{color:var(--mut)}
   <a id="c1" href="florianopolis/">🍺 Florianópolis<small data-i="c1"></small></a>
   <a id="c2" href="palhoca/">🍺 Palhoça<small data-i="c2"></small></a>
   <a id="c3" href="saojose/">🍺 São José<small data-i="c3"></small></a>
+  <a id="c4" href="jaraguadosul/">🍺 Jaraguá do Sul<small data-i="c4"></small></a>
 </nav>
 <footer><a id="t" href="termos.html" data-i="terms">Termos de uso e localização</a></footer>
 <script>
@@ -44,6 +45,7 @@ var T={
  c1:{pt:"Mais de 190 bares",en:"190+ bars",es:"Más de 190 bares"},
  c2:{pt:"Mais de 70 bares",en:"70+ bars",es:"Más de 70 bares"},
  c3:{pt:"Mais de 40 bares",en:"40+ bars",es:"Más de 40 bares"},
+ c4:{pt:"Mais de 25 bares",en:"25+ bars",es:"Más de 25 bares"},
  terms:{pt:"Termos de uso e localização",en:"Terms of use and location",es:"Términos de uso y ubicación"}};
 var L=["pt","en","es"],mem=null;
 function get(){try{return localStorage.getItem("bdb_lang")}catch(e){return mem}}
@@ -53,7 +55,7 @@ function apply(l){
   cur=l;document.documentElement.lang={pt:"pt-BR",en:"en",es:"es"}[l];document.title=T.h1[l];
   [].forEach.call(document.querySelectorAll("[data-i]"),function(e){e.textContent=T[e.getAttribute("data-i")][l]});
   [].forEach.call(document.querySelectorAll("#langs button"),function(b){b.setAttribute("aria-pressed",b.getAttribute("data-l")===l?"true":"false")});
-  ["c1","c2","c3"].forEach(function(id){document.getElementById(id).href=document.getElementById(id).getAttribute("href").split("?")[0]+"?lang="+l});
+  ["c1","c2","c3","c4"].forEach(function(id){document.getElementById(id).href=document.getElementById(id).getAttribute("href").split("?")[0]+"?lang="+l});
   document.getElementById("t").href="termos.html?lang="+l;
 }
 [].forEach.call(document.querySelectorAll("#langs button"),function(b){b.addEventListener("click",function(){var l=b.getAttribute("data-l");try{localStorage.setItem("bdb_lang",l)}catch(e){}mem=l;apply(l)})});
