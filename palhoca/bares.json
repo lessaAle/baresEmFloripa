@@ -1527,6 +1527,145 @@
     }
    ],
    "no_google": false
+  },
+  {
+   "id": 66,
+   "nome": "Restaurante e Choperia Madri",
+   "bairro": "Madri",
+   "lat": -27.64244,
+   "lng": -48.69482,
+   "nota": 4.2,
+   "avaliacoes": 68,
+   "preco": 1,
+   "endereco": "Av. das Tipuanas, 408 - Madri, Palhoça - SC",
+   "google_place_id": "ChIJR1ewiMo1J5URv9-MVJ1h9PA",
+   "comentarios": [
+    {
+     "pt": "Ótimo ambiente, atendimento excelente e comida muito boa! A choperia tem espaço agradável e chopp sempre bem gelado.",
+     "en": "Great atmosphere, excellent service and very good food! The choperia has a pleasant space and always very cold draft beer.",
+     "es": "¡Gran ambiente, atención excelente y comida muy buena! La choperia tiene un espacio agradable y chopp siempre bien helado."
+    },
+    {
+     "pt": "A comida é simples, porém muito bem feita. O ambiente é muito barulhento.",
+     "en": "The food is simple but very well made. The place is very noisy.",
+     "es": "La comida es sencilla pero muy bien hecha. El ambiente es muy ruidoso."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 67,
+   "nome": "Gly Bar",
+   "bairro": "Madri",
+   "lat": -27.64292,
+   "lng": -48.69394,
+   "nota": 5.0,
+   "avaliacoes": 1,
+   "preco": null,
+   "endereco": "Av. das Tipuanas, 323 - Madri, Palhoça - SC",
+   "google_place_id": "ChIJt6yiOd81J5URr7q0ThiByxQ",
+   "comentarios": [],
+   "no_google": false
+  },
+  {
+   "id": 68,
+   "nome": "Empório Gourmet",
+   "bairro": "Madri",
+   "lat": -27.64155,
+   "lng": -48.70152,
+   "nota": 4.6,
+   "avaliacoes": 73,
+   "preco": 2,
+   "endereco": "Av. das Tipuanas, 1080 - Caminho Novo, Palhoça - SC",
+   "google_place_id": "ChIJa5mU7UQ1J5URDPn9ZUBYf8o",
+   "comentarios": [
+    {
+     "pt": "Ótimo lugar para ir com a família e amigos: boa música, arejado, preços justos, comida feita na hora e espaço kids grátis.",
+     "en": "Great place to go with family and friends: good music, airy, fair prices, food made to order and a free kids' area.",
+     "es": "Excelente lugar para ir con familia y amigos: buena música, aireado, precios justos, comida hecha al momento y espacio kids gratis."
+    },
+    {
+     "pt": "Cerveja gelada e lanche muito saboroso. Mas a música ao vivo às vezes fica alta demais para conversar.",
+     "en": "Cold beer and a very tasty snack. But the live music can get too loud to talk.",
+     "es": "Cerveza helada y comida muy sabrosa. Pero la música en vivo a veces está demasiado alta para conversar."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 69,
+   "nome": "Brother's Tabacaria Lounge",
+   "bairro": "Madri",
+   "lat": -27.64223,
+   "lng": -48.69677,
+   "nota": 4.7,
+   "avaliacoes": 49,
+   "preco": null,
+   "endereco": "Av. das Tipuanas, 616 - São Sebastião, Palhoça - SC",
+   "google_place_id": "ChIJP6f1WVo1J5URFLVCUBPMZGs",
+   "comentarios": [
+    {
+     "pt": "Espaço muito aconchegante e preço muito bom! Virou um dos meus cantinhos preferidos.",
+     "en": "A very cozy space and a very good price! It became one of my favorite spots.",
+     "es": "Un espacio muy acogedor y muy buen precio. Se volvió uno de mis rincones favoritos."
+    },
+    {
+     "pt": "Lugar limpo e organizado, sem falar naquele som incrível.",
+     "en": "A clean, organized place, not to mention the amazing sound.",
+     "es": "Lugar limpio y organizado, sin hablar de ese sonido increíble."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 70,
+   "nome": "Ronkos Bar - Bar do Sininho",
+   "bairro": "Aririú",
+   "lat": -27.68119,
+   "lng": -48.68799,
+   "nota": 4.8,
+   "avaliacoes": 304,
+   "preco": 1,
+   "endereco": "R. Elpídio dos Santos, 30 - Aririú, Palhoça - SC",
+   "google_place_id": "ChIJa81rbo00J5URLQPNshq4BOw",
+   "comentarios": [
+    {
+     "pt": "Se espera um lugar chique, aqui não é. Mas se quer um lugar cheio de história e muito rock and roll, é aqui.",
+     "en": "If you expect a chic place, this isn't it. But if you want a place full of history and lots of rock and roll, this is it.",
+     "es": "Si esperas un lugar elegante, no es aquí. Pero si quieres un lugar lleno de historia y mucho rock and roll, es aquí."
+    },
+    {
+     "pt": "Bar de motociclista old school! Ambiente de paz, boas energias e muito rock and roll.",
+     "en": "An old-school biker bar! Peaceful atmosphere, good vibes and lots of rock and roll.",
+     "es": "¡Bar de motociclistas de la vieja escuela! Ambiente de paz, buenas energías y mucho rock and roll."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 71,
+   "nome": "Maison D'or Lounge",
+   "bairro": "Centro",
+   "lat": -27.65137,
+   "lng": -48.67056,
+   "nota": 5.0,
+   "avaliacoes": 11,
+   "preco": 2,
+   "endereco": "Av. Pref. Nelson Martins, 129 - Centro, Palhoça - SC",
+   "google_place_id": "ChIJXfJsFSk1J5UR3LZayA6Wiiw",
+   "comentarios": [
+    {
+     "pt": "Ambiente top, atendimento excelente, drinks maravilhosos, petiscos de dar água na boca e um narguilé de respeito.",
+     "en": "Great atmosphere, excellent service, wonderful drinks, mouth-watering snacks and a proper hookah.",
+     "es": "Gran ambiente, atención excelente, tragos maravillosos, bocadillos para chuparse los dedos y un narguile de respeto."
+    },
+    {
+     "pt": "Ambiente organizado, climatizado e músicas de qualidade. Ótimo para família e amigos.",
+     "en": "Organized, air-conditioned place with quality music. Great for family and friends.",
+     "es": "Ambiente organizado, climatizado y música de calidad. Ideal para familia y amigos."
+    }
+   ],
+   "no_google": false
   }
  ]
 }
