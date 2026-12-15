@@ -280,7 +280,7 @@ function buildMap(){
   // Fora de Florianópolis: fundo cinza (anel externo com "buracos" no formato da cidade) + linha de contorno
   if(CITY.flp){
     var cidade=decodeFlp();
-    L.polygon([[[-29,-50],[-29,-47.5],[-26.5,-47.5],[-26.5,-50]]].concat(cidade),
+    L.polygon([[[-85,-180],[-85,180],[85,180],[85,-180]]].concat(cidade),
       {stroke:false,fillColor:"#6b7280",fillOpacity:.55,interactive:false}).addTo(map);
     cidade.forEach(function(r){L.polygon(r,{color:"#c2410c",weight:2,dashArray:"6 4",fill:false,interactive:false}).addTo(map)});
     var lg=L.control({position:"bottomleft"});
