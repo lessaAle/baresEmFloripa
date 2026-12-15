@@ -90,7 +90,7 @@ function ranking(lat,lng){
 }
 function nearest(lat,lng){return ranking(lat,lng)[0]||null}
 function fmt(m){return m<1000?Math.round(m)+" m":(m/1000).toFixed(m<10000?2:1).replace(".",SEP())+" km"}
-function priceHTML(p){var s="";for(var i=1;i<=5;i++)s+='<span class="'+(i<=p?"on":"off")+'">$</span>';return s}
+function priceHTML(p){var s="";if(!p)return "";for(var i=1;i<=5;i++)s+='<span class="'+(i<=p?"on":"off")+'">$</span>';return s}
 function routeURL(b,d){return "https://www.google.com/maps/dir/?api=1&destination="+b[2]+","+b[3]+"&travelmode="+(d!=null&&d<2000?"walking":"driving")}
 
 function updateMsg(){
@@ -121,7 +121,7 @@ function renderCard(){
   $("area").textContent=best.bar[1]+tx("card_area");
   $("price").hidden=false;
   var nt=notaHTML(best.bar[5]);
-  $("price").innerHTML=priceHTML(best.bar[4])+' <span style="font-weight:400;font-size:.8rem;color:var(--mut);letter-spacing:0">'+esc(priceLabel(best.bar[4]))+'</span>'+(nt?' <span class="nt">'+nt+'</span>':"");
+  $("price").innerHTML=priceHTML(best.bar[4])+(best.bar[4]?" ":"")+'<span style="font-weight:400;font-size:.8rem;color:var(--mut);letter-spacing:0">'+esc(priceLabel(best.bar[4]))+'</span>'+(nt?' <span class="nt">'+nt+'</span>':"");
   $("route").hidden=false;
   $("route").href=routeURL(best.bar,best.d);
 }

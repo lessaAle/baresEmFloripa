@@ -44,7 +44,7 @@ function get(){try{return localStorage.getItem("bdb_lang")}catch(e){return mem}}
 var q=(location.search.match(/[?&]lang=(pt|en|es)\b/)||[])[1],s=get(),n=String(navigator.language||"pt").slice(0,2).toLowerCase();
 var cur=q||(L.indexOf(s)>=0?s:(L.indexOf(n)>=0?n:"pt"));
 function apply(l){
-  cur=l;document.documentElement.lang={pt:"pt-BR",en:"en",es:"es"}[l];
+  cur=l;document.documentElement.lang={pt:"pt-BR",en:"en",es:"es"}[l];document.title=T.h1[l];
   [].forEach.call(document.querySelectorAll("[data-i]"),function(e){e.textContent=T[e.getAttribute("data-i")][l]});
   [].forEach.call(document.querySelectorAll("#langs button"),function(b){b.setAttribute("aria-pressed",b.getAttribute("data-l")===l?"true":"false")});
   ["c1","c2"].forEach(function(id){document.getElementById(id).href=document.getElementById(id).getAttribute("href").split("?")[0]+"?lang="+l});
