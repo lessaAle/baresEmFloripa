@@ -1,11 +1,1532 @@
 {
  "fonte": "Google Maps (Places)",
- "coletado_em": null,
+ "coletado_em": "2026-12-14",
+ "cidade": "Palhoça",
  "idiomas": [
   "pt",
   "en",
   "es"
  ],
- "cidade": "Palhoça",
- "bares": []
+ "escala_preco": "1 = barato … 4 = muito caro; null = o Google não informa",
+ "nota_traducao": "Comentários do Google reduzidos a trechos e traduzidos para pt/en/es (tradução assistida; pode conter imprecisões).",
+ "bares": [
+  {
+   "id": 1,
+   "nome": "Vegas Bar",
+   "bairro": "Centro",
+   "lat": -27.64364,
+   "lng": -48.66507,
+   "nota": 5.0,
+   "avaliacoes": 7,
+   "preco": 4,
+   "endereco": "R. Caetano Silveira de Matos, 2422 - Centro, Palhoça - SC",
+   "google_place_id": "ChIJQ2qUhus1J5URmSjrTHce-rU",
+   "comentarios": [
+    {
+     "pt": "Ambiente maravilhoso, limpo, bebidas boas… música boa também",
+     "en": "Wonderful, clean atmosphere, good drinks… good music too",
+     "es": "Ambiente maravilloso, limpio, buenas bebidas… buena música también"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 2,
+   "nome": "Beer Garden Food Park",
+   "bairro": "Centro",
+   "lat": -27.65529,
+   "lng": -48.67379,
+   "nota": 4.8,
+   "avaliacoes": 3597,
+   "preco": 2,
+   "endereco": "Av. Pref. Nelson Martins, S/N - Centro, Palhoça - SC",
+   "google_place_id": "ChIJjxq_sdY1J5URkN3ERz6ZQ6c",
+   "comentarios": [
+    {
+     "pt": "Legal, limpo, bom atendimento",
+     "en": "Nice, clean, good service",
+     "es": "Agradable, limpio, buen servicio"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 3,
+   "nome": "Bendito Boteco",
+   "bairro": "Pedra Branca",
+   "lat": -27.62279,
+   "lng": -48.67814,
+   "nota": 4.5,
+   "avaliacoes": 860,
+   "preco": 2,
+   "endereco": "R. da Universidade, 346 - Pedra Branca, Palhoça - SC",
+   "google_place_id": "ChIJJwu0Ca01J5URfplgYvRGyY8",
+   "comentarios": [
+    {
+     "pt": "Ótimo restaurantezinho no coração de Pedra Branca! Ambiente tranquilo, comida excelente.",
+     "en": "Great little restaurant in the heart of Pedra Branca! Tranquil atmosphere, excellent food.",
+     "es": "¡Gran restaurantito en el corazón de Pedra Branca! Ambiente tranquilo, comida excelente."
+    },
+    {
+     "pt": "A caipirinha de morango estava muito boa. A música ao vivo foi um ponto positivo.",
+     "en": "The strawberry caipirinha was really good. Live music was a plus.",
+     "es": "La caipirinha de frutilla estaba muy buena. La música en vivo fue un plus."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 4,
+   "nome": "Boom Bar",
+   "bairro": "Jardim Eldorado",
+   "lat": -27.63144,
+   "lng": -48.66293,
+   "nota": 4.6,
+   "avaliacoes": 1028,
+   "preco": null,
+   "endereco": "R. Arnoldo Schlemper, 166 - Jardim Eldorado, Palhoça - SC",
+   "google_place_id": "ChIJmepjpkE1J5URXeNlbebGZgs",
+   "comentarios": [
+    {
+     "pt": "Top!",
+     "en": "Awesome!",
+     "es": "¡Genial!"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 5,
+   "nome": "Liffey Cervejaria",
+   "bairro": "Pedra Branca",
+   "lat": -27.623,
+   "lng": -48.67873,
+   "nota": 4.6,
+   "avaliacoes": 2751,
+   "preco": null,
+   "endereco": "R. da Universidade, 90 - Passeio Pedra Branca, Palhoça - SC",
+   "google_place_id": "ChIJpQ_5A4I1J5URClvRf23BQMw",
+   "comentarios": [
+    {
+     "pt": "Uma ótima versão brasileira de um pub irlandês. A seleção de cervejas é excelente, todas de produção própria.",
+     "en": "It's a great Brazilian take on an Irish pub. The beer selection is excellent, all self made.",
+     "es": "Una gran versión brasileña de un pub irlandés. La selección de cervezas es excelente, todas de producción propia."
+    },
+    {
+     "pt": "Grande variedade de cervejas, preços justos. Bom cardápio e comida razoável.",
+     "en": "Great variation of beers, fair prices. Good menu and the food is decent.",
+     "es": "Gran variedad de cervezas, precios justos. Buen menú y comida decente."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 6,
+   "nome": "ORI Boteco Pedra Branca",
+   "bairro": "Pedra Branca",
+   "lat": -27.62369,
+   "lng": -48.6801,
+   "nota": 4.5,
+   "avaliacoes": 3136,
+   "preco": 2,
+   "endereco": "R. da Universidade - Pedra Branca, Palhoça - SC",
+   "google_place_id": "ChIJD3lhZH01J5URGakgYF98SZI",
+   "comentarios": [
+    {
+     "pt": "Ótimo atendimento, bom custo-benefício. Música ao vivo nos fins de semana.",
+     "en": "Great service, good price/quality. Live music on the weekends.",
+     "es": "Gran servicio, buena relación calidad-precio. Música en vivo los fines de semana."
+    },
+    {
+     "pt": "O Ori é famoso pelo sanduíche de almôndega, você tem que provar.",
+     "en": "Ori is well known for its meatball sandwiches, you have to try it.",
+     "es": "Ori es famoso por sus sándwiches de albóndigas, tienes que probarlos."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 7,
+   "nome": "Central Food Park",
+   "bairro": "Centro",
+   "lat": -27.65066,
+   "lng": -48.66861,
+   "nota": 4.5,
+   "avaliacoes": 438,
+   "preco": 2,
+   "endereco": "R. Cap. Augusto Vidal, 3334 - Centro, Palhoça - SC",
+   "google_place_id": "ChIJC5cB84w1J5UROt1D4srDQS4",
+   "comentarios": [
+    {
+     "pt": "Um lugar adorável, com opções para todos: pizza, sushi, hambúrguer, frango frito, drinks e bolos.",
+     "en": "It's a lovely place, there are options for everyone: pizza, sushi, burgers, fried chicken, drinks and cakes.",
+     "es": "Un lugar encantador, con opciones para todos: pizza, sushi, hamburguesas, pollo frito, tragos y tortas."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 8,
+   "nome": "Eldorado Pub",
+   "bairro": "Passa Vinte",
+   "lat": -27.64112,
+   "lng": -48.66847,
+   "nota": 4.4,
+   "avaliacoes": 85,
+   "preco": null,
+   "endereco": "R. Bonfim, 20 - Passa Vinte, Palhoça - SC",
+   "google_place_id": "ChIJcYhs17o1J5UR3F4YXTIOHPM",
+   "comentarios": [
+    {
+     "pt": "Lugar bem legal, limpo, hambúrguer bom e pão crocante.",
+     "en": "Really nice, clean place, good burger and crispy bread.",
+     "es": "Lugar muy agradable, limpio, buena hamburguesa y pan crocante."
+    },
+    {
+     "pt": "Ótima opção de alimentação! Ótimo atendimento, preço e ambiente!",
+     "en": "Great food option! Great service, price and atmosphere!",
+     "es": "¡Gran opción para comer! ¡Excelente atención, precio y ambiente!"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 9,
+   "nome": "Twizi Bar Beer",
+   "bairro": "Ponta do Papagaio",
+   "lat": -27.84685,
+   "lng": -48.58112,
+   "nota": 4.6,
+   "avaliacoes": 367,
+   "preco": 2,
+   "endereco": "Ponta do Papagaio, Palhoça - SC",
+   "google_place_id": "ChIJy5dYwucpJ5URn1uRtk9DCxA",
+   "comentarios": [
+    {
+     "pt": "Muito bom atendimento, equipe simpática! Decoração linda, bom ambiente.",
+     "en": "Very good service, friendly staff! Beautiful decoration, nice atmosphere.",
+     "es": "¡Muy buen servicio, personal amable! Decoración hermosa, buen ambiente."
+    },
+    {
+     "pt": "Excelente local, atendimento maravilhoso, comida saborosa, drinks incríveis e ambiente lindíssimo.",
+     "en": "Excellent place, wonderful service, tasty food, incredible drinks and a gorgeous setting.",
+     "es": "Excelente lugar, atención maravillosa, comida sabrosa, tragos increíbles y un ambiente hermosísimo."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 10,
+   "nome": "Bar Via Brasil",
+   "bairro": "Caminho Novo",
+   "lat": -27.6442,
+   "lng": -48.68486,
+   "nota": 4.3,
+   "avaliacoes": 61,
+   "preco": null,
+   "endereco": "R. Padre João Batista Réus, 1760 - Caminho Novo, Palhoça - SC",
+   "google_place_id": "ChIJjYK5HQw1J5UR-hm1zgCJtMs",
+   "comentarios": [
+    {
+     "pt": "Ótimo lugar para degustar uma cerveja bem gelada e se descontrair com os amigos.",
+     "en": "Great place to enjoy an ice-cold beer and relax with friends.",
+     "es": "Gran lugar para disfrutar una cerveza bien helada y relajarse con amigos."
+    },
+    {
+     "pt": "Excelente. Ótimos salgados para aperitivar e cerveja bem gelada.",
+     "en": "Excellent. Great savory snacks and very cold beer.",
+     "es": "Excelente. Muy buenos salados para picar y cerveza bien helada."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 11,
+   "nome": "Barthô Gastrobar",
+   "bairro": "Enseada da Pinheira",
+   "lat": -27.85624,
+   "lng": -48.60143,
+   "nota": 5.0,
+   "avaliacoes": 27,
+   "preco": 2,
+   "endereco": "R. das Flores, 787 - Enseada da Pinheira, Palhoça - SC",
+   "google_place_id": "ChIJ1wvQkcQpJ5URk4IPJmmi26I",
+   "comentarios": [
+    {
+     "pt": "Atendimento excepcional, comida boa, música decente, cerveja gelada e as melhores caipirinhas.",
+     "en": "Exceptional service, good food, decent music, cold beer and the best caipirinhas.",
+     "es": "Atención excepcional, buena comida, música decente, cerveza helada y las mejores caipirinhas."
+    },
+    {
+     "pt": "Ambiente leve, comida e drinks maravilhosos e atendimento impecável.",
+     "en": "Light atmosphere, wonderful food and drinks and impeccable service.",
+     "es": "Ambiente ligero, comida y tragos maravillosos y atención impecable."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 12,
+   "nome": "On Gastro Club",
+   "bairro": "Praia do Sonho",
+   "lat": -27.84212,
+   "lng": -48.59385,
+   "nota": 4.3,
+   "avaliacoes": 179,
+   "preco": 2,
+   "endereco": "Rod. Evádio Paulo Broering - Praia do Sonho (Enseada de Brito), Palhoça - SC",
+   "google_place_id": "ChIJPy2scDcpJ5URdgsVCNOa1oo",
+   "comentarios": [
+    {
+     "pt": "Ambiente maravilhoso! Os donos são uns amores! Música ao vivo ou karaokê.",
+     "en": "Wonderful atmosphere! The owners are lovely! Live music or karaoke.",
+     "es": "¡Ambiente maravilloso! ¡Los dueños son un amor! Música en vivo o karaoke."
+    },
+    {
+     "pt": "Lugar muito bom, boa comida e drinks. O melhor são as mini pizzas e hambúrgueres!!",
+     "en": "Very nice place, good food and drinks. The best are the mini pizzas and hamburgers!!",
+     "es": "Muy buen lugar, buena comida y tragos. ¡Lo mejor son las mini pizzas y hamburguesas!"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 13,
+   "nome": "Café Buteco",
+   "bairro": "Enseada da Pinheira",
+   "lat": -27.88602,
+   "lng": -48.58957,
+   "nota": 4.8,
+   "avaliacoes": 311,
+   "preco": 1,
+   "endereco": "R. Neusa Vidal Schmidt, 73 - Enseada da Pinheira, Palhoça - SC",
+   "google_place_id": "ChIJZWvJPiUoJ5URE7IXWiTtu5A",
+   "comentarios": [
+    {
+     "pt": "Ótimo lugar com bom ambiente, cerveja, música e equipe.",
+     "en": "Great place with good atmosphere, beer, music and staff.",
+     "es": "Gran lugar con buen ambiente, cerveza, música y personal."
+    },
+    {
+     "pt": "Aconchegante, seleção de cervejas e chopes nota 10, perto da praia, construção com contêineres.",
+     "en": "Cozy, a 10/10 selection of beers and drafts, near the beach, built with shipping containers.",
+     "es": "Acogedor, selección de cervezas y chopps de diez, cerca de la playa, construcción con contenedores."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 14,
+   "nome": "Bar do Passarinho",
+   "bairro": "Praia de Cima (Pinheira)",
+   "lat": -27.88364,
+   "lng": -48.58095,
+   "nota": 4.4,
+   "avaliacoes": 322,
+   "preco": 2,
+   "endereco": "R. Manoel Martins, 301 - Praia de Cima (Pinheira), Palhoça - SC",
+   "google_place_id": "ChIJTwhWFiMoJ5URN1KkljU_Yso",
+   "comentarios": [
+    {
+     "pt": "O clima faz tudo, adorei o lugar e os garçons!",
+     "en": "Atmosphere does it all, loved the place and the waiters!",
+     "es": "¡El ambiente lo es todo, me encantó el lugar y los meseros!"
+    },
+    {
+     "pt": "Música ao vivo muito boa; dá para ficar com mesa na areia, bem em frente ao mar. Comida quentinha e saborosa.",
+     "en": "Very good live music; you can sit with a table on the sand right in front of the sea. Hot, tasty food.",
+     "es": "Muy buena música en vivo; puedes quedarte con mesa en la arena frente al mar. Comida calentita y sabrosa."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 15,
+   "nome": "Sambarilove Bar",
+   "bairro": "Ponta do Papagaio",
+   "lat": -27.84469,
+   "lng": -48.59471,
+   "nota": 4.8,
+   "avaliacoes": 76,
+   "preco": 2,
+   "endereco": "Av. do Papagaio, 74 - Ponta do Papagaio, Palhoça - SC",
+   "google_place_id": "ChIJvakl4RUpJ5URfeZUroG5neQ",
+   "comentarios": [
+    {
+     "pt": "Música boa, petiscos gostosos, cerveja gelada, astral maravilhoso e preço em conta!",
+     "en": "Good music, tasty snacks, cold beer, wonderful vibe and affordable prices!",
+     "es": "¡Buena música, bocadillos ricos, cerveza helada, ambiente maravilloso y precios accesibles!"
+    },
+    {
+     "pt": "Lugar agradável, ótima música e atendimento dos garçons. Recomendo.",
+     "en": "Pleasant place, great music and waiter service. Recommended.",
+     "es": "Lugar agradable, excelente música y atención de los meseros. Recomendado."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 16,
+   "nome": "Bar del Mar",
+   "bairro": "Guarda do Embaú",
+   "lat": -27.90317,
+   "lng": -48.59108,
+   "nota": 4.3,
+   "avaliacoes": 780,
+   "preco": 2,
+   "endereco": "R. Hercílio Nicolau dos Santos, 10 - Guarda do Embaú, Palhoça - SC",
+   "google_place_id": "ChIJuT2MlLXXJpURvdZYrQLVCig",
+   "comentarios": [
+    {
+     "pt": "Música ao vivo todo dia. Bem ao lado da praia. Equipe simpática. Clima incrível.",
+     "en": "Live music everyday. Right next to the beach. Friendly staff. Amazing vibes.",
+     "es": "Música en vivo todos los días. Justo al lado de la playa. Personal amable. Ambiente increíble."
+    },
+    {
+     "pt": "Boa comida, equipe decente e música ao vivo tão boa que até quem está do lado de fora aproveita o show.",
+     "en": "Good food, decent staff and live music so inviting even the audience outside gets a show.",
+     "es": "Buena comida, personal decente y música en vivo tan buena que hasta quien está afuera disfruta del show."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 17,
+   "nome": "Cervejaria UNIKA Guarda do Embaú",
+   "bairro": "Guarda do Embaú",
+   "lat": -27.90273,
+   "lng": -48.59065,
+   "nota": 4.7,
+   "avaliacoes": 45,
+   "preco": 1,
+   "endereco": "R. Hercílio Nicolau dos Santos - Guarda do Embaú, Palhoça - SC",
+   "google_place_id": "ChIJ62gGDi_XJpURoyG4HJAJXj0",
+   "comentarios": [
+    {
+     "pt": "A cerveja é top, o local é aconchegante com luz amarela, e a playlist é de bom gosto.",
+     "en": "The beer is top, the place is cozy with yellow light, and the playlist has good taste.",
+     "es": "La cerveza es de primera, el lugar es acogedor con luz amarilla, y la playlist tiene buen gusto."
+    },
+    {
+     "pt": "Comida muito boa! Vários chopps e trilha sonora PERFEITA de rock and roll.",
+     "en": "Very good food! Several drafts and a PERFECT rock and roll soundtrack.",
+     "es": "¡Comida muy buena! Varios chopps y banda sonora PERFECTA de rock and roll."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 18,
+   "nome": "La Madre Guarda",
+   "bairro": "Guarda do Embaú",
+   "lat": -27.90335,
+   "lng": -48.59153,
+   "nota": 4.6,
+   "avaliacoes": 466,
+   "preco": 3,
+   "endereco": "R. da Praia - Guarda do Embaú, Palhoça - SC",
+   "google_place_id": "ChIJ8ThgzhLXJpURhhqtLAgvtn0",
+   "comentarios": [
+    {
+     "pt": "Comida simpática e equipe amigável. Bem na beira da praia.",
+     "en": "Nice food and friendly staff. Right by the beach.",
+     "es": "Buena comida y personal amable. Justo junto a la playa."
+    },
+    {
+     "pt": "Comida deliciosa, drinks ainda mais, especialmente as caipirinhas. A equipe foi além do esperado.",
+     "en": "Food was delicious, drinks even more so, especially the caipirinhas. The staff went above and beyond.",
+     "es": "Comida deliciosa, los tragos aún más, especialmente las caipirinhas. El personal fue más allá."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 19,
+   "nome": "Butiquim Bar e Petiscaria",
+   "bairro": "Guarda do Embaú",
+   "lat": -27.90314,
+   "lng": -48.59114,
+   "nota": 4.6,
+   "avaliacoes": 36,
+   "preco": 2,
+   "endereco": "R. Hercílio Nicolau dos Santos, s/n - Guarda do Embaú, Palhoça - SC",
+   "google_place_id": "ChIJoVJyFlLXJpUR4E2xkwrUtSA",
+   "comentarios": [
+    {
+     "pt": "O melhor cardápio de porções da Guarda do Embaú! Muito bom atendimento.",
+     "en": "The best snack menu in Guarda do Embaú! Very good service.",
+     "es": "¡El mejor menú de porciones de Guarda do Embaú! Muy buena atención."
+    },
+    {
+     "pt": "Os drinks são muito bons, especialmente a caipirinha de cachaça de banana!",
+     "en": "The drinks are very good, especially the banana cachaça caipirinha!",
+     "es": "¡Los tragos son muy buenos, especialmente la caipirinha de cachaça de banana!"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 20,
+   "nome": "JOY Gastro Bar",
+   "bairro": "Guarda do Embaú",
+   "lat": -27.9034,
+   "lng": -48.59162,
+   "nota": 3.8,
+   "avaliacoes": 44,
+   "preco": null,
+   "endereco": "R. da Praia - Guarda do Embaú, Palhoça - SC",
+   "google_place_id": "ChIJiUzfEgDXJpURYsgcZi3G_ZE",
+   "comentarios": [
+    {
+     "pt": "Ambiente pé na areia, som ao vivo muito bom. Atendimento rápido e eficiente.",
+     "en": "Feet-in-the-sand setting, very good live sound. Fast and efficient service.",
+     "es": "Ambiente pie en la arena, muy buen sonido en vivo. Atención rápida y eficiente."
+    },
+    {
+     "pt": "Atendimento excelente! Música boa (MPB, reggae), comida e preços bons. Cerveja geladíssima.",
+     "en": "Excellent service! Good music (MPB, reggae), good food and prices. Ice-cold beer.",
+     "es": "¡Atención excelente! Buena música (MPB, reggae), buena comida y precios. Cerveza heladísima."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 21,
+   "nome": "Big Bamboo Ecogastronomia",
+   "bairro": "Guarda do Embaú",
+   "lat": -27.90275,
+   "lng": -48.59075,
+   "nota": 4.6,
+   "avaliacoes": 1320,
+   "preco": 3,
+   "endereco": "R. Candida Maria dos Santos, 48 - Guarda do Embaú, Palhoça - SC",
+   "google_place_id": "ChIJ33sMUNDXJpURJsUI5m7ATrs",
+   "comentarios": [
+    {
+     "pt": "Bom clima, equipe simpática, boa comida, boas opções veganas e muito confortável! As porções são enormes, considere dividir.",
+     "en": "Nice vibe, nice staff, good food, good vegan options, and very comfortable! The portions are huge so consider sharing.",
+     "es": "¡Buena onda, personal amable, buena comida, buenas opciones veganas y muy cómodo! Las porciones son enormes, considera compartir."
+    },
+    {
+     "pt": "Ambiente muito agradável, boa seleção de cervejas, equipe simpática, frutos do mar frescos.",
+     "en": "Very nice ambiance, good beer selection, friendly staff, fresh seafood.",
+     "es": "Ambiente muy agradable, buena selección de cervezas, personal amable, mariscos frescos."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 22,
+   "nome": "Na Trave Sports Bar",
+   "bairro": "Pagani",
+   "lat": -27.64129,
+   "lng": -48.67408,
+   "nota": 5.0,
+   "avaliacoes": 3,
+   "preco": null,
+   "endereco": "R. Monza, 110 - Pagani (Oaze Foodhall), Palhoça - SC",
+   "google_place_id": "ChIJtdJsbwA1J5URatiaTOiPHFU",
+   "comentarios": [
+    {
+     "pt": "Chopp bem gelado. Servem canecas de 1 litro.",
+     "en": "Very cold draft beer. They serve 1-liter mugs.",
+     "es": "Chopp bien helado. Sirven jarras de 1 litro."
+    },
+    {
+     "pt": "O bar é bom. Tem promoções muito boas e o telão é bem legal.",
+     "en": "The bar is good. It has very good promotions and the big screen is really cool.",
+     "es": "El bar es bueno. Tiene muy buenas promociones y la pantalla gigante es genial."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 23,
+   "nome": "Carbono Beer Shop",
+   "bairro": "Pagani",
+   "lat": -27.64269,
+   "lng": -48.67191,
+   "nota": 4.9,
+   "avaliacoes": 62,
+   "preco": null,
+   "endereco": "Av. Atílio Pedro Pagani, 231 - Sl 03 - Pagani, Palhoça - SC",
+   "google_place_id": "ChIJDVGqAuM1J5URxFl33N_P18A",
+   "comentarios": [
+    {
+     "pt": "Ambiente muito agradável, ótimo atendimento, recomendo!",
+     "en": "Very pleasant atmosphere, great service, recommended!",
+     "es": "¡Ambiente muy agradable, excelente atención, lo recomiendo!"
+    },
+    {
+     "pt": "Lugar aconchegante, pessoal atencioso. Ótimo para sentar e beber umas, ou começar antes da balada.",
+     "en": "Cozy place, attentive staff. Great to sit and have a few drinks, or to start before heading out.",
+     "es": "Lugar acogedor, personal atento. Genial para sentarse a beber algo, o empezar antes de salir."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 24,
+   "nome": "OAZE Foodhall",
+   "bairro": "Pagani",
+   "lat": -27.64123,
+   "lng": -48.67414,
+   "nota": 4.6,
+   "avaliacoes": 352,
+   "preco": 2,
+   "endereco": "R. Monza, 110 - Pagani, Palhoça - SC",
+   "google_place_id": "ChIJAY7gKgc1J5URg53qVxL2--8",
+   "comentarios": [
+    {
+     "pt": "Lugar maravilhoso! Ambiente incrível e aconchegante, tudo de muita qualidade e com valor justo.",
+     "en": "Wonderful place! Incredible, cozy atmosphere, everything high quality and fairly priced.",
+     "es": "¡Lugar maravilloso! Ambiente increíble y acogedor, todo de mucha calidad y a precio justo."
+    },
+    {
+     "pt": "Ambiente muito bacana e bonito, mas a música ao vivo estava muito alta.",
+     "en": "Very cool, beautiful setting, but the live music was very loud.",
+     "es": "Ambiente muy bonito y agradable, pero la música en vivo estaba muy alta."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 25,
+   "nome": "Boteco da Vila",
+   "bairro": "Barra do Aririú",
+   "lat": -27.68551,
+   "lng": -48.65614,
+   "nota": 4.8,
+   "avaliacoes": 16,
+   "preco": 2,
+   "endereco": "R. Jorgino Damásio Espíndola, 1005 - Barra do Aririú, Palhoça - SC",
+   "google_place_id": "ChIJ_8krRqQ1J5URlTNGC9bzalg",
+   "comentarios": [
+    {
+     "pt": "Um dos melhores botecos da região: atendimento, comida e cerveja BEM gelada!",
+     "en": "One of the best botecos in the area: service, food and VERY cold beer!",
+     "es": "¡Uno de los mejores botecos de la zona: atención, comida y cerveza BIEN helada!"
+    },
+    {
+     "pt": "Lugar excelente, comida boa, bebida gelada e atendimento excelente! Super recomendo.",
+     "en": "Excellent place, good food, cold drinks and excellent service! Highly recommend.",
+     "es": "Lugar excelente, buena comida, bebida helada y atención excelente. ¡Lo recomiendo mucho!"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 26,
+   "nome": "Bar Baridade Boteco Raiz",
+   "bairro": "Aririú",
+   "lat": -27.67809,
+   "lng": -48.68633,
+   "nota": null,
+   "avaliacoes": null,
+   "preco": null,
+   "endereco": "R. José Domingos de Medeiros, 214 - Aririú, Palhoça - SC",
+   "google_place_id": "ChIJ42L7dwg1J5URFbRwPUTS-DQ",
+   "comentarios": [],
+   "no_google": false
+  },
+  {
+   "id": 27,
+   "nome": "Bar do Tonho & Bizu",
+   "bairro": "Aririú",
+   "lat": -27.66242,
+   "lng": -48.69352,
+   "nota": 4.9,
+   "avaliacoes": 31,
+   "preco": 2,
+   "endereco": "R. Aureliano Medeiros, 173 - Aririú, Palhoça - SC",
+   "google_place_id": "ChIJvTrTwSE1J5URwU5lyZWpSiM",
+   "comentarios": [
+    {
+     "pt": "Ótimo ambiente para tomar uma cervejinha ouvindo um som ao vivo. Limpo e climatizado.",
+     "en": "Great place for a beer while listening to live music. Clean and air-conditioned.",
+     "es": "Gran ambiente para tomar una cervecita escuchando música en vivo. Limpio y climatizado."
+    },
+    {
+     "pt": "Muito divertido e casual. Local animado e proprietária muito simpática. Bons preços.",
+     "en": "Very fun and casual. Lively place and a very friendly owner. Good prices.",
+     "es": "Muy divertido e informal. Lugar animado y dueña muy simpática. Buenos precios."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 28,
+   "nome": "Boteco e Jardinagem do Negão",
+   "bairro": "Alto Aririú",
+   "lat": -27.67546,
+   "lng": -48.71001,
+   "nota": null,
+   "avaliacoes": null,
+   "preco": null,
+   "endereco": "R. Maria Isabel Rodrigues - Alto Aririú, Palhoça - SC",
+   "google_place_id": "ChIJcSi-flw1J5URIiMibk6Cyz8",
+   "comentarios": [],
+   "no_google": false
+  },
+  {
+   "id": 29,
+   "nome": "Ari Bar",
+   "bairro": "Praia de Fora",
+   "lat": -27.74813,
+   "lng": -48.624,
+   "nota": 4.0,
+   "avaliacoes": 905,
+   "preco": null,
+   "endereco": "R. Ari Amâncio da Silveira, 934 - Praia de Fora, Palhoça - SC",
+   "google_place_id": "ChIJEcIM_-MxJ5URNy-7_2fEHBo",
+   "comentarios": [
+    {
+     "pt": "O ponto positivo é a vista: praia linda e dá para sentar do lado de fora. O resto decepcionou: caro e demorado.",
+     "en": "The good point is the view: a beautiful beach and you can sit outside. The rest disappointed: expensive and slow.",
+     "es": "El punto positivo es la vista: playa hermosa y se puede sentar afuera. Lo demás decepcionó: caro y lento."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 30,
+   "nome": "Spazio Lounge Gourmet",
+   "bairro": "Ponte do Imaruim",
+   "lat": -27.64048,
+   "lng": -48.65663,
+   "nota": 4.7,
+   "avaliacoes": 26,
+   "preco": null,
+   "endereco": "R. João Born, 801 - Ponte do Imaruim, Palhoça - SC",
+   "google_place_id": "ChIJGbxPJu81J5URFoh_q8k-SD8",
+   "comentarios": [
+    {
+     "pt": "Ótimo ambiente, som e iluminação de qualidade, bom atendimento. Preços acessíveis.",
+     "en": "Great atmosphere, quality sound and lighting, good service. Affordable prices.",
+     "es": "Gran ambiente, sonido e iluminación de calidad, buena atención. Precios accesibles."
+    },
+    {
+     "pt": "Espaço bom para dançar e se divertir, som bom, segurança e estacionamento.",
+     "en": "Good space to dance and have fun, good sound, security and parking.",
+     "es": "Buen espacio para bailar y divertirse, buen sonido, seguridad y estacionamiento."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 31,
+   "nome": "Área Zero 4",
+   "bairro": "Ponte do Imaruim",
+   "lat": -27.63869,
+   "lng": -48.65279,
+   "nota": 4.5,
+   "avaliacoes": 81,
+   "preco": 2,
+   "endereco": "R. Armando Siegel, 24 - Ponte do Imaruim, Palhoça - SC",
+   "google_place_id": "ChIJL0CEEPM1J5URilDWu3D1zIk",
+   "comentarios": [
+    {
+     "pt": "Adorei o ambiente com área kids e a comida é excelente. Os drinks são muito bons!",
+     "en": "I loved the place with a kids' area and the food is excellent. The drinks are very good!",
+     "es": "Me encantó el lugar con área kids y la comida es excelente. ¡Los tragos son muy buenos!"
+    },
+    {
+     "pt": "Lugar aconchegante, comida muito boa! Atendimento cordial e prestativo.",
+     "en": "Cozy place, very good food! Courteous and helpful service.",
+     "es": "Lugar acogedor, ¡comida muy buena! Atención cordial y servicial."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 32,
+   "nome": "Tinhos Lounge Bar",
+   "bairro": "Centro",
+   "lat": -27.64042,
+   "lng": -48.6564,
+   "nota": 4.7,
+   "avaliacoes": 52,
+   "preco": 2,
+   "endereco": "R. João Born, 1385 - Centro, Palhoça - SC",
+   "google_place_id": "ChIJZQ0a9sg1J5UR6lHWAtLRXgQ",
+   "comentarios": [
+    {
+     "pt": "Muito bom, é top, gosto de estar com amigas e amigos.",
+     "en": "Very good, it's great, I like being there with friends.",
+     "es": "Muy bueno, es genial, me gusta estar con amigas y amigos."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 33,
+   "nome": "Boteco da Ponte",
+   "bairro": "Ponte do Imaruim",
+   "lat": -27.63302,
+   "lng": -48.65841,
+   "nota": 4.9,
+   "avaliacoes": 58,
+   "preco": 1,
+   "endereco": "R. Elis Regina - Ponte do Imaruim, Palhoça - SC",
+   "google_place_id": "ChIJGZMiReA1J5URdtcGzsi-Ez8",
+   "comentarios": [
+    {
+     "pt": "Legal",
+     "en": "Cool",
+     "es": "Genial"
+    },
+    {
+     "pt": "Show",
+     "en": "Great",
+     "es": "Excelente"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 34,
+   "nome": "Ponto 51",
+   "bairro": "Ponte do Imaruim",
+   "lat": -27.63249,
+   "lng": -48.65474,
+   "nota": 4.4,
+   "avaliacoes": 219,
+   "preco": 2,
+   "endereco": "Av. Elza Lucchi, 45 - Ponte do Imaruim, Palhoça - SC",
+   "google_place_id": "ChIJL3OfQ8E1J5UR5XGPuAZvO_w",
+   "comentarios": [
+    {
+     "pt": "Excelente lugar para tomar uma cerveja bem gelada com os amigos. O proprietário e o filho dão um atendimento diferenciado. Carne assada às sextas.",
+     "en": "Excellent place for a very cold beer with friends. The owner and his son give outstanding service. Roast meat on Fridays.",
+     "es": "Excelente lugar para tomar una cerveza bien helada con amigos. El dueño y su hijo dan una atención diferenciada. Carne asada los viernes."
+    },
+    {
+     "pt": "Ótimo atendimento com bons preços nas bebidas e aquele aperitivo especial.",
+     "en": "Great service with good drink prices and that special appetizer.",
+     "es": "Excelente atención con buenos precios en bebidas y ese aperitivo especial."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 35,
+   "nome": "Laricão Pub e Restaurante",
+   "bairro": "Ponte do Imaruim",
+   "lat": -27.63882,
+   "lng": -48.6525,
+   "nota": 4.5,
+   "avaliacoes": 1185,
+   "preco": null,
+   "endereco": "Av. Aniceto Zacchi, 1050 - Ponte do Imaruim, Palhoça - SC",
+   "google_place_id": "ChIJL8bLx7E1J5URm1Mx-QMOMPk",
+   "comentarios": [
+    {
+     "pt": "Pub top!",
+     "en": "Great pub!",
+     "es": "¡Gran pub!"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 36,
+   "nome": "Bar Beira Mar",
+   "bairro": "Ponte do Imaruim",
+   "lat": -27.63533,
+   "lng": -48.6436,
+   "nota": 4.5,
+   "avaliacoes": 31,
+   "preco": null,
+   "endereco": "R. Beira Rio Mar - Ponte do Imaruim, Palhoça - SC",
+   "google_place_id": "ChIJcZcmStc1J5UReSODjFzAtlI",
+   "comentarios": [
+    {
+     "pt": "Melhor atendimento",
+     "en": "Best service",
+     "es": "El mejor servicio"
+    },
+    {
+     "pt": "Ótimo estabelecimento",
+     "en": "Great establishment",
+     "es": "Excelente establecimiento"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 37,
+   "nome": "Prime Lounge Bar",
+   "bairro": "Passa Vinte",
+   "lat": -27.63435,
+   "lng": -48.6704,
+   "nota": 4.7,
+   "avaliacoes": 26,
+   "preco": null,
+   "endereco": "R. Salvador Acisclo da Silveira, 330 - Passa Vinte, Palhoça - SC",
+   "google_place_id": "ChIJ39tYRGU1J5URxczj-8wZ3ZY",
+   "comentarios": [
+    {
+     "pt": "Lugar legal para encontrar os amigos, conversar e comer uma porção. Ambiente confortável, limpo e organizado.",
+     "en": "Nice place to meet friends, chat and have a snack. Comfortable, clean and organized.",
+     "es": "Lugar agradable para encontrarse con amigos, conversar y comer una porción. Ambiente cómodo, limpio y organizado."
+    },
+    {
+     "pt": "Melhor lugar para ficar com os amigos, ambiente climatizado, espaço acolhedor e atendimento perfeito.",
+     "en": "Best place to hang out with friends, air-conditioned, welcoming space and perfect service.",
+     "es": "El mejor lugar para estar con amigos, climatizado, espacio acogedor y atención perfecta."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 38,
+   "nome": "Bar do Nilton",
+   "bairro": "Passa Vinte",
+   "lat": -27.63645,
+   "lng": -48.67219,
+   "nota": 4.7,
+   "avaliacoes": 275,
+   "preco": 1,
+   "endereco": "R. Pref. Reinoldo Alves, 1055 - Passa Vinte, Palhoça - SC",
+   "google_place_id": "ChIJXR0uW6I1J5UR1rmGZztqg1k",
+   "comentarios": [
+    {
+     "pt": "Os salgados são bons.",
+     "en": "The savory snacks are good.",
+     "es": "Los salados son buenos."
+    },
+    {
+     "pt": "Show",
+     "en": "Great",
+     "es": "Excelente"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 39,
+   "nome": "Bar do Pierri (Bar do Bigode)",
+   "bairro": "Passa Vinte",
+   "lat": -27.63611,
+   "lng": -48.6724,
+   "nota": 4.6,
+   "avaliacoes": 56,
+   "preco": 1,
+   "endereco": "R. Pref. Reinoldo Alves, 1104 - Passa Vinte, Palhoça - SC",
+   "google_place_id": "ChIJ53XmaaI1J5URzSequyMMwT4",
+   "comentarios": [
+    {
+     "pt": "Bar com TV para assistir jogos, churrasqueira compartilhada e salgados! Cerveja trincando e preço bem acessível!",
+     "en": "A bar with TV to watch games, shared grill and snacks! Ice-cold beer and very affordable prices!",
+     "es": "¡Bar con TV para ver partidos, parrilla compartida y salados! ¡Cerveza helada y precios muy accesibles!"
+    },
+    {
+     "pt": "Ótimo local para tomar uma cerveja com os amigos e jogar um bilhar.",
+     "en": "Great place to have a beer with friends and play pool.",
+     "es": "Excelente lugar para tomar una cerveza con amigos y jugar al billar."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 40,
+   "nome": "Bar Bela Vista",
+   "bairro": "Bela Vista",
+   "lat": -27.65486,
+   "lng": -48.68449,
+   "nota": 4.8,
+   "avaliacoes": 17,
+   "preco": null,
+   "endereco": "R. José Cosme Pamplona, 1533 - Bela Vista, Palhoça - SC",
+   "google_place_id": "ChIJCfdg4-k1J5URH3N4jdwQyxM",
+   "comentarios": [
+    {
+     "pt": "Muito bom atendimento, bem localizado e preço bom! Duas mesas de sinuca e boa variedade de bebidas. Bar familiar e calmo.",
+     "en": "Very good service, well located and good price! Two pool tables and a good variety of drinks. A calm, family bar.",
+     "es": "¡Muy buena atención, bien ubicado y buen precio! Dos mesas de billar y buena variedad de bebidas. Bar familiar y tranquilo."
+    },
+    {
+     "pt": "Bebida gelada, ótimo atendimento, sinuca para jogar com os amigos e música ao vivo aos sábados.",
+     "en": "Cold drinks, great service, snooker to play with friends and live music on Saturdays.",
+     "es": "Bebida helada, excelente atención, billar para jugar con amigos y música en vivo los sábados."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 41,
+   "nome": "Confraria Bela Vista",
+   "bairro": "Bela Vista",
+   "lat": -27.65452,
+   "lng": -48.68494,
+   "nota": 4.8,
+   "avaliacoes": 75,
+   "preco": null,
+   "endereco": "R. José Cosme Pamplona, 1560 - Bela Vista, Palhoça - SC",
+   "google_place_id": "ChIJ6TXOsPM1J5UR86aqH2_vbQg",
+   "comentarios": [
+    {
+     "pt": "Top",
+     "en": "Great",
+     "es": "Genial"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 42,
+   "nome": "Green Smoke Confraria & Lounge",
+   "bairro": "Bela Vista",
+   "lat": -27.65448,
+   "lng": -48.68494,
+   "nota": 5.0,
+   "avaliacoes": 15,
+   "preco": null,
+   "endereco": "R. José Cosme Pamplona, 1560 - Bela Vista, Palhoça - SC",
+   "google_place_id": "ChIJVcPknTI1J5URvxnstGRNoKs",
+   "comentarios": [
+    {
+     "pt": "Ótimo lugar para fumar um narguilé e beber bem com preço justo. Recomendo demais!",
+     "en": "Great place for a hookah and good drinks at a fair price. Highly recommend!",
+     "es": "Excelente lugar para fumar narguile y beber bien a precio justo. ¡Lo recomiendo mucho!"
+    },
+    {
+     "pt": "Combos no precinho, narguilé top e ambiente muito bonito.",
+     "en": "Combos at a good price, great hookah and a very beautiful place.",
+     "es": "Combos a buen precio, narguile de primera y un ambiente muy bonito."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 43,
+   "nome": "Bar da Skina",
+   "bairro": "Bela Vista",
+   "lat": -27.65819,
+   "lng": -48.69204,
+   "nota": 4.4,
+   "avaliacoes": 101,
+   "preco": 1,
+   "endereco": "R. José Cosme Pamplona, 2346 - Bela Vista, Palhoça - SC",
+   "google_place_id": "ChIJNXq2Wxw1J5URPeN8itdkhzE",
+   "comentarios": [
+    {
+     "pt": "Melhor bar do bairro, cerveja sempre gelada, meu local de descanso.",
+     "en": "Best bar in the neighborhood, beer always cold, my place to unwind.",
+     "es": "El mejor bar del barrio, cerveza siempre helada, mi lugar de descanso."
+    },
+    {
+     "pt": "Cerveja de garrafa super gelada e preço muito justo. Frequentado por quem mora na região, bom para fazer amizades.",
+     "en": "Super cold bottled beer and a very fair price. Frequented by locals, good for making friends.",
+     "es": "Cerveza de botella súper helada y precio muy justo. Frecuentado por gente del barrio, bueno para hacer amistades."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 44,
+   "nome": "Nosso Bar",
+   "bairro": "Bela Vista",
+   "lat": -27.65447,
+   "lng": -48.68562,
+   "nota": 4.4,
+   "avaliacoes": 34,
+   "preco": null,
+   "endereco": "R. José Cosme Pamplona, 1632 - Bela Vista, Palhoça - SC",
+   "google_place_id": "ChIJHwhdOvwxJ5UR7k9BVgQZwWU",
+   "comentarios": [
+    {
+     "pt": "Ótimo lugar. Excelente ambiente. Atendimento 10.",
+     "en": "Great place. Excellent atmosphere. Service 10/10.",
+     "es": "Gran lugar. Excelente ambiente. Atención 10/10."
+    },
+    {
+     "pt": "Petiscos deliciosos, porém caros.",
+     "en": "Delicious snacks, but pricey.",
+     "es": "Bocadillos deliciosos, pero caros."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 45,
+   "nome": "Brooklyn Bar & Petiscaria",
+   "bairro": "Caminho Novo",
+   "lat": -27.64686,
+   "lng": -48.69033,
+   "nota": 4.8,
+   "avaliacoes": 13,
+   "preco": 2,
+   "endereco": "R. João Duarte Raimundo, 1558 - Caminho Novo, Palhoça - SC",
+   "google_place_id": "ChIJLXe6YDQ1J5UR8oWKsHslKKQ",
+   "comentarios": [
+    {
+     "pt": "Ambiente aconchegante, ótimas porções e variadas cervejas, som ao vivo todas as sextas.",
+     "en": "Cozy atmosphere, great snacks and a variety of beers, live music every Friday.",
+     "es": "Ambiente acogedor, excelentes porciones y variedad de cervezas, música en vivo todos los viernes."
+    },
+    {
+     "pt": "Bar raiz! Comida boa e preço justo.",
+     "en": "A down-to-earth bar! Good food and fair prices.",
+     "es": "¡Bar de raíz! Buena comida y precio justo."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 46,
+   "nome": "Confraria Sousa",
+   "bairro": "Bela Vista",
+   "lat": -27.66051,
+   "lng": -48.68951,
+   "nota": 4.8,
+   "avaliacoes": 23,
+   "preco": null,
+   "endereco": "R. Rodeio, 547 - Bela Vista, Palhoça - SC",
+   "google_place_id": "ChIJqyG6vTk1J5URuDQNJA8AoCI",
+   "comentarios": [
+    {
+     "pt": "Confraria onde as conversas fluem!",
+     "en": "A confraria where conversations flow!",
+     "es": "¡Una confraría donde las conversaciones fluyen!"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 47,
+   "nome": "Raxide Bar",
+   "bairro": "Rio Grande",
+   "lat": -27.66448,
+   "lng": -48.65606,
+   "nota": 4.6,
+   "avaliacoes": 33,
+   "preco": null,
+   "endereco": "Av. Rio Grande, 1823 - Rio Grande, Palhoça - SC",
+   "google_place_id": "ChIJUTI8T5M1J5URveqMU2hSQxs",
+   "comentarios": [
+    {
+     "pt": "Ambiente bem organizado e higienizado, atendimento excelente. Um lugar para ir com amigos e curtir.",
+     "en": "A well organized, clean place with excellent service. A spot to go with friends and enjoy.",
+     "es": "Ambiente bien organizado e higienizado, atención excelente. Un lugar para ir con amigos y disfrutar."
+    },
+    {
+     "pt": "Agora sob nova gestão, o bar está excelente: ambiente limpo, comida boa, cerveja gelada e ótimo atendimento.",
+     "en": "Now under new management, the bar is excellent: clean, good food, cold beer and great service.",
+     "es": "Ahora con nueva gestión, el bar está excelente: ambiente limpio, buena comida, cerveza helada y gran atención."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 48,
+   "nome": "Ramos Hookah Lounge",
+   "bairro": "Jardim Eldorado",
+   "lat": -27.62126,
+   "lng": -48.66416,
+   "nota": 4.7,
+   "avaliacoes": 183,
+   "preco": 1,
+   "endereco": "R. Nossa Sra. Aparecida, 1105 - Jardim Eldorado, Palhoça - SC",
+   "google_place_id": "ChIJzyaS9ZE1J5URcatAtPHmTLA",
+   "comentarios": [
+    {
+     "pt": "Local top",
+     "en": "Great place",
+     "es": "Gran lugar"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 49,
+   "nome": "Xuxa Bebidas",
+   "bairro": "Brejaru",
+   "lat": -27.61369,
+   "lng": -48.66686,
+   "nota": 4.6,
+   "avaliacoes": 142,
+   "preco": 1,
+   "endereco": "R. Treze de Maio - Brejaru, Palhoça - SC",
+   "google_place_id": "ChIJq64x1ndKJ5URIXGkr_TR2t0",
+   "comentarios": [
+    {
+     "pt": "Top demais",
+     "en": "Really great",
+     "es": "Buenísimo"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 50,
+   "nome": "Fliperama e Bar Fala Mas Bebe",
+   "bairro": "Jardim Aquarius",
+   "lat": -27.63165,
+   "lng": -48.67013,
+   "nota": 4.9,
+   "avaliacoes": 37,
+   "preco": 1,
+   "endereco": "R. São Francisco do Sul, 271 - Jardim Aquarius, Palhoça - SC",
+   "google_place_id": "ChIJu1zN3gk1J5URam8B0Vy9b4E",
+   "comentarios": [
+    {
+     "pt": "Lugar sensacional! Bar e fliperama com ambiente super agradável e ótimos jogos para todas as idades. Preço justo.",
+     "en": "Sensational place! A bar and arcade with a super pleasant atmosphere and great games for all ages. Fair prices.",
+     "es": "¡Lugar sensacional! Bar y sala de arcade con un ambiente súper agradable y excelentes juegos para todas las edades. Precio justo."
+    },
+    {
+     "pt": "Arcades, mangás, sinuca, palco para shows, comida de qualidade e o que você quiser beber. Um pub perfeito.",
+     "en": "Arcades, manga, snooker, a stage for shows, quality food and whatever you want to drink. A perfect pub.",
+     "es": "Arcades, mangas, billar, escenario para shows, comida de calidad y lo que quieras beber. Un pub perfecto."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 51,
+   "nome": "Bar do Tio Pub",
+   "bairro": "Brejaru",
+   "lat": -27.60794,
+   "lng": -48.66748,
+   "nota": 4.7,
+   "avaliacoes": 11,
+   "preco": null,
+   "endereco": "R. Afonso Pena, 76 - Brejaru, Palhoça - SC",
+   "google_place_id": "ChIJuTSWwXBKJ5URdyHuR6uoXbM",
+   "comentarios": [
+    {
+     "pt": "Excelente atendimento",
+     "en": "Excellent service",
+     "es": "Excelente atención"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 52,
+   "nome": "Bar do Babão",
+   "bairro": "Jardim Aquarius",
+   "lat": -27.62822,
+   "lng": -48.67023,
+   "nota": 4.7,
+   "avaliacoes": 139,
+   "preco": 1,
+   "endereco": "R. Saúl Brandalise - Jardim Aquarius, Palhoça - SC",
+   "google_place_id": "ChIJ9ZrEJpo1J5URR3dhL9ulvao",
+   "comentarios": [
+    {
+     "pt": "Bar top, atendimento show, música ao vivo e cerveja gelada.",
+     "en": "A great bar, awesome service, live music and cold beer.",
+     "es": "Un gran bar, atención genial, música en vivo y cerveza helada."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 53,
+   "nome": "Skina Bar Alto Aririú",
+   "bairro": "Alto Aririú",
+   "lat": -27.68001,
+   "lng": -48.70882,
+   "nota": 4.7,
+   "avaliacoes": 16,
+   "preco": 2,
+   "endereco": "R. José Maria de Souza, 275 - Alto Aririú, Palhoça - SC",
+   "google_place_id": "ChIJa4F7P9Y1J5UR-LG8cDgZb7Y",
+   "comentarios": [
+    {
+     "pt": "Um ótimo lugar para curtir música ao vivo nas sextas-feiras.",
+     "en": "A great place to enjoy live music on Fridays.",
+     "es": "Un gran lugar para disfrutar música en vivo los viernes."
+    },
+    {
+     "pt": "Lugar agradável, atendimento ótimo. Super recomendo.",
+     "en": "Pleasant place, great service. Highly recommend.",
+     "es": "Lugar agradable, gran atención. Lo recomiendo mucho."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 54,
+   "nome": "Altos Bar",
+   "bairro": "Alto Aririú",
+   "lat": -27.67446,
+   "lng": -48.71501,
+   "nota": 4.8,
+   "avaliacoes": 16,
+   "preco": null,
+   "endereco": "R. Ver. Rogério da Silva, 890 - Alto Aririú, Palhoça - SC",
+   "google_place_id": "ChIJKSjdPwA1J5UROghe11DM40I",
+   "comentarios": [
+    {
+     "pt": "Lugar aconchegante, ótimo atendimento, produtos de qualidade. Legal para um happy hour com os amigos.",
+     "en": "Cozy place, great service, quality products. A nice spot for happy hour with friends.",
+     "es": "Lugar acogedor, gran atención, productos de calidad. Genial para un happy hour con amigos."
+    },
+    {
+     "pt": "Melhor maracujá da região",
+     "en": "Best passion fruit drink in the area",
+     "es": "El mejor maracuyá de la zona"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 55,
+   "nome": "Esquenta Bar",
+   "bairro": "Alto Aririú",
+   "lat": -27.68861,
+   "lng": -48.72206,
+   "nota": 4.1,
+   "avaliacoes": 8,
+   "preco": null,
+   "endereco": "Av. São Cristóvão, 6128 - Alto Aririú, Palhoça - SC",
+   "google_place_id": "ChIJh9FbXi7LIJUR1Cb6UNWowns",
+   "comentarios": [
+    {
+     "pt": "Excelente local para fazer festas",
+     "en": "Excellent place for parties",
+     "es": "Excelente lugar para hacer fiestas"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 56,
+   "nome": "Bar da Árvore",
+   "bairro": "Alto Aririú",
+   "lat": -27.68044,
+   "lng": -48.69959,
+   "nota": 5.0,
+   "avaliacoes": 3,
+   "preco": null,
+   "endereco": "Av. São Cristóvão - Alto Aririú, Palhoça - SC",
+   "google_place_id": "ChIJD3ed2sE0J5URk9IrQGd537Q",
+   "comentarios": [
+    {
+     "pt": "Top",
+     "en": "Great",
+     "es": "Genial"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 57,
+   "nome": "Rancho do Vô Bar e Restaurante",
+   "bairro": "Enseada de Brito",
+   "lat": -27.79297,
+   "lng": -48.63536,
+   "nota": 4.8,
+   "avaliacoes": 283,
+   "preco": null,
+   "endereco": "R. Manoel Antônio de Lima, 245-323 - Enseada de Brito, Palhoça - SC",
+   "google_place_id": "ChIJaUow-HAuJ5URoi11a5iAzpY",
+   "comentarios": [
+    {
+     "pt": "Lugar simples, porém muito aconchegante, com vista estupenda, atendimento excelente e preço bem abaixo dos outros lugares de frutos do mar.",
+     "en": "A simple but very cozy place with a stunning view, excellent service and prices well below other seafood places.",
+     "es": "Lugar sencillo pero muy acogedor, con vista estupenda, atención excelente y precios muy por debajo de otros lugares de mariscos."
+    },
+    {
+     "pt": "Excelente restaurante de frutos do mar à beira da água. Convém reservar, pois o local é pequeno.",
+     "en": "Excellent seafood restaurant by the water. It's best to book, as the place is small.",
+     "es": "Excelente restaurante de mariscos a orillas del agua. Conviene reservar, pues el lugar es pequeño."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 58,
+   "nome": "Olarias Bar",
+   "bairro": "Enseada de Brito",
+   "lat": -27.77565,
+   "lng": -48.63251,
+   "nota": 4.6,
+   "avaliacoes": 96,
+   "preco": 1,
+   "endereco": "R. Valderino Durval Duarte, 380 - Enseada de Brito, Palhoça - SC",
+   "google_place_id": "ChIJJUHBRAwuJ5URKGHiMmEXqno",
+   "comentarios": [
+    {
+     "pt": "Preço justo e qualidade maravilhosa, equipe 100% top e espaço aconchegante.",
+     "en": "Fair price and wonderful quality, a 100% great team and a cozy space.",
+     "es": "Precio justo y calidad maravillosa, equipo 100% genial y espacio acogedor."
+    },
+    {
+     "pt": "Lugar legal para comer um lanche e tomar uma cerveja.",
+     "en": "Nice place for a snack and a beer.",
+     "es": "Lugar agradable para comer algo y tomar una cerveza."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 59,
+   "nome": "Cantinho da Dilma",
+   "bairro": "Enseada de Brito",
+   "lat": -27.79432,
+   "lng": -48.63072,
+   "nota": 4.7,
+   "avaliacoes": 141,
+   "preco": null,
+   "endereco": "R. da Praia, 672 - Enseada de Brito, Palhoça - SC",
+   "google_place_id": "ChIJOb77j4cuJ5URbYMmZEM2hPw",
+   "comentarios": [
+    {
+     "pt": "Dá para sentar à beira-mar ou dentro. Petiscaria excelente, caipirinha de maracujá e casquinha de siri deliciosas. Valores justos.",
+     "en": "You can sit by the sea or inside. Excellent snacks, delicious passion fruit caipirinha and crab shell appetizer. Fair prices.",
+     "es": "Puedes sentarte a orillas del mar o adentro. Petiscaria excelente, caipirinha de maracuyá y casquinha de siri deliciosas. Valores justos."
+    },
+    {
+     "pt": "Deck em frente ao mar para tomar uma cerveja e comer frutos do mar. Pirão de peixe famoso.",
+     "en": "A deck facing the sea for a beer and seafood. Famous fish pirão.",
+     "es": "Deck frente al mar para tomar una cerveza y comer mariscos. Pirão de pescado famoso."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 60,
+   "nome": "Bendito Bar",
+   "bairro": "Praia de Fora",
+   "lat": -27.71993,
+   "lng": -48.64325,
+   "nota": 4.5,
+   "avaliacoes": 41,
+   "preco": 1,
+   "endereco": "R. Manoel Agnel Demétrio - Praia de Fora, Palhoça - SC",
+   "google_place_id": "ChIJg-TEXAAzJ5URdzEP549Twgc",
+   "comentarios": [
+    {
+     "pt": "Lugar excepcional. Chopp gelado sempre, lanches muito saborosos e atendimento de primeira.",
+     "en": "An exceptional place. Always cold draft beer, very tasty burgers and first-rate service.",
+     "es": "Lugar excepcional. Chopp helado siempre, sándwiches muy sabrosos y atención de primera."
+    },
+    {
+     "pt": "Certamente o melhor bar da Praia de Fora/Pontal. Atendimento top e comida excelente com preço justo.",
+     "en": "Certainly the best bar in Praia de Fora/Pontal. Great service and excellent food at a fair price.",
+     "es": "Sin duda el mejor bar de Praia de Fora/Pontal. Gran atención y comida excelente a precio justo."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 61,
+   "nome": "Otto's Petiscaria",
+   "bairro": "Praia de Fora",
+   "lat": -27.74704,
+   "lng": -48.62679,
+   "nota": 4.2,
+   "avaliacoes": 63,
+   "preco": 1,
+   "endereco": "R. Ari Amâncio da Silveira, 432 - Praia de Fora, Palhoça - SC",
+   "google_place_id": "ChIJJYv1xAIxJ5UR2Vi-lLxmS-Q",
+   "comentarios": [
+    {
+     "pt": "Cerveja geladíssima, ambiente de frente para o mar e petisco de isca de peixe maravilhoso.",
+     "en": "Ice-cold beer, a seafront setting and wonderful fish-bites appetizer.",
+     "es": "Cerveza heladísima, ambiente frente al mar y maravilloso aperitivo de iscas de pescado."
+    },
+    {
+     "pt": "Ambiente familiar, animado e divertido. Os pastéis são os melhores da Praia de Fora.",
+     "en": "Family-friendly, lively and fun. The pastéis are the best in Praia de Fora.",
+     "es": "Ambiente familiar, animado y divertido. Los pasteles son los mejores de Praia de Fora."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 62,
+   "nome": "Demetrio's Bar e Restaurante",
+   "bairro": "Furadinho",
+   "lat": -27.71588,
+   "lng": -48.64654,
+   "nota": 5.0,
+   "avaliacoes": 11,
+   "preco": 2,
+   "endereco": "R. Domingos de Souza Filho, 1550 - Furadinho, Palhoça - SC",
+   "google_place_id": "ChIJ6SvNrWUzJ5URLAujTx22Ltk",
+   "comentarios": [
+    {
+     "pt": "Ambiente maravilhoso, atendimento excelente! Comida boa e drinks lindos e saborosos.",
+     "en": "Wonderful atmosphere, excellent service! Good food and beautiful, tasty drinks.",
+     "es": "¡Ambiente maravilloso, atención excelente! Buena comida y tragos lindos y sabrosos."
+    },
+    {
+     "pt": "Comida saborosa, cerveja gelada, ambiente maravilhoso e uma sinuca top.",
+     "en": "Tasty food, cold beer, a wonderful atmosphere and a great pool table.",
+     "es": "Comida sabrosa, cerveza helada, ambiente maravilloso y un gran billar."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 63,
+   "nome": "Arenas Bar e Eventos",
+   "bairro": "Ponte do Imaruim",
+   "lat": -27.63693,
+   "lng": -48.65195,
+   "nota": 4.5,
+   "avaliacoes": 44,
+   "preco": 2,
+   "endereco": "R. João Pereira dos Santos, 134 - Ponte do Imaruim, Palhoça - SC",
+   "google_place_id": "ChIJyRC34oA1J5URQVByZMio044",
+   "comentarios": [
+    {
+     "pt": "Bar com música ao vivo, samba e pagode. Ambiente familiar e agradável, atendimento excelente.",
+     "en": "A bar with live music, samba and pagode. Family-friendly, pleasant atmosphere, excellent service.",
+     "es": "Bar con música en vivo, samba y pagode. Ambiente familiar y agradable, atención excelente."
+    },
+    {
+     "pt": "Local agradável, boa música, preço acessível.",
+     "en": "Pleasant place, good music, affordable prices.",
+     "es": "Lugar agradable, buena música, precio accesible."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 64,
+   "nome": "Quintal Pedra Branca",
+   "bairro": "Pedra Branca",
+   "lat": -27.6213,
+   "lng": -48.67224,
+   "nota": 4.5,
+   "avaliacoes": 763,
+   "preco": 3,
+   "endereco": "Av. das Universidades, 487 - Pedra Branca, Palhoça - SC",
+   "google_place_id": "ChIJ650fLTg1J5URTXZhC-f9OV0",
+   "comentarios": [
+    {
+     "pt": "Local top",
+     "en": "Great place",
+     "es": "Gran lugar"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 65,
+   "nome": "Adega Horn",
+   "bairro": "Pedra Branca",
+   "lat": -27.62136,
+   "lng": -48.67493,
+   "nota": 4.5,
+   "avaliacoes": 93,
+   "preco": null,
+   "endereco": "R. das Águias, 461 - sala 7 - Pedra Branca, Palhoça - SC",
+   "google_place_id": "ChIJQZImZQg1J5URt0N8498h7oI",
+   "comentarios": [
+    {
+     "pt": "Ambiente muito agradável, ótimo atendimento!",
+     "en": "Very pleasant atmosphere, great service!",
+     "es": "¡Ambiente muy agradable, excelente atención!"
+    }
+   ],
+   "no_google": false
+  }
+ ]
 }
