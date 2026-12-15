@@ -37,6 +37,8 @@ select{margin-top:14px;padding:10px;border-radius:10px;background:var(--card);co
 .beer{background:none;border:0}
 .beer .bi{font-size:24px;line-height:28px;text-align:center;filter:drop-shadow(0 1px 2px rgba(0,0,0,.45));cursor:pointer}
 .beer .bl{font:600 11px/1.15 system-ui,sans-serif;color:#2a1d12;text-align:center;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 2px #fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:none}
+.cl{display:flex;align-items:center;justify-content:center;gap:2px;width:46px;height:46px;border-radius:50%;background:rgba(194,65,12,.92);color:#fff;font:700 14px system-ui,sans-serif;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.35)}
+.cl span{font-size:16px}
 .me{width:18px;height:18px;border-radius:50%;background:#2563eb;border:3px solid #fff;box-shadow:0 0 0 2px rgba(37,99,235,.4),0 2px 6px rgba(0,0,0,.4)}
 .pop{font-family:system-ui,sans-serif;text-align:center;min-width:170px}
 .pop h3{margin:0 0 2px;font-size:1rem}
@@ -357,7 +359,14 @@ function loadLeaflet(cb){
   var css=document.createElement("link");css.rel="stylesheet";
   css.href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css";document.head.appendChild(css);
   var js=document.createElement("script");js.src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js";
-  js.onload=function(){leafletState=2;cb()};
+  js.onload=function(){
+    // Agrupamento de bares próximos (ex.: Centro Leste). Se não carregar, o mapa funciona sem ele.
+    var cl=document.createElement("link");cl.rel="stylesheet";
+    cl.href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.min.css";document.head.appendChild(cl);
+    var mc=document.createElement("script");mc.src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.min.js";
+    mc.onload=mc.onerror=function(){leafletState=2;cb()};
+    document.head.appendChild(mc);
+  };
   js.onerror=function(){leafletState=3;$("mapmsg").textContent="Não consegui carregar o mapa. Verifique a internet e tente de novo."};
   document.head.appendChild(js);
 }
@@ -391,12 +400,17 @@ function buildMap(){
   $("mapmsg").remove();
   map=L.map("map",{zoomControl:true}).setView([-27.60,-48.50],11);
   addTiles(0);
+  var group=L.markerClusterGroup?L.markerClusterGroup({maxClusterRadius:40,disableClusteringAtZoom:18,spiderfyOnMaxZoom:true,showCoverageOnHover:false,
+    iconCreateFunction:function(c){return L.divIcon({className:"",html:'<div class="cl"><span>🍺</span>'+c.getChildCount()+'</div>',iconSize:[46,46],iconAnchor:[23,23]})}}):L.layerGroup();
   BARS.forEach(function(b){
     var icon=L.divIcon({className:"beer",html:'<div class="bi">🍺</div><div class="bl">'+esc(b[0])+'</div>',iconSize:[110,44],iconAnchor:[55,14],popupAnchor:[0,-12]});
-    var m=L.marker([b[2],b[3]],{icon:icon,title:b[0]}).addTo(map);
+    var m=L.marker([b[2],b[3]],{icon:icon,title:b[0]});
+    group.addLayer(m);
     m.bindPopup(function(){return popupHTML(b)});
     markers.push({m:m,w:Math.min(110,b[0].length*6+6)});
   });
+  group.addTo(map);
+  if(group.on)group.on("animationend spiderfied unspiderfied",placeLabels);
   map.on("zoomend moveend",placeLabels);placeLabels();
   updateMe(true);
 }
