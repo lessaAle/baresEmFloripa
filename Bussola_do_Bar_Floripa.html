@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Bússola do Bar · Floripa</title>
+<meta name="claude:search" content="Bússola web para celular que usa a localização e o sensor de direção para apontar, em linha reta, para o bar ou boteco mais próximo em Florianópolis, com mapa dos bares (ícones de cerveja com nome) e faixa de preço de 1 a 5 cifrões. Visual de bússola náutica com ponteiro.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f4ecdc;--fg:#2a1d12;--mut:#7a6650;--card:#fffaf0;--ring:#2a1d12;--acc:#c2410c;--btn:#fff;--n:#b91c1c;--dim:#cbbfa8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14100c;--fg:#f3e6cf;--mut:#a8957a;--card:#201912;--ring:#e8c27a;--acc:#f0a531;--btn:#1b1208;--n:#ef4444;--dim:#4a3d2e}}
+:root[data-theme="dark"]{--bg:#14100c;--fg:#f3e6cf;--mut:#a8957a;--card:#201912;--ring:#e8c27a;--acc:#f0a531;--btn:#1b1208;--n:#ef4444;--dim:#4a3d2e}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--fg);font-family:Georgia,"Times New Roman",serif;display:flex;flex-direction:column;align-items:center;padding:20px 16px 28px;text-align:center}
+h1{font-size:1.5rem;margin:6px 0 2px;letter-spacing:.02em}
+.sub{color:var(--mut);font-size:.9rem;margin:0 0 14px;font-family:system-ui,sans-serif}
+#compass{width:min(86vw,360px);height:auto;filter:drop-shadow(0 8px 18px rgba(0,0,0,.25))}
+.card{background:var(--card);border:1px solid var(--mut);border-radius:16px;padding:14px 18px;margin-top:14px;width:min(92vw,420px)}
+#dist{font-size:2.2rem;font-weight:bold;color:var(--acc)}
+#name{font-size:1.15rem;margin-top:2px}
+#area,#msg{color:var(--mut);font-family:system-ui,sans-serif;font-size:.88rem;margin-top:4px}
+#price{font:700 1.05rem system-ui,sans-serif;margin-top:4px;letter-spacing:.08em}
+.on{color:var(--acc)}.off{color:var(--dim)}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+button,a.btn{font:600 1rem system-ui,sans-serif;background:var(--acc);color:var(--btn);border:0;border-radius:999px;padding:13px 26px;margin-top:14px;text-decoration:none;display:inline-block;cursor:pointer}
+a.btn,button.ghost{background:transparent;color:var(--fg);border:1px solid var(--mut);padding:10px 20px;font-size:.9rem}
+select{margin-top:14px;padding:10px;border-radius:10px;background:var(--card);color:var(--fg);border:1px solid var(--mut);font:.9rem system-ui,sans-serif;max-width:92vw}
+[hidden]{display:none!important}
+
+/* ---- Mapa ---- */
+#mapwrap{position:fixed;inset:0;z-index:1000;background:var(--bg);display:flex;flex-direction:column}
+#mapbar{display:flex;align-items:center;gap:8px;padding:calc(env(safe-area-inset-top,0px) + 8px) 10px 8px;background:var(--card);border-bottom:1px solid var(--mut);font-family:system-ui,sans-serif}
+#mapbar b{flex:1;text-align:left;font-size:1rem}
+#mapbar button{margin:0;padding:8px 14px;font-size:.85rem}
+#map{flex:1;width:100%}
+#mapmsg{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-family:system-ui,sans-serif;color:var(--mut);padding:20px}
+.beer{background:none;border:0}
+.beer .bi{font-size:24px;line-height:28px;text-align:center;filter:drop-shadow(0 1px 2px rgba(0,0,0,.45));cursor:pointer}
+.beer .bl{font:600 11px/1.15 system-ui,sans-serif;color:#2a1d12;text-align:center;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 2px #fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;pointer-events:none}
+.me{width:18px;height:18px;border-radius:50%;background:#2563eb;border:3px solid #fff;box-shadow:0 0 0 2px rgba(37,99,235,.4),0 2px 6px rgba(0,0,0,.4)}
+.pop{font-family:system-ui,sans-serif;text-align:center;min-width:170px}
+.pop h3{margin:0 0 2px;font-size:1rem}
+.pop .bz{color:#7a6650;font-size:.8rem}
+.pop .pr{font-size:1.5rem;font-weight:800;letter-spacing:.1em;margin:6px 0 0}
+.pop .pr .on{color:#c2410c}.pop .pr .off{color:#d6ccb8}
+.pop .pl{font-size:.8rem;color:#5b4a38}
+.pop a{display:inline-block;margin-top:8px;font-weight:600;color:#c2410c}
+</style>
+</head>
+<body>
+<h1>🧭 Bússola do Bar</h1>
+<p class="sub">Florianópolis · sempre apontando para a gelada mais próxima</p>
+
+<svg id="compass" viewBox="0 0 200 200" role="img" aria-label="Bússola apontando para o bar mais próximo">
+  <circle cx="100" cy="100" r="96" fill="var(--card)" stroke="var(--ring)" stroke-width="4"/>
+  <g id="dial">
+    <g stroke="var(--ring)" stroke-width="1.5" id="ticks"></g>
+    <text x="100" y="30" text-anchor="middle" font-size="16" font-weight="bold" fill="var(--n)">N</text>
+    <text x="176" y="106" text-anchor="middle" font-size="13" fill="var(--fg)">L</text>
+    <text x="100" y="188" text-anchor="middle" font-size="13" fill="var(--fg)">S</text>
+    <text x="24" y="106" text-anchor="middle" font-size="13" fill="var(--fg)">O</text>
+    <g id="needle">
+      <polygon points="100,38 112,100 88,100" fill="var(--acc)" stroke="var(--fg)" stroke-width="1.5"/>
+      <polygon points="100,162 112,100 88,100" fill="var(--mut)" opacity=".6"/>
+      <text x="100" y="64" text-anchor="middle" font-size="16">🍺</text>
+    </g>
+  </g>
+  <circle cx="100" cy="100" r="7" fill="var(--fg)"/><circle cx="100" cy="100" r="2.5" fill="var(--acc)"/>
+</svg>
+
+<div class="card">
+  <div id="dist">—</div>
+  <div id="name">Aguardando localização…</div>
+  <div id="area"></div>
+  <div id="price" hidden></div>
+  <div id="msg">Toque em “Ativar bússola” e permita o acesso à localização e aos sensores.</div>
+</div>
+<div class="row">
+  <button id="go" type="button">Ativar bússola</button>
+  <button id="ori" type="button" hidden>Ativar sensor de direção</button>
+  <button id="openmap" type="button" class="ghost">🗺️ Ver mapa dos bares</button>
+</div>
+<select id="manual"><option value="">Ou escolha onde você está…</option></select>
+<noscript><p>Ative o JavaScript para usar a bússola.</p></noscript>
+<a id="route" class="btn" target="_blank" rel="noopener" hidden>Abrir rota no Google Maps</a>
+
+<div id="mapwrap" hidden>
+  <div id="mapbar">
+    <b>🍺 Bares de Floripa</b>
+    <button id="mecenter" type="button" class="ghost">📍 Onde estou</button>
+    <button id="mapclose" type="button">✕ Fechar</button>
+  </div>
+  <div id="map"><div id="mapmsg">Carregando mapa…</div></div>
+</div>
+
+<script>
+// Bares e botecos de Florianópolis: [nome, bairro, lat, lng, preço]
+// preço: faixa do Google Maps em cifrões (1 = barato … 4 = muito caro; 5 fica reservado
+// para casos de luxo que você queira marcar à mão). 0 = o Google não informa.
+// Coordenadas conferidas no Google Maps em dez/2026 (inclui varredura do Centro Leste e do Sul da Ilha).
+var BARS=[
+// Centro
+["Bocaiuva Rooftop & Bar","Centro",-27.5848,-48.5462,0],["Balbúrdia Cervejeira","Centro",-27.5920,-48.5622,2],
+["Box 32 (Mercado Público)","Centro",-27.5973,-48.5530,2],["Boteco Cascaes (Mercado Público)","Centro",-27.5971,-48.5530,0],
+["Delfino 146","Centro",-27.5883,-48.5459,3],["Botequim Floripa","Centro",-27.5919,-48.5520,2],
+["Boteco da Ilha","Centro",-27.5862,-48.5487,2],["Bohô Bar & Pista","Centro",-27.59931,-48.54805,1],
+["ORI Boteco Centro","Centro",-27.5942,-48.5614,2],["No Class","Centro",-27.59900,-48.54829,0],
+["Boteco do Alemão","Centro",-27.5972,-48.5473,2],["Rio’s Bar","Centro",-27.5975,-48.5480,1],
+["SELVA Bar","Centro",-27.5988,-48.5476,1],["Boteco Rita Maria","Centro",-27.5949,-48.5589,2],
+// Centro Leste (Victor Meirelles, João Pinto, Tiradentes, Saldanha Marinho, Nunes Machado, Antônio Luz, Fernando Machado, Hercílio Luz)
+["Resenhas Bar e Petiscaria","Centro",-27.59407,-48.54374,1],["Piranhas Bar","Centro",-27.59944,-48.54934,1],
+["Boteco do Maicão","Centro",-27.59936,-48.54801,2],["Bar do Noel","Centro",-27.59930,-48.54867,2],
+["Vodu Bar","Centro",-27.59882,-48.54843,2],["Centro Bugio","Centro",-27.59847,-48.54873,1],
+["Casa Odara (Quilombo Urbano)","Centro",-27.59895,-48.54930,1],["Bro Cave Pub","Centro",-27.59974,-48.54847,2],
+["Teodoro Bar","Centro",-27.59913,-48.54931,1],["Miltons Bar","Centro",-27.59974,-48.54852,0],
+["Quimzé Gastrobar","Centro",-27.59951,-48.54874,0],["Dona Jovem Bar","Centro",-27.59763,-48.54772,1],
+["OPIUM","Centro",-27.59651,-48.54563,2],["Afonso Burger Bar","Centro",-27.59582,-48.54484,2],
+["Hercilia Bar","Centro",-27.59732,-48.54820,1],["D Passos Bar","Centro",-27.59750,-48.54859,1],
+["Bar do Gaúcho","Centro",-27.59893,-48.54985,1],["Janela Bar","Centro",-27.59869,-48.54895,1],
+["Saudades Bar","Centro",-27.59899,-48.54865,1],["Barra Cô Drinks e Shots","Centro",-27.59916,-48.54880,1],
+["Boteco da Travessa","Centro",-27.59922,-48.54869,0],["Fala Marquinho","Centro",-27.59933,-48.54864,1],
+["LUZ Instalação Bar","Centro",-27.59985,-48.54890,1],["Ponto 112","Centro",-27.59870,-48.54863,0],
+["Eden Beer Centro","Centro",-27.59874,-48.54865,1],["Local Bar","Centro",-27.59911,-48.54779,0],
+["Side Quest Bar Gamer","Centro",-27.59758,-48.54691,2],["Meu Pai Sinuca e Bar","Centro",-27.59725,-48.54811,1],
+["Borogodó da Ilha","Centro",-27.59439,-48.54450,2],["Wooden Tap Beer","Centro",-27.59154,-48.54878,2],
+["Café Bar do Largo da Alfândega","Centro",-27.59831,-48.55144,2],["Dona Delícia Restaurante & Bar","Centro",-27.59471,-48.55483,2],
+["Vitória Bar","Centro",-27.59476,-48.55677,1],["Estimada Trapiche","Centro",-27.58739,-48.55636,2],
+// Lagoa da Conceição
+["Tree House Bar","Lagoa da Conceição",-27.6053,-48.4664,3],["Boni’s Bar","Lagoa da Conceição",-27.6085,-48.4418,2],
+["Liffey Lagoa","Lagoa da Conceição",-27.6046,-48.4675,1],["A Baleeira","Lagoa da Conceição",-27.6096,-48.4434,2],
+["Bar DeRaiz","Lagoa da Conceição",-27.6227,-48.4488,0],["Rufus Bar","Lagoa da Conceição",-27.6045,-48.4662,0],
+["O Araçá Botequim","Lagoa da Conceição",-27.6001,-48.4706,2],["Tarrafada","Lagoa da Conceição",-27.6096,-48.4467,0],
+["Quai 58","Lagoa da Conceição",-27.6044,-48.4630,2],
+// Barra da Lagoa
+["Strong Vibes","Barra da Lagoa",-27.5904,-48.4357,2],["Gabriel do Mar","Barra da Lagoa",-27.5752,-48.4250,2],
+["Quintal do Zélão","Barra da Lagoa",-27.5754,-48.4282,2],["Bar da Ju","Barra da Lagoa",-27.5792,-48.4266,2],
+// Campeche
+["Tanoa","Campeche",-27.6984,-48.4915,0],["67 Restaurante & Bar","Campeche",-27.6870,-48.4856,1],
+["Zeca Bar","Campeche",-27.6899,-48.4819,0],["Paradoxo de Fermi","Campeche",-27.6796,-48.4959,2],
+["Green Island Sports Bar","Campeche",-27.6999,-48.5098,0],["Fisherman Bar","Campeche",-27.6886,-48.4844,0],
+["Vizu Parrilla Bar","Campeche",-27.6827,-48.4819,0],["PIPE GastroPub","Campeche",-27.6683,-48.4812,0],
+["Garden Family & Friends","Campeche",-27.6617,-48.4797,0],["Ori Boteco Campeche","Campeche",-27.6786,-48.4966,1],
+["Estação Campeche","Campeche",-27.6889,-48.4814,0],["Lua Cheia Bar","Campeche",-27.6867,-48.4895,1],
+["Taberna Garten","Campeche",-27.7008,-48.5110,2],["Bodega Beach","Campeche",-27.6781,-48.4978,0],
+["Cusco Rangos & Drinks","Campeche",-27.67860,-48.49655,2],["Cervejaria UNIKA","Campeche",-27.66421,-48.47981,1],
+// Morro das Pedras
+["Boteco Tio Gether’s","Morro das Pedras",-27.70648,-48.50220,2],["Hawaii Florianópolis","Morro das Pedras",-27.70645,-48.50260,2],
+["Pipe House Beach Bar","Morro das Pedras",-27.70614,-48.49937,2],["Morro das Pedras Bar e Restaurante","Morro das Pedras",-27.71768,-48.50391,2],
+// Rio Tavares
+["Trevo Caracol","Rio Tavares",-27.6500,-48.4784,2],["Born to Beer","Rio Tavares",-27.6560,-48.4849,2],
+["Cervejaria Refúgio","Rio Tavares",-27.6608,-48.4942,2],["Ori Boteco Rio Tavares","Rio Tavares",-27.6524,-48.4790,2],
+["Creamy Rio Tavares","Rio Tavares",-27.65495,-48.48316,2],["Cervejaria Saragaço","Rio Tavares",-27.65640,-48.48459,1],
+// Sul da Ilha
+["South Island Surf Bar","Armação",-27.7513,-48.5019,2],["Alécio’s Bar","Armação",-27.7511,-48.5020,2],
+["Boteco do Mano","Armação",-27.75563,-48.50971,0],["Bella Bar","Armação",-27.75031,-48.50663,0],
+["Bar do Arante","Pântano do Sul",-27.7819,-48.5081,2],["Bar do Vadinho","Pântano do Sul",-27.78254,-48.50674,2],
+["Perellos Restaurante Bar","Pântano do Sul",-27.78167,-48.50843,2],["Pedacinho do Céu","Pântano do Sul",-27.78104,-48.51026,2],
+["Porto dos Açores","Pântano do Sul",-27.78113,-48.52358,2],["Bar da Praia Tapera","Tapera",-27.68917,-48.56723,2],
+["Casa Bar Chopperia","Costeira do Pirajubaé",-27.62221,-48.52607,1],["Ostradamus","Ribeirão da Ilha",-27.7200,-48.5642,4],
+["Quiosque Caiacanga","Ribeirão da Ilha",-27.7597,-48.5709,2],
+// Trindade, Santa Mônica, Itacorubi, Córrego Grande, Saco dos Limões
+["Casita Bar","Trindade",-27.5930,-48.5210,1],["Bem Bolado Lounge Bar","Trindade",-27.5878,-48.5232,1],
+["Alquimista","Trindade",-27.5968,-48.5225,1],["Chopp de Litro","Trindade",-27.5925,-48.5191,1],
+["Desembarga","Trindade",-27.5974,-48.5241,2],["Bugio Trindade","Trindade",-27.5966,-48.5226,1],
+["Tarsila Bar de Coquetéis","Santa Mônica",-27.5914,-48.5117,0],["ORI Boteco Santa Mônica","Santa Mônica",-27.5909,-48.5112,1],
+["Didicos","Itacorubi",-27.5861,-48.5059,1],["Bar Sobradinho","Itacorubi",-27.5888,-48.4946,0],
+["Corte Bar","Itacorubi",-27.5881,-48.5053,0],["Chopp do Gus","Córrego Grande",-27.6010,-48.5012,3],
+["Nefasta","Córrego Grande",-27.6012,-48.5016,1],["Flow Bar","Córrego Grande",-27.6003,-48.5158,1],
+["Centro Social da Cerveja","Saco dos Limões",-27.6023,-48.5260,1],
+// Continente
+["Boteco Zé Mané","Coqueiros",-27.6132,-48.5853,2],["Out! Rooftop","Coqueiros",-27.6164,-48.5896,2],
+["Outro Lugar","Coqueiros",-27.5991,-48.5740,2],["Lisboa 48 Coqueiros","Coqueiros",-27.6166,-48.5921,3],
+["Recanto das Pedras","Itaguaçu",-27.6170,-48.5926,3],["PullBeer Choperia","Estreito",-27.5890,-48.5754,2],
+["Meu Jardim Food Park","Estreito",-27.5913,-48.5730,2],["Outside","Balneário",-27.58277,-48.57716,2],
+// Norte da Ilha
+["Jardim dos Fuscas","Ingleses",-27.4257,-48.4045,1],["Fusca Rosa Bar","Ingleses",-27.4299,-48.3974,1],
+["Templar Bier","Ingleses",-27.4379,-48.4013,2],["ORI Boteco Ingleses","Ingleses",-27.4383,-48.4077,2],
+["Mahaw Coquetelaria","Ingleses",-27.4343,-48.4014,1],["Terraço 48 Gastro Bar","Ingleses",-27.43928,-48.40291,2],["Laut Gastronomia e Bar","Ingleses",-27.4572,-48.3814,2],
+["Jack London","Canasvieiras",-27.4344,-48.4601,0],["Vila Praia Lounge Bar","Canasvieiras",-27.4275,-48.4619,2],
+["Boteco O Mané","Canasvieiras",-27.4292,-48.4592,2],["Buteco Baah Canas","Canasvieiras",-27.4283,-48.4586,0],
+["Mano’s Gastrobar","Canasvieiras",-27.4290,-48.4597,0],["Giro Floripa","Canasvieiras",-27.4284,-48.4537,0],
+["Conteinbeer & Burguer","Canasvieiras",-27.4299,-48.4552,0],["Piratas da Praia","Canasvieiras",-27.4276,-48.4681,0],
+["North Pub","Canasvieiras",-27.4285,-48.4584,2],["Seu Bodega Gastrobar","Canasvieiras",-27.4277,-48.4576,2],
+["Open Lounge Jurerê In","Jurerê",-27.4383,-48.5014,2],["Vila Jurerê","Jurerê",-27.4410,-48.4869,2],
+["Bar do Cris","Jurerê",-27.4397,-48.4868,2],["Cruê Rooftop Bar","Jurerê",-27.4397,-48.4891,0],
+["300 Cosmo Beach Club","Jurerê",-27.4372,-48.5016,4],
+// Santo Antônio de Lisboa
+["Rose Sunset Bar","Santo Antônio de Lisboa",-27.5117,-48.5161,2],["Villa do Porto","Santo Antônio de Lisboa",-27.5074,-48.5199,0],
+["Freguesia Bar","Santo Antônio de Lisboa",-27.50799,-48.51941,3],["Tonho Boteco","Santo Antônio de Lisboa",-27.50798,-48.51945,2],
+["Gambarzeira","Santo Antônio de Lisboa",-27.5077,-48.5189,0],["Seu Antônio","Santo Antônio de Lisboa",-27.5068,-48.5210,0],
+["Corner Oyster","Santo Antônio de Lisboa",-27.5087,-48.5189,0],["Feeling Lounge","Santo Antônio de Lisboa",-27.5153,-48.5151,0],
+["Fim de Tarde","Santo Antônio de Lisboa",-27.5079,-48.5187,0],["Essencial Samba Raiz","Santo Antônio de Lisboa",-27.50239,-48.51393,0],["Lisboa 48","Santo Antônio de Lisboa",-27.5079,-48.5195,3]
+];
+var PRICE_LABEL=["Preço não informado no Google","Barato","Moderado","Caro","Muito caro","Luxo"];
+
+var $=function(i){return document.getElementById(i)};
+var R=Math.PI/180,pos=null,src=null,heading=null,shown=0,hasCompass=false,best=null,oriAsked=false,wid=null;
+function wrap(a){return((a%360)+540)%360-180}            // ângulo em (-180,180] sem erro com negativos
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+
+(function(){var t=$("ticks"),s="";for(var i=0;i<72;i++){var a=i*5;
+ s+='<line x1="100" y1="10" x2="100" y2="'+(a%30===0?18:14)+'" transform="rotate('+a+' 100 100)"/>'}t.innerHTML=s})();
+
+function geo(lat,lng,blat,blng){
+  var f1=lat*R,f2=blat*R,dl=(blng-lng)*R,dp=(blat-lat)*R;
+  var h=Math.sin(dp/2)*Math.sin(dp/2)+Math.cos(f1)*Math.cos(f2)*Math.sin(dl/2)*Math.sin(dl/2);
+  var y=Math.sin(dl)*Math.cos(f2),x=Math.cos(f1)*Math.sin(f2)-Math.sin(f1)*Math.cos(f2)*Math.cos(dl);
+  return{d:2*6371000*Math.asin(Math.sqrt(h)),brg:(Math.atan2(y,x)/R+360)%360};
+}
+function nearest(lat,lng){
+  var b=null;
+  BARS.forEach(function(x){var g=geo(lat,lng,x[2],x[3]);if(!b||g.d<b.d)b={bar:x,d:g.d,brg:g.brg}});
+  return b;
+}
+function fmt(m){return m<1000?Math.round(m)+" m":(m/1000).toFixed(m<10000?2:1).replace(".",",")+" km"}
+function priceHTML(p){var s="";for(var i=1;i<=5;i++)s+='<span class="'+(i<=p?"on":"off")+'">$</span>';return s}
+function routeURL(b,d){return "https://www.google.com/maps/dir/?api=1&destination="+b[2]+","+b[3]+"&travelmode="+(d!=null&&d<2000?"walking":"driving")}
+
+function updateMsg(){
+  if(!best)return;
+  var m;
+  if(best.d>40000)m="Você parece estar longe de Florianópolis. Por enquanto só conheço os bares da Ilha e do Continente!";
+  else if(src==="gps"&&best.d<30)m="🎉 Você chegou! Saúde!";
+  else if(src==="manual")m="Posição aproximada (centro do bairro escolhido). Ative a bússola para usar o GPS.";
+  else m=hasCompass?"Siga o ponteiro — é linha reta, então cuidado com o mar e os morros.":"Sem sensor de direção: o ponteiro aponta relativo ao norte. Gire até o N do mostrador apontar para o norte real.";
+  $("msg").textContent=m;
+}
+function onPos(p,source){
+  src=source||"gps";
+  pos={latitude:p.coords.latitude,longitude:p.coords.longitude,accuracy:p.coords.accuracy||null};
+  best=nearest(pos.latitude,pos.longitude);
+  $("dist").textContent=fmt(best.d);
+  $("name").textContent=best.bar[0];
+  $("area").textContent=best.bar[1]+" · Florianópolis";
+  $("price").hidden=false;
+  $("price").innerHTML=priceHTML(best.bar[4])+' <span style="font-weight:400;font-size:.8rem;color:var(--mut);letter-spacing:0">'+esc(PRICE_LABEL[best.bar[4]])+'</span>';
+  $("route").hidden=false;
+  $("route").href=routeURL(best.bar,best.d);
+  updateMsg();
+  updateMe();
+}
+function onErr(e){
+  $("go").hidden=false;$("go").textContent="Tentar de novo";
+  if(pos&&src==="gps"&&e.code===3)return;   // já temos posição; um atraso isolado não é erro
+  var fr=false;try{fr=window.self!==window.top}catch(x){fr=true}
+  var m=e.code===1?"A localização foi bloqueada"+(fr?" (esta página está aberta dentro de outro app, que pode impedir o GPS: abra o link direto no Chrome ou Safari). ":". Toque no cadeado ao lado do endereço, permita a Localização e confira se o GPS do celular está ligado. "):e.code===3?"A localização demorou demais. Vá para um local aberto e tente de novo. ":"Não consegui obter sua localização. ";
+  $("msg").textContent=m+"Você também pode escolher seu bairro abaixo.";
+}
+function screenAngle(){
+  try{if(screen.orientation&&typeof screen.orientation.angle==="number")return screen.orientation.angle}catch(e){}
+  return typeof window.orientation==="number"?window.orientation:0;
+}
+function onOri(e){
+  var h=null;
+  if(typeof e.webkitCompassHeading==="number")h=e.webkitCompassHeading;
+  else if((e.absolute||e.type==="deviceorientationabsolute")&&e.alpha!=null)h=360-e.alpha;
+  if(h==null)return;
+  heading=((h+screenAngle())%360+360)%360;       // corrige celular deitado (paisagem)
+  if(!hasCompass){hasCompass=true;$("ori").hidden=true;updateMsg()}
+}
+function frame(){
+  shown+=wrap(-(heading||0)-shown)*0.15;
+  $("dial").setAttribute("transform","rotate("+shown+" 100 100)");
+  // o ponteiro está dentro do mostrador, então basta girá-lo pelo rumo do bar
+  $("needle").setAttribute("transform","rotate("+(best?best.brg:0)+" 100 100)");
+  requestAnimationFrame(frame);
+}
+
+// Escolha manual: usa o centro dos bares de cada bairro (não a posição de um bar)
+(function(){
+  var acc={},order=[],s=$("manual");
+  BARS.forEach(function(b){if(!acc[b[1]]){acc[b[1]]={la:0,ln:0,n:0};order.push(b[1])}acc[b[1]].la+=b[2];acc[b[1]].ln+=b[3];acc[b[1]].n++});
+  order.sort(function(a,b){return a.localeCompare(b,"pt-BR")}).forEach(function(k){
+    var o=document.createElement("option"),c=acc[k];
+    o.value=(c.la/c.n).toFixed(5)+","+(c.ln/c.n).toFixed(5);o.textContent=k;s.appendChild(o);
+  });
+  s.onchange=function(){
+    if(!s.value)return;
+    if(wid!==null){navigator.geolocation.clearWatch(wid);wid=null}   // senão o GPS sobrescreve a escolha
+    $("go").hidden=false;$("go").textContent="Usar meu GPS";
+    var v=s.value.split(",");onPos({coords:{latitude:+v[0],longitude:+v[1]}},"manual");
+  };
+})();
+
+function startOri(){
+  window.addEventListener("deviceorientationabsolute",onOri,true);
+  window.addEventListener("deviceorientation",onOri,true);
+}
+function askOri(){
+  try{
+    if(typeof DeviceOrientationEvent!=="undefined"&&typeof DeviceOrientationEvent.requestPermission==="function"){
+      DeviceOrientationEvent.requestPermission().then(function(r){
+        if(r==="granted"){startOri();$("ori").hidden=true}else $("msg").textContent="Sensor de direção negado. Feche e abra a página de novo para tentar outra vez.";
+      }).catch(function(){$("msg").textContent="Não consegui ativar o sensor de direção neste navegador."});
+    }else{startOri();$("ori").hidden=true}
+  }catch(e){$("msg").textContent="Sensor de direção indisponível: "+e.message}
+}
+function goLoc(){
+  $("msg").textContent="Buscando sua localização…";$("manual").value="";
+  try{
+    if(!navigator.geolocation){$("msg").textContent="Este navegador não oferece geolocalização aqui. Escolha seu bairro abaixo.";return}
+    if(wid!==null)navigator.geolocation.clearWatch(wid);
+    wid=navigator.geolocation.watchPosition(function(p){
+      onPos(p,"gps");$("go").hidden=true;
+      if(!hasCompass&&!oriAsked)$("ori").hidden=false;
+    },onErr,{enableHighAccuracy:false,maximumAge:5000,timeout:30000});
+  }catch(e){$("msg").textContent="Erro: "+e.message}
+}
+
+// ---------------- Mapa ----------------
+var map=null,meMarker=null,meCircle=null,leafletState=0; // 0 não carregado, 1 carregando, 2 pronto, 3 erro
+function loadLeaflet(cb){
+  if(leafletState===2)return cb();
+  if(leafletState===1)return;
+  leafletState=1;
+  var css=document.createElement("link");css.rel="stylesheet";
+  css.href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css";document.head.appendChild(css);
+  var js=document.createElement("script");js.src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js";
+  js.onload=function(){leafletState=2;cb()};
+  js.onerror=function(){leafletState=3;$("mapmsg").textContent="Não consegui carregar o mapa. Verifique a internet e tente de novo."};
+  document.head.appendChild(js);
+}
+function popupHTML(b){
+  var p=b[4],extra="";
+  if(pos){var g=geo(pos.latitude,pos.longitude,b[2],b[3]);extra=" · "+fmt(g.d)+" de você"}
+  return '<div class="pop"><h3>'+esc(b[0])+'</h3><div class="bz">'+esc(b[1])+extra+'</div>'+
+    '<div class="pr">'+priceHTML(p)+'</div><div class="pl">'+esc(PRICE_LABEL[p])+'</div>'+
+    '<a href="'+routeURL(b,pos?geo(pos.latitude,pos.longitude,b[2],b[3]).d:null)+'" target="_blank" rel="noopener">Como chegar →</a></div>';
+}
+// Servidores de mapa, em ordem. Se um bloquear ou falhar, o app passa sozinho para o próximo.
+// (O OpenStreetMap.org bloqueia pedidos sem "Referer", por exemplo quando o HTML é aberto como arquivo.)
+var OSM='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
+function dark(){var t=document.documentElement.getAttribute("data-theme");return t?t==="dark":!!(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches)}
+var TILES=[
+  {url:"https://{s}.basemaps.cartocdn.com/"+(dark()?"dark_all":"rastertiles/voyager")+"/{z}/{x}/{y}{r}.png",opt:{subdomains:"abcd",maxZoom:20,attribution:OSM+' &copy; <a href="https://carto.com/attributions">CARTO</a>'}},
+  {url:"https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",opt:{maxZoom:19,attribution:"Tiles &copy; Esri"}},
+  {url:"https://tile.openstreetmap.org/{z}/{x}/{y}.png",opt:{maxZoom:19,referrerPolicy:"strict-origin-when-cross-origin",attribution:OSM}}
+];
+var tileLayer=null;
+function addTiles(i){
+  if(i>=TILES.length){$("msg").textContent="Nenhum servidor de mapa respondeu. Tente de novo mais tarde.";return}
+  if(tileLayer)map.removeLayer(tileLayer);
+  var ok=0,bad=0,t=TILES[i];
+  var layer=L.tileLayer(t.url,t.opt);tileLayer=layer;
+  layer.on("tileload",function(){ok++});
+  layer.on("tileerror",function(){if(tileLayer!==layer)return;bad++;if(!ok&&bad>=4)addTiles(i+1)});   // vários erros sem nenhum sucesso → troca
+  layer.addTo(map);
+}
+function buildMap(){
+  $("mapmsg").remove();
+  map=L.map("map",{zoomControl:true}).setView([-27.60,-48.50],11);
+  addTiles(0);
+  BARS.forEach(function(b){
+    var icon=L.divIcon({className:"beer",html:'<div class="bi">🍺</div><div class="bl">'+esc(b[0])+'</div>',iconSize:[110,44],iconAnchor:[55,14],popupAnchor:[0,-12]});
+    var m=L.marker([b[2],b[3]],{icon:icon,title:b[0]}).addTo(map);
+    m.bindPopup(function(){return popupHTML(b)});
+    markers.push({m:m,w:Math.min(110,b[0].length*6+6)});
+  });
+  map.on("zoomend moveend",placeLabels);placeLabels();
+  updateMe(true);
+}
+var centerNext=true; // centraliza no usuário na primeira posição recebida com o mapa aberto
+// Mostra o nome embaixo de cada 🍺, pulando só os nomes que ficariam por cima de outros
+var markers=[];
+function placeLabels(){
+  if(!map)return;
+  var b=map.getBounds().pad(0.2),used=[];
+  markers.forEach(function(o){
+    var el=o.m.getElement();if(!el)return;var lb=el.querySelector(".bl");if(!lb)return;
+    var ll=o.m.getLatLng();
+    if(!b.contains(ll)){lb.style.visibility="hidden";return}
+    var pt=map.latLngToLayerPoint(ll),r={x1:pt.x-o.w/2,x2:pt.x+o.w/2,y1:pt.y+14,y2:pt.y+28};
+    var hit=used.some(function(u){return r.x1<u.x2&&r.x2>u.x1&&r.y1<u.y2&&r.y2>u.y1});
+    lb.style.visibility=hit?"hidden":"visible";
+    if(!hit)used.push(r);
+  });
+}
+function updateMe(center){
+  if(!map||!pos)return;
+  if(centerNext){center=true;centerNext=false}
+  var ll=[pos.latitude,pos.longitude];
+  if(!meMarker){
+    meMarker=L.marker(ll,{icon:L.divIcon({className:"",html:'<div class="me"></div>',iconSize:[18,18],iconAnchor:[9,9]}),zIndexOffset:1000,title:"Você"}).addTo(map).bindPopup("Você está aqui");
+  }else meMarker.setLatLng(ll);
+  meMarker.setPopupContent(src==="manual"?"Posição aproximada (bairro escolhido)":"Você está aqui");
+  if(pos.accuracy){
+    if(!meCircle)meCircle=L.circle(ll,{radius:pos.accuracy,color:"#2563eb",weight:1,fillOpacity:.1,interactive:false}).addTo(map);
+    else meCircle.setLatLng(ll).setRadius(pos.accuracy);
+  }else if(meCircle){map.removeLayer(meCircle);meCircle=null}
+  if(center)map.setView(ll,best&&best.d<1500?16:15);
+}
+function openMap(){
+  $("mapwrap").hidden=false;document.body.style.overflow="hidden";
+  if(!pos&&wid===null&&src!=="manual")goLoc();
+  loadLeaflet(function(){if(!map)buildMap();else{map.invalidateSize();updateMe(false)}});
+}
+$("openmap").addEventListener("click",openMap);
+$("mapclose").addEventListener("click",function(){$("mapwrap").hidden=true;document.body.style.overflow=""});
+$("mecenter").addEventListener("click",function(){
+  if(pos&&map)updateMe(true);
+  else{centerNext=true;goLoc()}
+});
+
+$("go").addEventListener("click",goLoc);
+$("ori").addEventListener("click",function(){oriAsked=true;askOri()});
+if(typeof DeviceOrientationEvent!=="undefined"&&typeof DeviceOrientationEvent.requestPermission!=="function"){startOri()}
+frame();
+</script>
+</body>
+</html>
