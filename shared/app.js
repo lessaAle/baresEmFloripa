@@ -19,7 +19,7 @@ function carregarBares(){
 function fmtN(n){return n>=1000?(n/1000).toFixed(n>=10000?0:1).replace(".",SEP())+(LANG==="en"?"":" ")+tx("km_thousand"):String(n)}
 function notaHTML(o){return o&&o.nota?'★ '+o.nota.toFixed(1).replace(".",SEP())+(o.avaliacoes?' <small>('+fmtN(o.avaliacoes)+')</small>':""):""}
 // WhatsApp para contato (código do país 55 + DDD + número, só dígitos). TROQUE pelo número real.
-var WHATS="5599999999999";
+var WHATS="5548991260817";
 function decodeFlp(){return CITY.flp.split(";").map(function(seg){var v=seg.split(","),la=0,lo=0,pts=[];
   for(var i=0;i<v.length;i+=2){if(i===0){la=+v[0];lo=+v[1]}else{la+=+v[i];lo+=+v[i+1]}pts.push([la/1e4,lo/1e4])}return pts})}
 var _rings=null;
