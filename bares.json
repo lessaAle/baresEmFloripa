@@ -1,0 +1,3524 @@
+{
+ "fonte": "Google Maps (Places)",
+ "coletado_em": "2026-12-14",
+ "escala_preco": "1=barato … 4=muito caro; null=não informado",
+ "bares": [
+  {
+   "id": 1,
+   "nome": "Bocaiuva Rooftop & Bar",
+   "bairro": "Centro",
+   "lat": -27.584811,
+   "lng": -48.546216,
+   "nota": 4.9,
+   "avaliacoes": 934,
+   "preco": null,
+   "endereco": "R. Bocaiúva, 2297 - Centro",
+   "google_place_id": "ChIJX6WGOAA5J5URXl6uNGjoebo",
+   "comentarios": [
+    "Amazing experience and there is was a bartender named Jessica she is so kind and willing to help and serve, she is wonderful and cute as well",
+    "First visit and, unfortunately, my last. As a tourist, I would not recommend this place. It is far too small for the number of people, extremely crowded…"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 2,
+   "nome": "Balbúrdia Cervejeira",
+   "bairro": "Centro",
+   "lat": -27.591996,
+   "lng": -48.562218,
+   "nota": 4.8,
+   "avaliacoes": 3017,
+   "preco": 2,
+   "endereco": "R. Alm. Lamego, 425 - Centro",
+   "google_place_id": "ChIJKa_5PSU3J5URLBsCWtRR0NA",
+   "comentarios": [
+    "Great atmosphere and live music. People were extremely friendly and welcoming. Make sure to arrive with an appetite so you can try multiple things on the menu.",
+    "The place indeed goes to the point, good beer… the star is the great selection of craft beer and the view of Floripa bridge.",
+    "Great place! Love the atmosphere, the vibe and the view!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 3,
+   "nome": "Box 32 (Mercado Público)",
+   "bairro": "Centro",
+   "lat": -27.597292,
+   "lng": -48.552978,
+   "nota": 4.3,
+   "avaliacoes": 2798,
+   "preco": 2,
+   "endereco": "Mercado Público, Box 04S - Centro",
+   "google_place_id": "ChIJF3yeVzs4J5URUAQ_xnF-G18",
+   "comentarios": [
+    "Best seafood in Floripa! Octopus risotto was the best I ever had! Shrimp stroganoff to die for! Staff is very friendly and attentive!",
+    "Located in the Mercado, this place serves delicious seafood; however, their prices are a little steep but the service is impeccable.",
+    "Great atmosphere and we had the most amazing waiter who made our stay enjoyable."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 4,
+   "nome": "Boteco Cascaes (Mercado Público)",
+   "bairro": "Centro",
+   "lat": -27.597096,
+   "lng": -48.552991,
+   "nota": 4.6,
+   "avaliacoes": 1402,
+   "preco": null,
+   "endereco": "R. Jerônimo Coelho, 60 - Box 02 N - Centro",
+   "google_place_id": "ChIJB9bt-TE5J5UR5AbpBXDes7g",
+   "comentarios": [
+    "10/10 would recommend this and come back again. Food is wonderful… Having lunch in the Mercado municipal is a must.",
+    "Also they have live music. And we liked the atmosphere.",
+    "The artisanal pilsner malt was delicious. Service was good."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 5,
+   "nome": "Delfino 146",
+   "bairro": "Centro",
+   "lat": -27.5883,
+   "lng": -48.5459,
+   "nota": null,
+   "avaliacoes": null,
+   "preco": 3,
+   "endereco": null,
+   "google_place_id": null,
+   "comentarios": [],
+   "no_google": false
+  },
+  {
+   "id": 6,
+   "nome": "Botequim Floripa",
+   "bairro": "Centro",
+   "lat": -27.591891,
+   "lng": -48.551985,
+   "nota": 4.4,
+   "avaliacoes": 1876,
+   "preco": 2,
+   "endereco": "Av. Rio Branco, 632 - Centro",
+   "google_place_id": "ChIJef6-xSQ4J5UR_Gpn0cW6YBA",
+   "comentarios": [
+    "The entire family got feijoada. It was amazing. The flavor was perfect and the portion size was good for 2 people and possibly even 3.",
+    "It's a nice little spot to sit and have a beer or a cheap glass of wine and people watch.",
+    "The food was delicious and the staff was very friendly. We had a very leisurely lunch and we were not rushed to leave the table."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 7,
+   "nome": "Boteco da Ilha",
+   "bairro": "Centro",
+   "lat": -27.58621,
+   "lng": -48.548676,
+   "nota": 4.4,
+   "avaliacoes": 1630,
+   "preco": 2,
+   "endereco": "R. Bocaiúva, 2013 - Centro",
+   "google_place_id": "ChIJCbrz9Rk4J5URHBVsHnAJ0nw",
+   "comentarios": [
+    "Typical Brazilian boteco on Avenida Beira-Mar. Good for a late-night drink with a couple of friends, maybe with some finger-food.",
+    "It's a drink bar with live music. Affordable and tasty. Recommend!",
+    "Brilliant! Florianópolis is great and Boteco da ilha is the heart beat of it."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 8,
+   "nome": "Bohô Bar & Pista",
+   "bairro": "Centro",
+   "lat": -27.599308,
+   "lng": -48.548054,
+   "nota": 5.0,
+   "avaliacoes": 698,
+   "preco": 1,
+   "endereco": "R. Victor Meirelles, 226 - Centro",
+   "google_place_id": "ChIJ78rgi505J5UR8d8FQjHXUU8",
+   "comentarios": [
+    "Been there on an awesome pub crawl with friends, nice music",
+    "Good times",
+    "Muito aesthetic"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 9,
+   "nome": "ORI Boteco Centro",
+   "bairro": "Centro",
+   "lat": -27.594187,
+   "lng": -48.561388,
+   "nota": 4.4,
+   "avaliacoes": 2233,
+   "preco": 2,
+   "endereco": "R. Henrique Valgas, 318 - Centro",
+   "google_place_id": "ChIJZ--ISQA3J5URKQO9fSyaOnQ",
+   "comentarios": [
+    "This place is super special! From the service, awesome food, incredible location, and we love the live music. The caipirinhas are just incredible!",
+    "Great place to have some happy hour, with drinks and appetizers. A typical brazilian \"buteco\". The price is fair and the food is delicious.",
+    "Great food and very affordable prices. Staff were friendly"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 10,
+   "nome": "No Class",
+   "bairro": "Centro",
+   "lat": -27.598996,
+   "lng": -48.54829,
+   "nota": 4.3,
+   "avaliacoes": 1206,
+   "preco": null,
+   "endereco": "R. Victor Meirelles, 184 - Centro",
+   "google_place_id": "ChIJs2jlyjo4J5URO9M2aB4wFew",
+   "comentarios": [
+    "Not by chance the ambiance is super underground, almost factory style. The music is great and the cocktails too.",
+    "Nice bar with good drinks and fair prices majority between R$20-30.",
+    "The place its ok but the service is terrible, it took me more than 30 minutes to get a drink…"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 11,
+   "nome": "Boteco do Alemão",
+   "bairro": "Centro",
+   "lat": -27.597212,
+   "lng": -48.547314,
+   "nota": 4.6,
+   "avaliacoes": 1233,
+   "preco": 2,
+   "endereco": "Av. Hercílio Luz, 692 - Centro",
+   "google_place_id": "ChIJ232f4Do4J5URyKq2hisJijQ",
+   "comentarios": [
+    "great price, best place to have a happy hour in the down town"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 12,
+   "nome": "Rio’s Bar",
+   "bairro": "Centro",
+   "lat": -27.597526,
+   "lng": -48.548025,
+   "nota": 4.5,
+   "avaliacoes": 627,
+   "preco": 1,
+   "endereco": "Av. Hercílio Luz, 625 - Centro",
+   "google_place_id": "ChIJ235UZR84J5URMUqwEhvazsc",
+   "comentarios": [
+    "good bar ! I love it. it's simple but very cool and cheap",
+    "Buteco Roots Bloody Roots",
+    "Local people"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 13,
+   "nome": "SELVA Bar",
+   "bairro": "Centro",
+   "lat": -27.59879,
+   "lng": -48.547565,
+   "nota": 4.4,
+   "avaliacoes": 301,
+   "preco": 1,
+   "endereco": "Av. Hercílio Luz, 449 - Centro",
+   "google_place_id": "ChIJq6A6KHI5J5UR-7zTORACaEY",
+   "comentarios": [
+    "Vibes",
+    "Me cobraram consumação por apenas sentar em uma cadeira na rua pública…",
+    "Pra começar: pedi uma porção de batata e frango, veio o frango mais duro do mundo…"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 14,
+   "nome": "Boteco Rita Maria",
+   "bairro": "Centro",
+   "lat": -27.594937,
+   "lng": -48.558913,
+   "nota": 4.7,
+   "avaliacoes": 388,
+   "preco": 2,
+   "endereco": "R. Anitta Hoepcke da Silva, 112 - Centro",
+   "google_place_id": "ChIJyz4UQkg3J5URWi8mDX7VLpI",
+   "comentarios": [
+    "Fomos numa quarta-feira pós meio-dia, atendimento muito bom… A comida esta muito boa mesmo, simples e bem feita. O preço é justo.",
+    "O boteco fica localizado dentro do Armazém Rita Maria. Ao chegarmos, pedimos uma feijoada e foi uma festa de sabores, estava incrível!",
+    "Possui ótimos pratos e drinks, além de bom atendimento."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 15,
+   "nome": "Resenhas Bar e Petiscaria",
+   "bairro": "Centro",
+   "lat": -27.594071,
+   "lng": -48.543741,
+   "nota": 4.7,
+   "avaliacoes": 285,
+   "preco": 1,
+   "endereco": "R. Hermann Blumenau, 275 - Centro",
+   "google_place_id": "ChIJdZkI4js4J5UR3xc_DZ0H0_c",
+   "comentarios": [
+    "Great place to have a drink with friends at the end of the day. Great place to lunch, best cost benefit in the area.",
+    "Atendimento impecável, com garçons extremamente queridos… A comida é simplesmente sensacional, com certeza o melhor PF que já provei.",
+    "Ótimo lugar para happy hour, recomendo muito!!!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 16,
+   "nome": "Piranhas Bar",
+   "bairro": "Centro",
+   "lat": -27.599441,
+   "lng": -48.549335,
+   "nota": 4.5,
+   "avaliacoes": 90,
+   "preco": 1,
+   "endereco": "R. Antônio (Nico) Luz, 175 - Centro",
+   "google_place_id": "ChIJ3WZGYwA5J5URdaN5zqkGb8I",
+   "comentarios": [
+    "O melhor bar do centro, drinks excelentes e acessíveis, e bom atendimento do pessoal.",
+    "Lugar super democrático ideal pra fazer esquenta pras festas e comemorar em grupo! Cerveja sempre gelada! Super receptivo com a comunidade lgbt",
+    "Top dmais"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 17,
+   "nome": "Boteco do Maicão",
+   "bairro": "Centro",
+   "lat": -27.599356,
+   "lng": -48.548005,
+   "nota": 4.5,
+   "avaliacoes": 1401,
+   "preco": 2,
+   "endereco": "R. Victor Meirelles, 230 - Centro",
+   "google_place_id": "ChIJc9coNN85J5URY5j5oOM4N8c",
+   "comentarios": [
+    "Perfect place for the perfect drink!",
+    "I liked the place and the service… But the atmosphere, music and people is awesome",
+    "Too much people. Can't even reach counter"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 18,
+   "nome": "Bar do Noel",
+   "bairro": "Centro",
+   "lat": -27.599304,
+   "lng": -48.548667,
+   "nota": 4.6,
+   "avaliacoes": 1555,
+   "preco": 2,
+   "endereco": "R. Tiradentes, 186 - Centro",
+   "google_place_id": "ChIJJTktJSU4J5URypcByUKVYKo",
+   "comentarios": [
+    "I have received the best service here I have had in a long time. I don't speak Portuguese but my server made a plan with Google translate with me…",
+    "Very good Caipirinha, veeeeery good pastels and beautiful live music",
+    "Great place to see Florianopolis downtown!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 19,
+   "nome": "Vodu Bar",
+   "bairro": "Centro",
+   "lat": -27.598816,
+   "lng": -48.548431,
+   "nota": 4.8,
+   "avaliacoes": 258,
+   "preco": 2,
+   "endereco": "R. Victor Meirelles, 154 - Centro",
+   "google_place_id": "ChIJ_e6GLmo5J5URb_K1oUnJvKU",
+   "comentarios": [
+    "An absolute treat in Florianopolis. The beers are delicious and have a varied range, from IPAs to \"Petroleum\" stouts. The staff was excellent.",
+    "What an incredible night at Voodoo Bar! The atmosphere was absolutely electric — the live music was a real highlight…",
+    "Great little bar! Really nice beer selection and super friendly staff."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 20,
+   "nome": "Centro Bugio",
+   "bairro": "Centro",
+   "lat": -27.598471,
+   "lng": -48.548734,
+   "nota": 4.7,
+   "avaliacoes": 1344,
+   "preco": 1,
+   "endereco": "R. Victor Meirelles, 112 - Centro",
+   "google_place_id": "ChIJi1c7EXQ5J5URhJpnSDK_biI",
+   "comentarios": [
+    "In the heart of old Floripa you can get some delicious beer. I got the amber ale. It was great. Plus they have many other beer options and music!",
+    "Really cool venue for some local live music.",
+    "A neat little bar and a really awesome community square next to an old abandoned schoolhouse downtown florianopolis."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 21,
+   "nome": "Casa Odara (Quilombo Urbano)",
+   "bairro": "Centro",
+   "lat": -27.598947,
+   "lng": -48.549304,
+   "nota": 4.6,
+   "avaliacoes": 83,
+   "preco": 1,
+   "endereco": "Calçadão João Pinto, 111 - Centro",
+   "google_place_id": "ChIJsUJ1C585J5UR2xRKTPqZV10",
+   "comentarios": [
+    "Lugar de energia vibrante, com pessoas de verdade, os melhores drinks, musica perfeita. Os melhores anfitriões.",
+    "Ambiente com energia gostosa, onde uma mulher sozinha, se sente segura!!!",
+    "As bebidas são uma experiência diferenciada, os eventos são bem organizados, para quem gosta de samba raiz, mais que recomendo."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 22,
+   "nome": "Bro Cave Pub",
+   "bairro": "Centro",
+   "lat": -27.599741,
+   "lng": -48.548466,
+   "nota": 4.4,
+   "avaliacoes": 871,
+   "preco": 2,
+   "endereco": "Calçadão João Pinto, 231 - Centro",
+   "google_place_id": "ChIJBQtM0iE4J5URe_WL07Pj8V4",
+   "comentarios": [
+    "On Wednesday nights, the Bro Cave Pub Karaoke sessions are open! … a welcoming atmosphere, friendly folks all around and the music is excellent.",
+    "Hip place, serving craft beer and cocktails. It's very central and lots of young people have adopted the place.",
+    "Great place. Great beer. Period."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 23,
+   "nome": "Teodoro Bar",
+   "bairro": "Centro",
+   "lat": -27.599129,
+   "lng": -48.549314,
+   "nota": 4.8,
+   "avaliacoes": 10,
+   "preco": 1,
+   "endereco": "Calçadão João Pinto, 132 - Lj 02 - Centro",
+   "google_place_id": "ChIJ_cJsnfk5J5URY98gnA0-_po",
+   "comentarios": [
+    "O Teodoro Bar é uma excelente surpresa para quem aprecia bons drinks e um ambiente descontraído.",
+    "Ótimo ambiente, bons drinks e DJs que animam a noite.",
+    "O meu preferido dentre todos os bares do centro, bom demais!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 24,
+   "nome": "Miltons Bar",
+   "bairro": "Centro",
+   "lat": -27.599743,
+   "lng": -48.548518,
+   "nota": 4.5,
+   "avaliacoes": 155,
+   "preco": null,
+   "endereco": "Calçadão João Pinto, 223 - Centro",
+   "google_place_id": "ChIJFYXxqjo4J5URVnOwYGYQOF8",
+   "comentarios": [
+    "Adoro esse boteco simples no centro de Florianópolis… cerveja muito gelada e preços justos. Pastel de camarão é delicioso.",
+    "Conhecido na localidade como o criador da melhor pimenta e melhor pastel de camarão do Brasil!",
+    "Bar que faz parte da história de muito manezinho."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 25,
+   "nome": "Quimzé Gastrobar",
+   "bairro": "Centro",
+   "lat": -27.599508,
+   "lng": -48.548742,
+   "nota": 3.7,
+   "avaliacoes": 6,
+   "preco": null,
+   "endereco": "Calçadão João Pinto, 189 - Centro",
+   "google_place_id": "ChIJV_PcDi45J5URISQHr7e5S2w",
+   "comentarios": [
+    "Um dos melhores refúgios do Centro Leste!! Atendimento excelente, ambiente agradável e preços justos.",
+    "Uma dos melhores bares do centro de Florianópolis. Comida de boteco uma delícia, cerveja trincando, atendimento excelente."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 26,
+   "nome": "Dona Jovem Bar",
+   "bairro": "Centro",
+   "lat": -27.597632,
+   "lng": -48.547717,
+   "nota": 4.7,
+   "avaliacoes": 603,
+   "preco": 1,
+   "endereco": "Av. Hercílio Luz, 636 - Centro",
+   "google_place_id": "ChIJRWYCjUk5J5URGvk7clvgpuE",
+   "comentarios": [
+    "Frequento o Dona Jovem há bastante tempo e adoro muito o ambiente! É ótimo para coisas mais casuais como dates ou happy hours.",
+    "Ótimo ambiente, música agradável… bebidas por um preço justo, comidas bem saborosas.",
+    "Best place ever"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 27,
+   "nome": "OPIUM",
+   "bairro": "Centro",
+   "lat": -27.596507,
+   "lng": -48.545632,
+   "nota": 4.7,
+   "avaliacoes": 300,
+   "preco": 2,
+   "endereco": "Av. Hercílio Luz, 892 - Centro",
+   "google_place_id": "ChIJ-8dAeac5J5UR2NeGnjAUErU",
+   "comentarios": [
+    "Best bar in Floripa! Best performances, always something different going on. Must go!",
+    "Chill atmosphere for drinks and great party later at night",
+    "The go-to dance club in Floripa!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 28,
+   "nome": "Afonso Burger Bar",
+   "bairro": "Centro",
+   "lat": -27.595818,
+   "lng": -48.544844,
+   "nota": 4.6,
+   "avaliacoes": 5276,
+   "preco": 2,
+   "endereco": "Av. Hercílio Luz, 1006 - Centro",
+   "google_place_id": "ChIJXeHtyjs4J5UReAlS1WmpOTE",
+   "comentarios": [
+    "Great place! We feel as if we are in a pub! Great drinks, several kinds of beer, very friendly environment and service!",
+    "Best chicken burger I've ever eaten in current accessible memory. Amazing. So juicy, succulent.",
+    "Super friendly staff. But the burgers are average to my opinion, nothing special."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 29,
+   "nome": "Hercilia Bar",
+   "bairro": "Centro",
+   "lat": -27.597317,
+   "lng": -48.548202,
+   "nota": 4.9,
+   "avaliacoes": 249,
+   "preco": 1,
+   "endereco": "R. Saldanha Marinho, 252 - Centro",
+   "google_place_id": "ChIJLzitJQA5J5URunMVHSxrSq0",
+   "comentarios": [
+    "Beyond the excellent menu and ambiance, what truly sets it apart is the quality of service. The entire team is incredibly attentive, friendly, and efficient.",
+    "O lugar tem um estilo bem peculiar e adorei principalmente a salinha com a parede de páginas de livros… jogos de tabuleiro e cartas.",
+    "It's really nice, very fun and a good place to make friends :)"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 30,
+   "nome": "D Passos Bar",
+   "bairro": "Centro",
+   "lat": -27.597496,
+   "lng": -48.548593,
+   "nota": 4.9,
+   "avaliacoes": 18,
+   "preco": 1,
+   "endereco": "R. Saldanha Marinho, 251 - Centro",
+   "google_place_id": "ChIJCWjlS1Q5J5URAtkzsqQ2yOM",
+   "comentarios": [
+    "Melhor ambiente do centro leste! Comida boa, combinando com espaço amplo e aconchegante.",
+    "Encontrei as bebidas bem geladas, música boa, comida feita no dia, muito boa e barata.",
+    "maravilhosaaaaa feijoada opção vegana!!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 31,
+   "nome": "Bar do Gaúcho",
+   "bairro": "Centro",
+   "lat": -27.59893,
+   "lng": -48.549853,
+   "nota": 4.5,
+   "avaliacoes": 327,
+   "preco": 1,
+   "endereco": "R. Saldanha Marinho, 14 - Centro",
+   "google_place_id": "ChIJQx2vPyU4J5URq7KbQ8UShbs",
+   "comentarios": [
+    "As a tourist i like this place they have 1Liter brama for R$10.00 and there is a nice vibe here"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 32,
+   "nome": "Janela Bar",
+   "bairro": "Centro",
+   "lat": -27.598692,
+   "lng": -48.548955,
+   "nota": 4.5,
+   "avaliacoes": 272,
+   "preco": 1,
+   "endereco": "R. Nunes Machado, 93 - Centro",
+   "google_place_id": "ChIJhcZ1tj45J5URgyl7PzU0unQ",
+   "comentarios": [
+    "Delicious and cheap cocktails and the vibe so relaxed and cool! Nice music, nice people.",
+    "Ambiente EXTREMAMENTE receptivo!!! … as bebidas são uma DELÍCIA (e baratas!)",
+    "Great burger and great vibes"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 33,
+   "nome": "Saudades Bar",
+   "bairro": "Centro",
+   "lat": -27.598988,
+   "lng": -48.548652,
+   "nota": 4.9,
+   "avaliacoes": 46,
+   "preco": 1,
+   "endereco": "R. Tiradentes, 153 - Centro",
+   "google_place_id": "ChIJp73dlT45J5URFvF9moB6hpo",
+   "comentarios": [
+    "O melhor bar do centro, sem dúvida!!! Espaço muito confortável, drinks muito bem feitos.",
+    "Super aconchegante, música boa, o atendimento acolhedor da galera, só maravilha!",
+    "Galera manda bem nos drinks! Negroni sai sempre redondo."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 34,
+   "nome": "Barra Cô Drinks e Shots",
+   "bairro": "Centro",
+   "lat": -27.599164,
+   "lng": -48.548798,
+   "nota": 4.9,
+   "avaliacoes": 49,
+   "preco": 1,
+   "endereco": "R. Tiradentes, 164 - Centro",
+   "google_place_id": "ChIJjdgG_JQ5J5URQw034o2-xvE",
+   "comentarios": [
+    "Delicious drinks, excellent service, happy music & happy vibes.",
+    "Surpreende pelo excelente custo-benefício e pela criatividade nos drinks e shots, que são o ponto alto da casa.",
+    "Experimentem o Moscow, nota 10!!! Os bartenders são muito simpáticos."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 35,
+   "nome": "Boteco da Travessa",
+   "bairro": "Centro",
+   "lat": -27.599218,
+   "lng": -48.548685,
+   "nota": 4.5,
+   "avaliacoes": 80,
+   "preco": null,
+   "endereco": "R. Tiradentes, 174 - Centro",
+   "google_place_id": "ChIJS0Sgsjo4J5URo9hw4tXYMpU",
+   "comentarios": [
+    "Service 10/10. The bar staff 10/10.",
+    "Ambiente muito legal e urbano, um contraste muito legal para Floripa. Vale a pena.",
+    "Os meninos sempre arrasam no atendimento. Valores dentro do esperado."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 36,
+   "nome": "Fala Marquinho",
+   "bairro": "Centro",
+   "lat": -27.599333,
+   "lng": -48.548642,
+   "nota": 4.4,
+   "avaliacoes": 154,
+   "preco": 1,
+   "endereco": "R. Tiradentes, 194 - Centro",
+   "google_place_id": "ChIJB_2LhpM5J5URvC75cHmA4J8",
+   "comentarios": [
+    "Fala Marquinhos é um daqueles bares que parece que você está em outro mundo, uma atmosfera muito legal mesmo.",
+    "A decoração é o máximo, os drinks são bons, o espaço é um pouco pequeno/apertado.",
+    "atendimento perfeito. as meninas são incríveis."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 37,
+   "nome": "LUZ Instalação Bar",
+   "bairro": "Centro",
+   "lat": -27.599848,
+   "lng": -48.548905,
+   "nota": 5.0,
+   "avaliacoes": 22,
+   "preco": 1,
+   "endereco": "R. Antônio (Nico) Luz, 211 - Centro",
+   "google_place_id": "ChIJGRSE5AE5J5URjkvPYLVndX8",
+   "comentarios": [
+    "Drinks autorais incríveis e muito bem feitos. O espaço é pequeno, mas aconchegante, com música boa e exposições de arte.",
+    "Por duas vezes fui no Bar da Luz e amei a música anos 80.",
+    "Os melhores drinks do centro Leste!! Atendimento ótimo."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 38,
+   "nome": "Ponto 112",
+   "bairro": "Centro",
+   "lat": -27.598698,
+   "lng": -48.548632,
+   "nota": null,
+   "avaliacoes": null,
+   "preco": null,
+   "endereco": "R. Nunes Machado, 112 - Centro",
+   "google_place_id": "ChIJpdoU2l45J5URGtr6VJrEv3Y",
+   "comentarios": [],
+   "no_google": true
+  },
+  {
+   "id": 39,
+   "nome": "Eden Beer Centro",
+   "bairro": "Centro",
+   "lat": -27.598743,
+   "lng": -48.548652,
+   "nota": 4.5,
+   "avaliacoes": 45,
+   "preco": 1,
+   "endereco": "R. Nunes Machado, 108 - Centro",
+   "google_place_id": "ChIJbT1tsDM5J5URmJ_eDJ9G0BE",
+   "comentarios": [
+    "Para quem gosta de cerveja é o lugar certo! O Eden Beer tem combos de cerveja que vale muito a pena.",
+    "Bato ponto todo fim de semana. Chopp maravilhoso e com preço justo. Atendimento excelente!",
+    "Amoo todos os chopps e as pessoas que atendem são sempre muito alto astral! Melhor preço do centro!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 40,
+   "nome": "Local Bar",
+   "bairro": "Centro",
+   "lat": -27.59911,
+   "lng": -48.547792,
+   "nota": 5.0,
+   "avaliacoes": 8,
+   "preco": null,
+   "endereco": "Av. Hercílio Luz, 399 - Centro",
+   "google_place_id": "ChIJU5Yc6vk5J5URIaU0BPjdbmM",
+   "comentarios": [
+    "Local divertido, os donos são super queridos, me sinto em casa quando vou lá. Música boa é bebidas com preço justo.",
+    "Ótimo local, música boa, bebida com preço justo e atendimento excepcional! Seguro para todos os públicos.",
+    "Top demais! Vale muito a pena! Os drinks são maravilhosos!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 41,
+   "nome": "Side Quest Bar Gamer",
+   "bairro": "Centro",
+   "lat": -27.597584,
+   "lng": -48.546907,
+   "nota": 5.0,
+   "avaliacoes": 42,
+   "preco": 2,
+   "endereco": "R. Fernando Machado, 187 - Centro",
+   "google_place_id": "ChIJ_TAHoBk5J5UR4kFIpY8D7mE",
+   "comentarios": [
+    "Great bar with nice games, super friendly waiters and a stunning interior!",
+    "A proposta do lugar é genial! … ficamos impressionados com a qualidade dos drinks e dos lanches, vale muito a pena vir com amigos que curtem videogame.",
+    "MEU LUGAR FAVORITO… 2 anos morando em Florianópolis e o melhor hambúrguer que comi aqui é do Side Quest!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 42,
+   "nome": "Meu Pai Sinuca e Bar",
+   "bairro": "Centro",
+   "lat": -27.597248,
+   "lng": -48.548112,
+   "nota": 5.0,
+   "avaliacoes": 198,
+   "preco": 1,
+   "endereco": "R. Fernando Machado, 70 - Centro",
+   "google_place_id": "ChIJv-hlsVY5J5UR_Is2re6SElE",
+   "comentarios": [
+    "Top feioooooo",
+    "Tudooo",
+    "Legal"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 43,
+   "nome": "Borogodó da Ilha",
+   "bairro": "Centro",
+   "lat": -27.594389,
+   "lng": -48.544501,
+   "nota": 4.7,
+   "avaliacoes": 400,
+   "preco": 2,
+   "endereco": "Jardim Pref. Olívio Amorim, 150 - Centro",
+   "google_place_id": "ChIJOVU5I2Q5J5URP2HngzfKCF0",
+   "comentarios": [
+    "Excellent music and great food",
+    "Really great samba music played by local musicians",
+    "Decent food & service, but more importantly a great place for live music."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 44,
+   "nome": "Wooden Tap Beer",
+   "bairro": "Centro",
+   "lat": -27.591542,
+   "lng": -48.548783,
+   "nota": 4.8,
+   "avaliacoes": 1893,
+   "preco": 2,
+   "endereco": "Tv. Albertina Ganzo, 33 - Centro",
+   "google_place_id": "ChIJF-HFyiI4J5URURwP515flQo",
+   "comentarios": [
+    "Very nice brewery that works with a \"tap\" style. You receive a card and pour as much beer as you want from roughly 20 taps. I had four different ones, all good, final tab less than R$ 100.",
+    "A stylish place to hang out; there are many types of artisanal draft on tap, and friendly service.",
+    "Awesome place to chill and pull your own pints."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 45,
+   "nome": "Café Bar do Largo da Alfândega",
+   "bairro": "Centro",
+   "lat": -27.598309,
+   "lng": -48.551437,
+   "nota": 4.4,
+   "avaliacoes": 626,
+   "preco": 2,
+   "endereco": "Largo da Alfândega, 142 - Centro",
+   "google_place_id": "ChIJAZZo74c5J5UR029u2WqRA_k",
+   "comentarios": [
+    "Amazing food and drinks! The shrimp risotto was so tasty and the staff was very accommodating",
+    "Show de Bola. Lugar super show no centro de Florianópolis... Aquele chopp bem gelado...",
+    "The live music is unbearable, obnoxiously loud and makes it difficult to enjoy anything."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 46,
+   "nome": "Dona Delícia Restaurante & Bar",
+   "bairro": "Centro",
+   "lat": -27.594707,
+   "lng": -48.554831,
+   "nota": 4.4,
+   "avaliacoes": 566,
+   "preco": 2,
+   "endereco": "R. Felipe Schmidt, 554 - Centro",
+   "google_place_id": "ChIJA9Y9niE4J5URt5d77T-rETM",
+   "comentarios": [
+    "Count on adding payment for the tip and for the music as long as it plays. No one mentions it at the beginning, so your bill will be bigger than what you see on the menu.",
+    "very noisy, customers behave impolitely there",
+    "Show"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 47,
+   "nome": "Vitória Bar",
+   "bairro": "Centro",
+   "lat": -27.594763,
+   "lng": -48.556772,
+   "nota": 4.6,
+   "avaliacoes": 54,
+   "preco": 1,
+   "endereco": "R. Conselheiro Mafra, 704 - Centro",
+   "google_place_id": "ChIJd7p1TyA4J5URG5uz2ft4xAg",
+   "comentarios": [
+    "Sou um entusiasta de experimentar restaurantes com preços acessíveis no centro… este foi o MELHOR restaurante de buffet livre que já tive o prazer de degustar!",
+    "Melhor comida que você vai encontrar no centro de Florianópolis.",
+    "Excelente! Bar raiz bem perto da rodoviária, 27$ o buffet livre."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 48,
+   "nome": "Estimada Trapiche",
+   "bairro": "Centro",
+   "lat": -27.587393,
+   "lng": -48.556357,
+   "nota": 4.3,
+   "avaliacoes": 219,
+   "preco": 2,
+   "endereco": "Praça de Portugal - Av. Beira Mar Norte - Centro",
+   "google_place_id": "ChIJCZKFg0o5J5URVYlkOPPywyU",
+   "comentarios": [
+    "Atendimento muito atencioso e simpático… Drinks bem gostosos e geladíssimos… Música ao vivo sem atrapalhar a conversa, amamos!!",
+    "Atendimento ótimo, drinks maravilhosos.. lugar tranquilo, bom pra descansar e passeio, recomendo !",
+    "Expencive and bad - why would you go there? The coco is made of plastic and they ask 18R$ on the beach"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 49,
+   "nome": "Tree House Bar",
+   "bairro": "Lagoa da Conceição",
+   "lat": -27.605315,
+   "lng": -48.466362,
+   "nota": 4.8,
+   "avaliacoes": 32,
+   "preco": 3,
+   "endereco": "R. Henrique Vera do Nascimento, 255 - Lagoa da Conceição",
+   "google_place_id": "ChIJZ9ypv4U_J5URs72DkufTHcI",
+   "comentarios": [
+    "Meu lugar favorito na Lagoa da Conceição! … O ambiente é lindo, super alto astral, com uma energia maravilhosa e uma vista para a lagoa de tirar o fôlego!",
+    "Se você curte música boa, precisa conhecer esse lugar. A banda de jazz dita o ritmo da noite com um som de primeiríssima.",
+    "A atmosfera do Tree bar é única em Florianópolis! Com vista incrível da lagoa e ótimos drinks."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 50,
+   "nome": "Boni’s Bar",
+   "bairro": "Lagoa da Conceição",
+   "lat": -27.608504,
+   "lng": -48.441753,
+   "nota": 4.5,
+   "avaliacoes": 7617,
+   "preco": 2,
+   "endereco": "Av. Pref. Acácio Garibaldi São Thiago, 67 - Lagoa da Conceição",
+   "google_place_id": "ChIJ37mFmbw-J5URJlNBtg4RXX0",
+   "comentarios": [
+    "The place is very nice and quiet, perfect to disconnect with great views of the lake, great attention.",
+    "Beautiful scenery and food was divine. Had the Moqueca… a classic Brazilian seafood stew.",
+    "Beautiful Lagoa views, delicious food, and a magical atmosphere at night."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 51,
+   "nome": "Liffey Lagoa",
+   "bairro": "Lagoa da Conceição",
+   "lat": -27.604573,
+   "lng": -48.46748,
+   "nota": 4.8,
+   "avaliacoes": 172,
+   "preco": 1,
+   "endereco": "R. Manoel Severino de Oliveira, 606 - Lagoa da Conceição",
+   "google_place_id": "ChIJB72X86E_J5UR2mM7yjj-8hk",
+   "comentarios": [
+    "The best beers I've ever tasted! I tried Liffey Sexy Berry, Ice Citrus, and Liffey Tropical Gose — each a unique experience.",
+    "They have a large selection of beer taps to choose from. I would recommend dropping in if in the area.",
+    "Great beer and friendly staff"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 52,
+   "nome": "A Baleeira",
+   "bairro": "Lagoa da Conceição",
+   "lat": -27.609592,
+   "lng": -48.443382,
+   "nota": 4.5,
+   "avaliacoes": 1052,
+   "preco": 2,
+   "endereco": "Av. das Rendeiras, 2136 - Lagoa da Conceição",
+   "google_place_id": "ChIJ2fsZ-YE-J5URwSNQd1RfRu4",
+   "comentarios": [
+    "Amazing place with the best prices for food and drinks around that area. The food is really delicious and the staff friendly and helpful.",
+    "A great afternoon here the guy on the guitar was great lovely cold beer and great caipirinha",
+    "Hearty portions, good food. Caipiriña with cachaça especially tasty!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 53,
+   "nome": "Bar DeRaiz",
+   "bairro": "Lagoa da Conceição",
+   "lat": -27.622714,
+   "lng": -48.448805,
+   "nota": 4.5,
+   "avaliacoes": 3436,
+   "preco": 2,
+   "endereco": "Av. Pref. Acácio Garibaldi São Thiago, 1777 - Lagoa da Conceição",
+   "google_place_id": "ChIJUSbgoTo8J5URNLrZS5NaFHs",
+   "comentarios": [
+    "love love love! All locals. Samba. No tourists. Except us! Great band. Very affordable booze.",
+    "Medium-sized semi-open air samba club with live music… R$20 cover, and drink packages like R$35 for 2 shots of rum & one coke.",
+    "Awesome place my top 1 in nightlife in Joaquina"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 54,
+   "nome": "Rufus Bar",
+   "bairro": "Lagoa da Conceição",
+   "lat": -27.604503,
+   "lng": -48.466224,
+   "nota": 4.6,
+   "avaliacoes": 2203,
+   "preco": 2,
+   "endereco": "R. Manoel Isidoro da Silveira, 655 - Lagoa da Conceição",
+   "google_place_id": "ChIJf37l-vo_J5URcWjwKqDdbSM",
+   "comentarios": [
+    "Really enjoyed this place! The burger was good, but the beer was definitely the highlight.",
+    "The atmosphere is friendly and relaxed. With live music playing, it gets even better. It has a wide variety of craft beers.",
+    "Delicious burger and great beers, so many options! Shame that they have a mandatory tip (they don't even ask)"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 55,
+   "nome": "O Araçá Botequim",
+   "bairro": "Lagoa da Conceição",
+   "lat": -27.600106,
+   "lng": -48.470596,
+   "nota": 4.6,
+   "avaliacoes": 693,
+   "preco": 2,
+   "endereco": "R. Manoel Severino de Oliveira, 19 - Lagoa da Conceição",
+   "google_place_id": "ChIJS8SIDns_J5URAbZeiYzBlEE",
+   "comentarios": [
+    "Worth the walk slightly away from the rest; the beautiful, warm atmosphere and great live music make this a definite winner!",
+    "Such amazing, cozy, outstanding place! Live music of different genres during the whole week.",
+    "A beautiful old wood architecture, very nice indoors, and nice patio… They give you an electronic card for your tab."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 56,
+   "nome": "Tarrafada",
+   "bairro": "Lagoa da Conceição",
+   "lat": -27.609609,
+   "lng": -48.446685,
+   "nota": 4.8,
+   "avaliacoes": 336,
+   "preco": 2,
+   "endereco": "Av. das Rendeiras, 1796 - Lagoa da Conceição",
+   "google_place_id": "ChIJpeF96ts_J5URfJnHdcN6Wbw",
+   "comentarios": [
+    "Absolutely loved this little restaurant! The view is unreal, the service was excellent… the real highlight was the shrimp pastel.",
+    "YUM yum yum. Everything we ate here was so good — fish platter and sandwiches. So affordable and stunning views.",
+    "Very nice ambient, very good service, very good food!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 57,
+   "nome": "Quai 58",
+   "bairro": "Lagoa da Conceição",
+   "lat": -27.604428,
+   "lng": -48.462957,
+   "nota": 4.6,
+   "avaliacoes": 117,
+   "preco": 2,
+   "endereco": "R. Sen. Ivo D Aquino, 103 - Lagoa da Conceição",
+   "google_place_id": "ChIJQT9KyMQ_J5UR3J9eCdHOl3g",
+   "comentarios": [
+    "Excellent food, drinks, and view! … The owner, Gabi, was super friendly and attentive.",
+    "We had such a great time at Quai 58. Great views, incredible wine, impeccable service.",
+    "The food is overpriced crap. Serving is functional, but severely disorganized (and therefore slow)."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 58,
+   "nome": "Strong Vibes",
+   "bairro": "Barra da Lagoa",
+   "lat": -27.590371,
+   "lng": -48.435695,
+   "nota": 4.6,
+   "avaliacoes": 26,
+   "preco": 2,
+   "endereco": "Rod. Jorn. Manoel de Menezes, 2580 - Barra da Lagoa",
+   "google_place_id": "ChIJFyH7gQs_J5URSk2pn8v8t8E",
+   "comentarios": [
+    "Comida boa e cerveja gelada. Atendimento excelente. Estive no almoço e no jantar e os pratos valeram demais tanto pelo preço quanto pela qualidade.",
+    "Visual belíssimo da Lagoa da Conceição! O melhor Ceviche que já provei, chopp artesanal, atendimento primoroso.",
+    "Local muito bem arranjado, o atendimento da moça foi maravilhoso."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 59,
+   "nome": "Gabriel do Mar",
+   "bairro": "Barra da Lagoa",
+   "lat": -27.57522,
+   "lng": -48.424975,
+   "nota": 4.5,
+   "avaliacoes": 578,
+   "preco": 2,
+   "endereco": "R. Prof. Abelardo Souza, 23 - Barra da Lagoa",
+   "google_place_id": "ChIJ04_HC9c_J5UR3qBK8dJB3Q4",
+   "comentarios": [
+    "Beautiful ambiance and decoration. Friendly service. Cocktails exquisitely decorated and delicious. A great escape place any night.",
+    "Delicious pizza, nice cocktails, good food for reasonable price.",
+    "The place is very small, five tables inside and a few more outside. Gets a bit crowded."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 60,
+   "nome": "Quintal do Zélão",
+   "bairro": "Barra da Lagoa",
+   "lat": -27.575367,
+   "lng": -48.428199,
+   "nota": 5.0,
+   "avaliacoes": 29,
+   "preco": 2,
+   "endereco": "R. Altamiro Barcelos Dutra, 1323 - Barra da Lagoa",
+   "google_place_id": "ChIJ__d004U_J5URAcQeIBW6SWA",
+   "comentarios": [
+    "Eu amei, a comida é bem caseira e muita saborosa! Pedi o PF, custo benefício é nota 10",
+    "Os donos fazem você se sentir no quintal de casa; o atendimento é super acolhedor e a comida é feita com muito amor.",
+    "Very good value for money, very homemade and very good service."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 61,
+   "nome": "Bar da Ju",
+   "bairro": "Barra da Lagoa",
+   "lat": -27.579179,
+   "lng": -48.426603,
+   "nota": 4.7,
+   "avaliacoes": 140,
+   "preco": 2,
+   "endereco": "R. Raulino Hermógenes Coelho, 36 - Barra da Lagoa",
+   "google_place_id": "ChIJiZ_EhUQ-J5URJ1PII8jV9BI",
+   "comentarios": [
+    "What a wonderful place! The owner, Ju, is a really friendly person! Just in front of the canal.... perfect!",
+    "Amo demais! Ju é um amor e cozinha com carinho. Pastel de camarão, lula a milanesa, camarão a dorê, Heineken gelada."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 62,
+   "nome": "Tanoa",
+   "bairro": "Campeche",
+   "lat": -27.698446,
+   "lng": -48.49148,
+   "nota": 4.4,
+   "avaliacoes": 1168,
+   "preco": null,
+   "endereco": "Rua da Coruja, 200 - Campeche",
+   "google_place_id": "ChIJgcUDZgA7J5URxmDBUClCiww",
+   "comentarios": [
+    "Beautiful place, outstanding view of the beach, this restaurant is almost like a little resort… A little pricy compared to other places, but super worth every penny.",
+    "Excellent service, the people there are so nice. Food was also really good… the espresso coffee is really on another level",
+    "Food takes a long time to be delivered, which is fine when you are relaxing."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 63,
+   "nome": "67 Restaurante & Bar",
+   "bairro": "Campeche",
+   "lat": -27.686992,
+   "lng": -48.485642,
+   "nota": 4.6,
+   "avaliacoes": 84,
+   "preco": 1,
+   "endereco": "Av. Pequeno Príncipe, 2866 - Campeche",
+   "google_place_id": "ChIJkW98lQY7J5URWypXD6QSuy4",
+   "comentarios": [
+    "Amo o 67 Bar, melhor bar do Sul da ilha, um clima delicioso, feliz, familiar, atendimento nota mil, música ao vivo, cerveja sempre gelada.",
+    "Servem um almoço com comida caseira deliciosa a partir de R$25,00 (arroz, feijão, salada, maionese, peixe ou frango).",
+    "ambiente aconchegante e atendimento top! comida caseira muito gostosa… preço justo!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 64,
+   "nome": "Zeca Bar",
+   "bairro": "Campeche",
+   "lat": -27.689901,
+   "lng": -48.481938,
+   "nota": 4.5,
+   "avaliacoes": 3617,
+   "preco": 2,
+   "endereco": "Av. Pequeno Príncipe, 3348 - Campeche",
+   "google_place_id": "ChIJbfyx5ls7J5URIOPkUJSxn2U",
+   "comentarios": [
+    "The most gorgeous view I have ever had from a restaurant and some of the best seafood and service I have had in Brazil",
+    "It was one of the best meals we had in Florianópolis! We got lots of food, and every dish was worth.",
+    "This is a really reliable and traditional spot right in front of the beach… the meals for 2 serve about 3 people."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 65,
+   "nome": "Paradoxo de Fermi",
+   "bairro": "Campeche",
+   "lat": -27.679555,
+   "lng": -48.495906,
+   "nota": 4.7,
+   "avaliacoes": 377,
+   "preco": 2,
+   "endereco": "Av. Pequeno Príncipe, 1390 - Campeche",
+   "google_place_id": "ChIJ9ciufwk7J5URN79BVa-y54U",
+   "comentarios": [
+    "If you like good craft and kinda experimental beers you must visit Fermi when you visit Floripa.",
+    "The choice was excellent, and the staff could not have been more helpful in guiding me to help me make my choice.",
+    "It's an amazing place for lunch, they serve great meals, for all tastes. At night you have drinks and snacks."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 66,
+   "nome": "Green Island Sports Bar",
+   "bairro": "Campeche",
+   "lat": -27.699957,
+   "lng": -48.509753,
+   "nota": 5.0,
+   "avaliacoes": 25,
+   "preco": 2,
+   "endereco": "Oka Floripa - SC-405, 4397 - Campeche",
+   "google_place_id": "ChIJT09YA7E7J5UR84YkivjzlD8",
+   "comentarios": [
+    "Chope gelado, venho sempre ver o jogo do Mengão! Ótimo atendimento do Fernando, sempre educado e prestativo!",
+    "Chopp geladinho sempre, caipirinha de morango nota 10!!!",
+    "Atendimento maravilhoso do Fernando e do Henrique… Melhor rolê do final de semana"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 67,
+   "nome": "Fisherman Bar",
+   "bairro": "Campeche",
+   "lat": -27.68862,
+   "lng": -48.484399,
+   "nota": 4.5,
+   "avaliacoes": 135,
+   "preco": null,
+   "endereco": "R. das Corticeiras, 64 - Campeche",
+   "google_place_id": "ChIJvcj351s7J5URLXroC7CN2JY",
+   "comentarios": [
+    "My favorite bar anywhere. Welcoming, friendly atmosphere for everyone in magical Campeche. Adilson is the kindest host and makes a killer caipirinha.",
+    "Most wonderful neighborhood bar. Rustic potatoes are amazing.",
+    "It's a simple bar where you'll find locals and a few tourists. A typical bar for a cold beer and a simple bite to eat."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 68,
+   "nome": "Vizu Parrilla Bar",
+   "bairro": "Campeche",
+   "lat": -27.682687,
+   "lng": -48.481862,
+   "nota": 4.7,
+   "avaliacoes": 2163,
+   "preco": 4,
+   "endereco": "Av. Campeche, 710 - Campeche",
+   "google_place_id": "ChIJUaPxC8o7J5UR6tIwpWNSSbA",
+   "comentarios": [
+    "Delicious steak that includes two side dishes (great value!) … Beautiful lawn seating to enjoy sunset",
+    "The food was excellent! The atmosphere incredible. The staff exceptional!",
+    "amazing steak and nice people. Meat perfectly cooked"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 69,
+   "nome": "PIPE GastroPub",
+   "bairro": "Campeche",
+   "lat": -27.668277,
+   "lng": -48.481215,
+   "nota": 4.7,
+   "avaliacoes": 56,
+   "preco": 2,
+   "endereco": "Av. Campeche, 2328 - Campeche",
+   "google_place_id": "ChIJ7UXnDAI7J5URDx5RqWdJaXg",
+   "comentarios": [
+    "Pipe Gastropub truly feels like home… My absolute favorite is the grill on Saturdays and Sundays. The amount of meat is wild.",
+    "Great meat, sides and atmosphere. Prices are more than fair for what you get.",
+    "Proposta sensacional de churrasco aos finais de semana… o melhor custo benefício do sul da ilha."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 70,
+   "nome": "Garden Family & Friends",
+   "bairro": "Campeche",
+   "lat": -27.661736,
+   "lng": -48.479657,
+   "nota": 4.4,
+   "avaliacoes": 1124,
+   "preco": null,
+   "endereco": "Av. Campeche, 3050 - Campeche",
+   "google_place_id": "ChIJ45lc0cA7J5URqNpWIfDJbdE",
+   "comentarios": [
+    "One of my favourite places in the WORLD right now! Awesome atmosphere and nice people all around.",
+    "A great new place that brings together a bit of sport (beach tennis, gym) and a more classy food court and drinks — pour your own beers on demand.",
+    "Great food, service, and atmosphere. It is family oriented and in certain days, they have live music"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 71,
+   "nome": "Ori Boteco Campeche",
+   "bairro": "Campeche",
+   "lat": -27.678595,
+   "lng": -48.496564,
+   "nota": 4.7,
+   "avaliacoes": 1751,
+   "preco": 1,
+   "endereco": "Av. Pequeno Príncipe, 1279 - Campeche",
+   "google_place_id": "ChIJyRuZaAA7J5URk2ZTuPT1A7w",
+   "comentarios": [
+    "Great pub. Lots of drinks and beer options and the food is very tasty but nearly everything is fried.",
+    "We loved the food and service, thanks!",
+    "Great food, and good service! … And don't forget the desserts!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 72,
+   "nome": "Estação Campeche",
+   "bairro": "Campeche",
+   "lat": -27.688943,
+   "lng": -48.481406,
+   "nota": 4.6,
+   "avaliacoes": 16,
+   "preco": null,
+   "endereco": "Av. Pequeno Príncipe - Campeche",
+   "google_place_id": "ChIJ3TsYbOA9J5UR3-1_0yPMREk",
+   "comentarios": [
+    "Great view",
+    "Lugar maravilloso, pessoas incriveis, cardapio bem variado, super indico",
+    "Pedido demora muito, tem que buscar as coisas no quiosque. Porções bem pequenas e caras."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 73,
+   "nome": "Lua Cheia Bar",
+   "bairro": "Campeche",
+   "lat": -27.686706,
+   "lng": -48.489491,
+   "nota": 4.9,
+   "avaliacoes": 60,
+   "preco": 1,
+   "endereco": "R. Auroreal - Campeche Leste",
+   "google_place_id": "ChIJW9FqMQw7J5URIjF_VscFKPI",
+   "comentarios": [
+    "É o melhor Bar do Campeche! Comidas, bebidas, atendimento e som maravilhoso!",
+    "The burger with calabresa sausage is absolutely delicious; we highly recommend it.",
+    "Excellent food, everyone was super friendly, affordable prices, and generous portions"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 74,
+   "nome": "Taberna Garten",
+   "bairro": "Campeche",
+   "lat": -27.70079,
+   "lng": -48.511045,
+   "nota": 4.9,
+   "avaliacoes": 118,
+   "preco": 2,
+   "endereco": "Rod. Francisco Magno Vieira - SC-405, 4350 - Campeche",
+   "google_place_id": "ChIJX4nWiKk7J5URCBfXOVs5mhU",
+   "comentarios": [
+    "Melhor hambúrguer que já comi e olha que é vegetariano. Chopp excelente e um lugar relaxante.",
+    "O lugar é muito aconchegante, e os chopps e a comida maravilhosa! A quesadilla simplesmente perfeita.",
+    "The karaoke and atmosphere made for a fun night… However, I wasn't prepared for the fully vegetarian menu."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 75,
+   "nome": "Bodega Beach",
+   "bairro": "Campeche",
+   "lat": -27.678149,
+   "lng": -48.497803,
+   "nota": 5.0,
+   "avaliacoes": 2,
+   "preco": null,
+   "endereco": "Av. Pequeno Príncipe, 1121 - Campeche",
+   "google_place_id": "ChIJIQt30gY7J5URQ5bLLZ2RkFs",
+   "comentarios": [],
+   "no_google": true
+  },
+  {
+   "id": 76,
+   "nome": "Cusco Rangos & Drinks",
+   "bairro": "Campeche",
+   "lat": -27.678598,
+   "lng": -48.496553,
+   "nota": 4.8,
+   "avaliacoes": 138,
+   "preco": 2,
+   "endereco": "Av. Pequeno Príncipe, 1277 - Campeche",
+   "google_place_id": "ChIJO0WMIhU7J5URK4QbfPaQFgU",
+   "comentarios": [
+    "Awesome spot! Check it out… Can't go wrong here, and very nice staff",
+    "Excelente opção para almoço no coração do Campeche. Buffet focado em acompanhar de forma precisa o acompanhamento da maravilhosa parmegiana.",
+    "Gosto muito do buffet do Cusco… a Parmegiana com certeza é a melhor da ilha!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 77,
+   "nome": "Fixe Lounge",
+   "bairro": "Campeche",
+   "lat": -27.67229,
+   "lng": -48.506517,
+   "nota": 4.3,
+   "avaliacoes": 12,
+   "preco": null,
+   "endereco": "Rod. Francisco Magno Vieira, 1259 - Campeche",
+   "google_place_id": "ChIJ36JGMQg7J5URxY4MT1WD4Ns",
+   "comentarios": [
+    "Lugar bem tranquilo, tem ar condicionado, tv para olhar jogos, alguns lounge e narguilé!! Preço muito bom da sessão e é bom o narguile",
+    "Toppp ambiente acolhedor bebidas topp preço acessível atendimento nota 10!!",
+    "Melhor lugar do sul da ilha"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 78,
+   "nome": "Cervejaria UNIKA",
+   "bairro": "Campeche",
+   "lat": -27.69963,
+   "lng": -48.510744,
+   "nota": 5.0,
+   "avaliacoes": 24,
+   "preco": 2,
+   "endereco": "Rod. Francisco Magno Vieira, 4397 - Campeche",
+   "google_place_id": "ChIJ3S6ocxc7J5URF27JkhyU-nE",
+   "comentarios": [
+    "Atendimento excelente, burguer delicioso, ambiente muito agradável. Muitas opções de chopp e cervejas especiais.",
+    "Experiência incrível! O atendimento, a comida, as cervejas, tudo foi impecável.",
+    "Comida excelente! A cerveja melhor ainda! Ótimo atendimento também!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 79,
+   "nome": "Boteco Tio Gether’s",
+   "bairro": "Morro das Pedras",
+   "lat": -27.70648,
+   "lng": -48.502197,
+   "nota": 4.8,
+   "avaliacoes": 395,
+   "preco": 2,
+   "endereco": "R. Manoel Pedro Vieira, 1255 - Morro das Pedras",
+   "google_place_id": "ChIJy36jt_E7J5UReIaFZpl-WTA",
+   "comentarios": [
+    "Fun place with great live music! Perfect for dates and to go with friends.",
+    "Super chill bar, if you stay in campeche, floripa, definitely check it out!",
+    "Amazing place very lovely… full of joyeux people it was sensational !!!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 80,
+   "nome": "Hawaii Florianópolis",
+   "bairro": "Morro das Pedras",
+   "lat": -27.70645,
+   "lng": -48.502605,
+   "nota": 4.4,
+   "avaliacoes": 700,
+   "preco": 2,
+   "endereco": "R. Francisco Viêira, 492 - Morro das Pedras",
+   "google_place_id": "ChIJlbXYeDc7J5URdMWeHXJ_WUk",
+   "comentarios": [
+    "The pizza is delicious. The entertainment is always fantastic. Great cool beer try the October brew if you have a chance.",
+    "Amazing food and drinks, and the staff are very friendly. Definitely recommend to stop and try it",
+    "Kind staff, nice venue. Waited over an hour for a burger in a half empty restaurant."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 81,
+   "nome": "Pipe House Beach Bar",
+   "bairro": "Morro das Pedras",
+   "lat": -27.706144,
+   "lng": -48.499369,
+   "nota": 4.9,
+   "avaliacoes": 14,
+   "preco": 2,
+   "endereco": "R. Francisco Viêira, 905 - Morro das Pedras",
+   "google_place_id": "ChIJy89GO8g7J5URq7z0KVZilTc",
+   "comentarios": [
+    "Atendimento excelente, comida de qualidade, gente bonita e muita energia boa. Próximo a praia das areias é um ótimo lugar pra visitar antes ou depois da praia.",
+    "Experimentei um drink exclusivo da casa e amei. Ambiente muito astral, cheio de personalidade e atendimento de qualidade!",
+    "espaço muito agradável… terraço com vista mar ao final da tarde, e uma isca de peixe bem saborosa."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 82,
+   "nome": "Morro das Pedras Bar e Restaurante",
+   "bairro": "Morro das Pedras",
+   "lat": -27.717679,
+   "lng": -48.503905,
+   "nota": 4.4,
+   "avaliacoes": 3838,
+   "preco": 2,
+   "endereco": "Rod. Francisco Thomaz dos Santos, 2089 - Morro das Pedras",
+   "google_place_id": "ChIJox009BglJ5URO7OuuL64h1Q",
+   "comentarios": [
+    "A true hidden gem! Delicious food, huge portions, and very reasonable prices. The service is warm and attentive, and the ocean view is simply breathtaking.",
+    "Best fish in town and an amazing location — right next to the beach. Big portions, fast service",
+    "The view is beautiful, the service is friendly, but we waited AT LEAST one hour for our food on a slow Monday."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 83,
+   "nome": "Trevo Caracol",
+   "bairro": "Rio Tavares",
+   "lat": -27.649982,
+   "lng": -48.478396,
+   "nota": 4.3,
+   "avaliacoes": 80,
+   "preco": 2,
+   "endereco": "Rod. Dr. Antônio Luiz Moura Gonzaga, 2091 - Rio Tavares",
+   "google_place_id": "ChIJb7FO1gg9J5URTlwPLoSa78Q",
+   "comentarios": [
+    "Lugar que eu amo! Astral, música boa, equipe que manda muito, melhores drinks. Perfeito para apreciar uma comida e um drink com o sol se pondo. O sul da ilha precisava (:",
+    "Ambiente lindamente decorado, aconchegante, receptivo. Muito charmoso. Todos do staff muito atenciosos.",
+    "Lugar ótimo mas não barato… Os eventos são ótimos, sempre tem um set de dj diferente."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 84,
+   "nome": "Born to Beer",
+   "bairro": "Rio Tavares",
+   "lat": -27.656004,
+   "lng": -48.48494,
+   "nota": 4.6,
+   "avaliacoes": 360,
+   "preco": 2,
+   "endereco": "Rod. Dr. Antônio Luiz Moura Gonzaga, 3100 - Rio Tavares",
+   "google_place_id": "ChIJ1epL2Yk7J5URMBWTclQryZo",
+   "comentarios": [
+    "Only top-shelf beers, but only 5 options… they do science like smart people and beer like aficionados.",
+    "Local vibes",
+    "Perfect!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 85,
+   "nome": "Cervejaria Refúgio",
+   "bairro": "Rio Tavares",
+   "lat": -27.660788,
+   "lng": -48.494242,
+   "nota": 4.8,
+   "avaliacoes": 250,
+   "preco": 2,
+   "endereco": "Rod. Dr. Antônio Luiz Moura Gonzaga, 4221 - Rio Tavares",
+   "google_place_id": "ChIJ85RUTKM7J5UR6ThqxQDeAYo",
+   "comentarios": [
+    "Amazing place, with a great selection of beers brewed according to their own unique recipes, great freshly baked pizzas and a very friendly service! An outdoor seating area surrounded by lush greenery.",
+    "Excellent microbrewery. The beer is clean, fresh and well-balanced. The pizza is delicious with naturally fermented dough.",
+    "Awesome place to drink the best beer and taste some delicious pizza!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 86,
+   "nome": "Ori Boteco Rio Tavares",
+   "bairro": "Rio Tavares",
+   "lat": -27.652399,
+   "lng": -48.479019,
+   "nota": 4.8,
+   "avaliacoes": 860,
+   "preco": 2,
+   "endereco": "Rod. Dr. Antônio Luiz Moura Gonzaga, 2393 - Rio Tavares",
+   "google_place_id": "ChIJl1y4iKo7J5URPjUHc9xM1_Q",
+   "comentarios": [
+    "Carolina, Gabriel, and all staff were super friendly, helpful and professional. Great food, atmosphere and prices.",
+    "Just when I thought Campeche couldn't get any better, Bar do Ori rolls in like a friendly neighborhood hero with ice-cold beer and legendary almôndegas.",
+    "The picanha bites were mostly fat… and the potatoes took very long."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 87,
+   "nome": "Creamy Rio Tavares",
+   "bairro": "Rio Tavares",
+   "lat": -27.654951,
+   "lng": -48.483164,
+   "nota": 4.8,
+   "avaliacoes": 216,
+   "preco": 2,
+   "endereco": "Rod. Dr. Antônio Luiz de Moura Gonzaga, 2884 - Rio Tavares",
+   "google_place_id": "ChIJEypDsCE7J5UR9U1WWPp0s2M",
+   "comentarios": [
+    "Great host, great music, great beer - and the pizza - simple but delicious. Nice crowd, open community, good vibes.",
+    "Quiet place, nice people, ideal to end the day with a beer. Pizzas, skewers, beer and drinks",
+    "It is a strange bar where the customers look like they are all under 16 years old"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 88,
+   "nome": "Cervejaria Saragaço",
+   "bairro": "Rio Tavares",
+   "lat": -27.656397,
+   "lng": -48.484591,
+   "nota": 5.0,
+   "avaliacoes": 23,
+   "preco": 1,
+   "endereco": "Rod. Dr. Antônio Luiz Moura Gonzaga, 3137 - Rio Tavares",
+   "google_place_id": "ChIJccT-1DM7J5URQ__7gcOxBXs",
+   "comentarios": [
+    "Um dos melhores chopps da região hemisfério sul… Recomendo a IPA e principalmente a Hazy Ipa. Espaço kids com brinquedos ao ar livre.",
+    "Experiência excelente! O chopp é de altíssima qualidade e conta com uma grande variedade de estilos.",
+    "Definitivamente a melhor cervejaria de Florianópolis!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 89,
+   "nome": "South Island Surf Bar",
+   "bairro": "Armação",
+   "lat": -27.75134,
+   "lng": -48.501924,
+   "nota": 4.7,
+   "avaliacoes": 1528,
+   "preco": 2,
+   "endereco": "Av. Antônio Borges dos Santos, 792 - Armação do Pântano do Sul",
+   "google_place_id": "ChIJ5VQ5m14kJ5URLuQSegFMKxc",
+   "comentarios": [
+    "Amazing bar! Really great english speaking bar with on point caipirinhas! Price and quality is great.",
+    "This place have the best vibe in Armação. The attendants are very kind and helpful. The meals are delicious and have a fair price.",
+    "Great live music, very chill and cool place. Nice atmosphere and service."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 90,
+   "nome": "Alécio’s Bar",
+   "bairro": "Armação",
+   "lat": -27.751057,
+   "lng": -48.502028,
+   "nota": 4.5,
+   "avaliacoes": 723,
+   "preco": 2,
+   "endereco": "Av. Antônio Borges dos Santos, 875 - Armação do Pântano do Sul",
+   "google_place_id": "ChIJmVZwc10kJ5URtvWopK-l0cI",
+   "comentarios": [
+    "Worth 5 stars specially for the treatment. Thank Raul for the amazing afternoon and all the tips to explore SC",
+    "Great spot for a drink after getting back from Ilha do Campeche… Incredible service and welcoming staff",
+    "Relaxed beach bar and restaurant, meals or porções, usual drinks and juices"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 91,
+   "nome": "Boteco do Mano",
+   "bairro": "Armação",
+   "lat": -27.755634,
+   "lng": -48.509708,
+   "nota": 5.0,
+   "avaliacoes": 12,
+   "preco": null,
+   "endereco": "Rod. Francisco Thomaz dos Santos, 6389 - Armação",
+   "google_place_id": "ChIJg3vJts0lJ5URPOQFFjVirhc",
+   "comentarios": [
+    "Muito legal cerveja gelada e churrasco top. Churrasqueiro nota 10",
+    "Ambiente maravilhoso, Dona Noelia e seu Adriano são ótimos, recomendo muito",
+    "O mais top do sul da ilha"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 92,
+   "nome": "Bella Bar",
+   "bairro": "Armação",
+   "lat": -27.750314,
+   "lng": -48.506626,
+   "nota": 5.0,
+   "avaliacoes": 1,
+   "preco": null,
+   "endereco": "Av. Antônio Borges dos Santos, s/n - Armação",
+   "google_place_id": "ChIJJwXKQqAlJ5UR96sAedJQ4Xk",
+   "comentarios": [],
+   "no_google": true
+  },
+  {
+   "id": 93,
+   "nome": "Bar do Arante",
+   "bairro": "Pântano do Sul",
+   "lat": -27.781891,
+   "lng": -48.508061,
+   "nota": 4.5,
+   "avaliacoes": 8483,
+   "preco": 2,
+   "endereco": "R. Abelardo Otacílio Gomes, 254 - Pântano do Sul",
+   "google_place_id": "ChIJC0F4diUkJ5UR8jXTzhckZn8",
+   "comentarios": [
+    "The perfect ending for an incredible tour to Lagoinha do Leste. Incredible interior and even more beautiful view to the beach. During the sunset, a dream.",
+    "This place has a great ambience. The theme of the restaurant is an old sailors decor and all customers can stick a personalised note on the walls and ceiling.",
+    "Fresh food, cold beer. The place is decorated with small notes left by the visitors. The cachaca is free."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 94,
+   "nome": "Bar do Vadinho",
+   "bairro": "Pântano do Sul",
+   "lat": -27.782541,
+   "lng": -48.506737,
+   "nota": 4.7,
+   "avaliacoes": 2526,
+   "preco": 2,
+   "endereco": "R. Manoel Vidal, 305 - Pântano do Sul",
+   "google_place_id": "ChIJvTfW3yUkJ5UREYnVqHUBhN0",
+   "comentarios": [
+    "Great sea food restaurant! The atmosphere is amazing! Perfect stop for well deserved meal after trilha da lagoinha. Owner together with fantastic staff really takes care of each guest!",
+    "A great local experience, they have a fixed menu and everything is amazing! We also got to know the owner and his proud for the bar and his cachaca!",
+    "Great all you can eat fresh fish, good customer service, fair price."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 95,
+   "nome": "Perellos Restaurante Bar",
+   "bairro": "Pântano do Sul",
+   "lat": -27.78167,
+   "lng": -48.508435,
+   "nota": 4.9,
+   "avaliacoes": 1231,
+   "preco": 2,
+   "endereco": "Praia Pântano do Sul, 243",
+   "google_place_id": "ChIJO42UwqElJ5URGjg1uwiW878",
+   "comentarios": [
+    "Wow. This was the best octopus I ever had so far. The oysters were amazing too. Please eat here, they really do a great job!",
+    "A beautiful restaurant made full out of wood… Staff was very kind. We had some enjoyable gratin oysters and calamari!",
+    "Fast service, nice waiters, fair price and easily accessible with a beautiful view of the beach."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 96,
+   "nome": "Pedacinho do Céu",
+   "bairro": "Pântano do Sul",
+   "lat": -27.781036,
+   "lng": -48.51026,
+   "nota": 4.6,
+   "avaliacoes": 654,
+   "preco": 2,
+   "endereco": "Praia do Pântano do Sul, 430",
+   "google_place_id": "ChIJCQAAQA48J5UR09q9FXVbTHs",
+   "comentarios": [
+    "Very Nice restaurante in the island. The owner is a comandante fisherwoman. She is in charge since 30yrs here.",
+    "The best place in this beach. Awesome food, nice people, excellent service.",
+    "The deep fried prawns and swordfish are both amazing, and so is the service. Our favourite place on the beach."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 97,
+   "nome": "Porto dos Açores",
+   "bairro": "Pântano do Sul",
+   "lat": -27.781133,
+   "lng": -48.523581,
+   "nota": 4.3,
+   "avaliacoes": 569,
+   "preco": 2,
+   "endereco": "Estr. João Belarmino da Silva, 1695 - Pântano do Sul",
+   "google_place_id": "ChIJXbBVKswlJ5URuOcA4Ik1BuA",
+   "comentarios": [
+    "Love love love this little restaurant! They serve great sea food and pastels! The owners are adorable!",
+    "Really great food. The restaurant has a proper Brazilian charisma.",
+    "Fechado na quarta e quinta. Off season, only open weekends."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 98,
+   "nome": "Bar da Praia Tapera",
+   "bairro": "Tapera",
+   "lat": -27.689168,
+   "lng": -48.567235,
+   "nota": 4.6,
+   "avaliacoes": 751,
+   "preco": 2,
+   "endereco": "R. da Praia, 216 - Tapera",
+   "google_place_id": "ChIJXfU8coYwJ5URan1G_sVYtdM",
+   "comentarios": [
+    "Impressive food, very good, awesome service, I recommend 100%!!",
+    "Amo"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 99,
+   "nome": "Casa Bar Chopperia",
+   "bairro": "Costeira do Pirajubaé",
+   "lat": -27.622207,
+   "lng": -48.526074,
+   "nota": 4.5,
+   "avaliacoes": 172,
+   "preco": 1,
+   "endereco": "Costeira do Pirajubaé",
+   "google_place_id": "ChIJvUBf9pg5J5URdlvwon5wxxg",
+   "comentarios": [
+    "Amazing food & great hospitality! Best pastel in Florianópolis!",
+    "Awesome and fresh food was served and the service was super quick with a surprisingly clean environment.",
+    "Os pastéis demoraram quase 30 min para serem feitos… e estava tão encharcado de óleo."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 100,
+   "nome": "Ostradamus",
+   "bairro": "Ribeirão da Ilha",
+   "lat": -27.720022,
+   "lng": -48.564199,
+   "nota": 4.7,
+   "avaliacoes": 10145,
+   "preco": 4,
+   "endereco": "Rod. Baldicero Filomeno, 7640 - Ribeirão da Ilha",
+   "google_place_id": "ChIJp0zB1w4wJ5URHtGQ71WzQXo",
+   "comentarios": [
+    "Absolutely Fantastic Food, Amazing Oysters, and Outstanding Service! … one of the best restaurants we've visited in Florianópolis!",
+    "We were recommended this place by locals… Oysters were one of the bests I've had. Atmosphere is nice and unique. You feel like you are on a boat.",
+    "Great food. The dishes saying \"for two\" can definitely serve three people… Price is relatively high."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 101,
+   "nome": "Quiosque Caiacanga",
+   "bairro": "Ribeirão da Ilha",
+   "lat": -27.759669,
+   "lng": -48.570881,
+   "nota": 4.7,
+   "avaliacoes": 360,
+   "preco": 2,
+   "endereco": "Rod. Baldicero Filomeno, 12664 - Ribeirão da Ilha",
+   "google_place_id": "ChIJFS0CMlQvJ5URGueOOfaS_Oc",
+   "comentarios": [
+    "O lugar é simples, mas muito aconchegante, com mesas na areia e uma praia super calma… Destaque para o pastel de siri.",
+    "Esse final de semana tinha MUITO movimento… a gente precisa lembrar que eles são um quiosque de praia e não um restaurante.",
+    "Very bad experience, prices are super high for its location… very rude staff."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 102,
+   "nome": "Casita Bar",
+   "bairro": "Trindade",
+   "lat": -27.59304,
+   "lng": -48.521035,
+   "nota": 4.8,
+   "avaliacoes": 67,
+   "preco": 1,
+   "endereco": "R. Lauro Linhares, 1619 - Trindade",
+   "google_place_id": "ChIJBTDMrz85J5UR5pvGfIOzeVw",
+   "comentarios": [
+    "Um dos melhores barzinhos da Trindade, sem dúvidas! Ambiente super descontraído, lindo e bem instagramável. Os valores são justos.",
+    "Ótimo atendimento, os drinks são deliciosos e sempre tem promos! Amo ir nas terças e quartas de karaokê",
+    "Bar incrível, espaço bonito e confortável, atendimento super atencioso e rápido."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 103,
+   "nome": "Bem Bolado Lounge Bar",
+   "bairro": "Trindade",
+   "lat": -27.587841,
+   "lng": -48.523197,
+   "nota": 4.8,
+   "avaliacoes": 141,
+   "preco": 1,
+   "endereco": "R. Juvêncio Costa, 39 - Trindade",
+   "google_place_id": "ChIJgfdS6A05J5URkQ0SCjIJWn8",
+   "comentarios": [
+    "Ambiente muito bem climatizado, ótimo para dançar. Atendimento é o mais diferencial do ambiente. Melhor moscow Mule da cidade.",
+    "Fomos no forró semanal e gostamos muito do espaço, tem boa acústica, uma pista grande de dança.",
+    "Local muito bom pra dançar com bastante espaço, gente bonita, dono muito simpático."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 104,
+   "nome": "Alquimista",
+   "bairro": "Trindade",
+   "lat": -27.596771,
+   "lng": -48.522533,
+   "nota": 4.9,
+   "avaliacoes": 53,
+   "preco": 1,
+   "endereco": "R. Des. Vítor Lima, 260 - Trindade",
+   "google_place_id": "ChIJ46U_Gzo5J5UReYO02lUhYUQ",
+   "comentarios": [
+    "Ótimo lugar para happy hour, galera de bom astral. Ótima localização e lugar seguro, com atendimento de qualidade.",
+    "Experiência sempre ótima! Litrão gelado de amstel tá $19. Porção de batata sempre top.",
+    "Almoço bem servido com feijão separado e refresco incluso por um preço justo."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 105,
+   "nome": "Chopp de Litro",
+   "bairro": "Trindade",
+   "lat": -27.592521,
+   "lng": -48.519055,
+   "nota": 4.9,
+   "avaliacoes": 203,
+   "preco": 1,
+   "endereco": "Av. Me. Benvenuta, 234 - Trindade",
+   "google_place_id": "ChIJ2S5nsa05J5UR_9Bgulfi6E0",
+   "comentarios": [
+    "Local descontraído, espetinhos muitos gostosos, e chope mais gostoso ainda.",
+    "Ótimo chopp e porções bem gostosas. Adoramos ir para assistir jogo, nos sentimos muito em casa.",
+    "Lugar top, atendimento espetacular, ótima cerveja e preço justo."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 106,
+   "nome": "Desembarga",
+   "bairro": "Trindade",
+   "lat": -27.597426,
+   "lng": -48.524096,
+   "nota": 4.5,
+   "avaliacoes": 1889,
+   "preco": 2,
+   "endereco": "R. Des. Vítor Lima, 440 - Trindade",
+   "google_place_id": "ChIJz3U9j1M4J5URze26NERjR6w",
+   "comentarios": [
+    "One of the bars around UFSC, great atmosphere, good to watch games with a group of friends.",
+    "Great place to hang out with friends. Their fries with cheese and bacon is terrific!",
+    "Very good caipirinha!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 107,
+   "nome": "Bugio Trindade",
+   "bairro": "Trindade",
+   "lat": -27.596569,
+   "lng": -48.522577,
+   "nota": 4.7,
+   "avaliacoes": 1062,
+   "preco": 1,
+   "endereco": "Servidão Cristiano Vanderlei Faria, 25 - Trindade",
+   "google_place_id": "ChIJD-e2a1Q4J5URjniCeBzG9Vo",
+   "comentarios": [
+    "Best samba bar here. Amazing feijoada on Sundays!!! It has become a routine to come here with friends after university classes.",
+    "Best burger in ages… concert and free climbing wall for free… What do you want my more?",
+    "Good beer, great music, a bit crowded for dancing"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 108,
+   "nome": "Tarsila Bar de Coquetéis",
+   "bairro": "Santa Mônica",
+   "lat": -27.591433,
+   "lng": -48.511722,
+   "nota": 4.9,
+   "avaliacoes": 479,
+   "preco": 2,
+   "endereco": "R. Dr. Ylmar Corrêa, 80 - Santa Mônica",
+   "google_place_id": "ChIJkzfo6045J5URvYwJo0S2kfo",
+   "comentarios": [
+    "The absolute best drinks in the city. Possibly the continent. Must go!",
+    "Arguably the best cocktail bar in Floripa. Surroundings are stunning and bartenders very knowledgeable, we tried a dozen cocktails and all of them were impressively well balanced.",
+    "This bar had amazing and unique cocktails, my favorite one was the DiCalcacanti… The mixologist is a genius!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 109,
+   "nome": "ORI Boteco Santa Mônica",
+   "bairro": "Santa Mônica",
+   "lat": -27.590883,
+   "lng": -48.511222,
+   "nota": 4.4,
+   "avaliacoes": 3164,
+   "preco": 1,
+   "endereco": "Av. Me. Benvenuta, 1028 - Santa Mônica",
+   "google_place_id": "ChIJETr5Gis5J5URbbWzP2x9Njc",
+   "comentarios": [
+    "This place is THE spot if you wanna get great food and great drinks, however what makes it so special is their service!",
+    "Great place to meet friends, have a beer and eat their famous meat balls.",
+    "Jhonnathan was super attentive and friendly. Had great suggestions and made sure we enjoyed our drinks and meal."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 110,
+   "nome": "Didicos",
+   "bairro": "Itacorubi",
+   "lat": -27.586062,
+   "lng": -48.505897,
+   "nota": 4.7,
+   "avaliacoes": 79,
+   "preco": 1,
+   "endereco": "Itacorubi",
+   "google_place_id": "ChIJLzIXudA5J5URsUtKjZ6mZfo",
+   "comentarios": [
+    "Melhor bar universitário de Floripa te amo didico",
+    "Muito bom um bar alternativo como esse. Em meio as faculdades UDESC e UFSC. Breja gelada, sinuca e viva!!!!",
+    "O bar com cerveja barata e opções de lanche. Os donos são super gente boa."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 111,
+   "nome": "Bar Sobradinho",
+   "bairro": "Itacorubi",
+   "lat": -27.588762,
+   "lng": -48.494612,
+   "nota": 4.7,
+   "avaliacoes": 57,
+   "preco": 1,
+   "endereco": "Servidão do Palmeiras, 52 - Itacorubi",
+   "google_place_id": "ChIJQ9E5R984J5URbYOL0mHbP3Q",
+   "comentarios": [
+    "A Original mais gelada da região, eu garanto!",
+    "Bar muito divertido, terça e quinta e dia do jogo do Flamengo e outros jogos no telão, pagode, porções a preço justo, almoço de segunda a sexta.",
+    "pão fresco e salgados e um mini mercado !"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 112,
+   "nome": "Corte Bar",
+   "bairro": "Itacorubi",
+   "lat": -27.588104,
+   "lng": -48.505325,
+   "nota": 4.9,
+   "avaliacoes": 77,
+   "preco": null,
+   "endereco": "Av. Me. Benvenuta, 1666 - Itacorubi",
+   "google_place_id": "ChIJAXAh_HQ5J5URnZy3ji6uGPE",
+   "comentarios": [
+    "Phenomenal restaurant, the food is delicious, with bold choices that worked out perfectly.",
+    "Comida MARAVILHOSA! Uma mistura de sabores única e que valoriza cada ingrediente. As opções vegetarianas são incríveis também.",
+    "Preço bem justo pra qualidade e quantidade dos pratos."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 113,
+   "nome": "Chopp do Gus",
+   "bairro": "Córrego Grande",
+   "lat": -27.600959,
+   "lng": -48.501203,
+   "nota": 4.6,
+   "avaliacoes": 4953,
+   "preco": 3,
+   "endereco": "R. João Pio Duarte Silva, 1650 - Córrego Grande",
+   "google_place_id": "ChIJxSWByhk5J5UR6UI6yZkEnDs",
+   "comentarios": [
+    "Quite an experience, the staff are nice, the food are great especially the flamed fries, the draft beer is just amazing, live music every night.",
+    "Lively bar with a great deal on draft beer… Punk/Rock music and great looking girls make up for it.",
+    "Great place to go, but be ready for heavy crowds on days near the weekend or with famous local bands."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 114,
+   "nome": "Nefasta",
+   "bairro": "Córrego Grande",
+   "lat": -27.601246,
+   "lng": -48.501611,
+   "nota": 4.7,
+   "avaliacoes": 47,
+   "preco": 1,
+   "endereco": "R. João Pio Duarte Silva, 1630 - Córrego Grande",
+   "google_place_id": "ChIJ_2Vbw-E5J5UR_Us5uFms3Vk",
+   "comentarios": [
+    "Que chope gostoso, hoje, quinta feira, era happy hour de chope Viena Lager, bom demais.",
+    "Primeira vez que fui nesta cervejaria e adorei! … a cerveja é super saborosa e encorpada… bem geladinha.",
+    "The service was excellent… the best was the draft Pilsner. Their IPA options were also good."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 115,
+   "nome": "Flow Bar",
+   "bairro": "Córrego Grande",
+   "lat": -27.600312,
+   "lng": -48.515827,
+   "nota": 4.7,
+   "avaliacoes": 26,
+   "preco": 1,
+   "endereco": "R. João Pio Duarte Silva, 94 - Córrego Grande",
+   "google_place_id": "ChIJ--Js6Fo5J5UR2GnrCIkUb6o",
+   "comentarios": [
+    "Muito top a tabacaria, ambiente agradável e atendimento excepcional. Recomendo para quem é amante de Narguile.",
+    "Cerveja gelada. Música boa. Atendimento excelente. Uma mini pizza deliciosa.",
+    "Ótimo atendimento, mas os preços são extremamente altos e há pouca variedade."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 116,
+   "nome": "Centro Social da Cerveja",
+   "bairro": "Saco dos Limões",
+   "lat": -27.602337,
+   "lng": -48.526035,
+   "nota": 4.6,
+   "avaliacoes": 2309,
+   "preco": 1,
+   "endereco": "Av. César Seara, 19 - Saco dos Limões",
+   "google_place_id": "ChIJKfQk3qw5J5URuhg7fdRb75c",
+   "comentarios": [
+    "University style bar and restaurant with a vibrant crowd of young people and locals. Good prices and excellent burgers.",
+    "Good place to hang out. Good selection of beers. Popular among the local federal University students.",
+    "The house special easily serves 2 people."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 117,
+   "nome": "Boteco Zé Mané",
+   "bairro": "Coqueiros",
+   "lat": -27.613179,
+   "lng": -48.585294,
+   "nota": 4.3,
+   "avaliacoes": 3647,
+   "preco": 2,
+   "endereco": "R. Des. Pedro Silva, 2360 - Coqueiros",
+   "google_place_id": "ChIJZWusy6Q3J5URXQPSDGiMr50",
+   "comentarios": [
+    "Nice environment to chill with friends. Good service, which sometimes can be slow because the place gets very crowded. Great selection of foods and good beer.",
+    "Amazing isca de peixe! Best I've had in 10 years of living here.",
+    "Food is great but it's also very pricy. Service here is a wildcard."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 118,
+   "nome": "Out! Rooftop",
+   "bairro": "Coqueiros",
+   "lat": -27.61636,
+   "lng": -48.589638,
+   "nota": 4.5,
+   "avaliacoes": 175,
+   "preco": 2,
+   "endereco": "R. Des. Pedro Silva, 2958 - Coqueiros",
+   "google_place_id": "ChIJcXnal8A3J5UReuEvvn1agc0",
+   "comentarios": [
+    "Melhor pôr do sol de Floripa, lugar único, a varanda tem um pôr do sol incrível, os drinks autorais são excepcionais.",
+    "The best drinks in town! Also good music and food.",
+    "Excelente lugar para final de tarde e happy com os amigos! Comida muito boa!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 119,
+   "nome": "Outro Lugar",
+   "bairro": "Coqueiros",
+   "lat": -27.599141,
+   "lng": -48.574035,
+   "nota": 4.8,
+   "avaliacoes": 71,
+   "preco": 2,
+   "endereco": "R. Antônio Gomes Soares, 65 - Coqueiros",
+   "google_place_id": "ChIJcQ-MYa83J5URNXtmpaG5bN8",
+   "comentarios": [
+    "Point é o melhor after da grande floripa, ar no talo, cerveja geladassa, música boa e diversão.",
+    "Lugar maravilhoso, abertura da casa às 23:29, com voz e violão até às 2:00, em seguida começa a banda principal e vai até amanhecer...",
+    "É o preferido da finaleira da night, sem clãs, eclético, todo tipo de música e galera."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 120,
+   "nome": "Lisboa 48 Coqueiros",
+   "bairro": "Coqueiros",
+   "lat": -27.616552,
+   "lng": -48.592093,
+   "nota": 4.8,
+   "avaliacoes": 973,
+   "preco": 3,
+   "endereco": "R. Euclides da Cunha, 33 - Coqueiros",
+   "google_place_id": "ChIJ2wGRrds3J5UR8UUWPiM9QdM",
+   "comentarios": [
+    "We adored the place, service and food! John Cleiton gave us the best recommendations for an enjoyable family meal.",
+    "Lovely food!",
+    "Fish was a little too dry, perhaps a dollop of oil would have helped. Great oysters though"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 121,
+   "nome": "Recanto das Pedras",
+   "bairro": "Itaguaçu",
+   "lat": -27.617,
+   "lng": -48.592602,
+   "nota": 4.3,
+   "avaliacoes": 3637,
+   "preco": 3,
+   "endereco": "R. Des. Pedro Silva, 3275 - Itaguaçu",
+   "google_place_id": "ChIJ8ZlTFa43J5URoZlGu2t7b7k",
+   "comentarios": [
+    "Great spot for oysters and a crab dish… It is right on the water.",
+    "I had steamed shrimp, which was perfectly cooked. They had great drink options, and the service was excellent.",
+    "It's expensive and the food is not worth it (small portions)."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 122,
+   "nome": "PullBeer Choperia",
+   "bairro": "Estreito",
+   "lat": -27.588976,
+   "lng": -48.575435,
+   "nota": 4.7,
+   "avaliacoes": 209,
+   "preco": 2,
+   "endereco": "Av. Cláudio A. Barbosa, 2049 - Estreito",
+   "google_place_id": "ChIJ6fiSwXg3J5URc1WTXRbizPY",
+   "comentarios": [
+    "Ótimo lugar para confraternizar com amigos… Bem localizado, na beira-mar continental no Estreito… toda quinta tem forró e lota.",
+    "Foi excelente, fomos muito bem recebidos, o chopp muito bom… a gente põe o quanto quer no copo e aí pode experimentar vários.",
+    "Melhores shows: Banda Carona e Rádio 80!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 123,
+   "nome": "Meu Jardim Food Park",
+   "bairro": "Estreito",
+   "lat": -27.591288,
+   "lng": -48.573049,
+   "nota": 4.6,
+   "avaliacoes": 2604,
+   "preco": 2,
+   "endereco": "R. Fúlvio Aducci, 495 - Estreito",
+   "google_place_id": "ChIJK7aK7sE3J5URG0IN5GLbQRA",
+   "comentarios": [
+    "Good food, good value and the atmosphere is chill. Definitely come here if you visit Florianópolis!",
+    "Awesome place, good food (variety and quality) and amazing place for family and kids! Totally recommended",
+    "Good place, good drinks, great food options"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 124,
+   "nome": "Outside",
+   "bairro": "Balneário",
+   "lat": -27.582768,
+   "lng": -48.577162,
+   "nota": 4.3,
+   "avaliacoes": 598,
+   "preco": 2,
+   "endereco": "Av. Cláudio A. Barbosa, 24 - Balneário",
+   "google_place_id": "ChIJayjmtV43J5URMewUf636RSg",
+   "comentarios": [
+    "Top!",
+    "Vibee"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 125,
+   "nome": "Jardim dos Fuscas",
+   "bairro": "Ingleses",
+   "lat": -27.425706,
+   "lng": -48.404525,
+   "nota": 4.9,
+   "avaliacoes": 2126,
+   "preco": 1,
+   "endereco": "R. Brisamar, 370 - Ingleses Norte",
+   "google_place_id": "ChIJmdMr33xDJ5URw1Clkg3RQMo",
+   "comentarios": [
+    "Great little pub with a big garden and fantastic selection of beers and really tasty food. The location is fun and unique, inspired by a Beetle car which gives the place a cool, quirky vibe.",
+    "Good live music and tasty food right in front of an ice cream parlour, what else do you need?",
+    "The environment is amazing with excellent food and service. At Sundays they have dance class."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 126,
+   "nome": "Fusca Rosa Bar",
+   "bairro": "Ingleses",
+   "lat": -27.429924,
+   "lng": -48.397408,
+   "nota": 4.8,
+   "avaliacoes": 643,
+   "preco": 1,
+   "endereco": "R. das Gaivotas, 873 - Ingleses do Rio Vermelho",
+   "google_place_id": "ChIJXZ-86mRDJ5URB1YFqvgP6E0",
+   "comentarios": [
+    "Super fun and exciting with live music and great food!",
+    "Very good experience. Good music and service. Recommend!",
+    "Happy hour"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 127,
+   "nome": "Templar Bier",
+   "bairro": "Ingleses",
+   "lat": -27.437944,
+   "lng": -48.401343,
+   "nota": 4.5,
+   "avaliacoes": 2241,
+   "preco": 2,
+   "endereco": "Rod. Armando Calil Bulos, 6040 - Ingleses Norte",
+   "google_place_id": "ChIJp4bPqgFCJ5URld1lzM8mCjw",
+   "comentarios": [
+    "It's an amazing place, with great music and beer. The food is delicious and the bartenders are warm enough to make you feel at home.",
+    "Few types own beer. Weiss and blond are great! Live music. Honest staff and good atmosphere",
+    "Ordered a chicken burger on a Wednesday night, took 50 minutes to come…"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 128,
+   "nome": "ORI Boteco Ingleses",
+   "bairro": "Ingleses",
+   "lat": -27.43828,
+   "lng": -48.407674,
+   "nota": 4.6,
+   "avaliacoes": 1607,
+   "preco": 2,
+   "endereco": "Rod. Armando Calil Bulos, 5406 - Ingleses do Rio Vermelho",
+   "google_place_id": "ChIJuWdNZQBDJ5URzOR9ynPOzL0",
+   "comentarios": [
+    "Loved the vibe and the friendly staff! It's a great spot for friends and family, with live Brazilian music and really affordable prices",
+    "Especially the main course \"almôndega\" plus ipa draft beer it's the best combination. They have their own beer, spirits and dessert factory.",
+    "This is the place to be in Ingleses!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 129,
+   "nome": "Mahaw Coquetelaria",
+   "bairro": "Ingleses",
+   "lat": -27.434314,
+   "lng": -48.401434,
+   "nota": 5.0,
+   "avaliacoes": 214,
+   "preco": 1,
+   "endereco": "R. Luiz Elias Daux, 40 - Ingleses do Rio Vermelho",
+   "google_place_id": "ChIJv-_1aVRDJ5URrohEVwlEqAw",
+   "comentarios": [
+    "I flew from Ireland to come here. I can drink a lot but this was a STRONG cosmopolitan, HELL YEAH! I recommend.",
+    "We only stopped to visit this bar since it's located inside a food park, but they were incredible! Amazing service and absolutely amazing cocktails!",
+    "Great cocktails, garnish and taste is great!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 130,
+   "nome": "Terraço 48 Gastro Bar",
+   "bairro": "Ingleses",
+   "lat": -27.43928,
+   "lng": -48.402913,
+   "nota": 4.9,
+   "avaliacoes": 233,
+   "preco": 2,
+   "endereco": "R. Intendente João Nunes Vieira, 801 - Ingleses",
+   "google_place_id": "ChIJRZBXr_9DJ5URc8JcpMoM9ME",
+   "comentarios": [
+    "Ambiente agradável e super aconchegante. Música boa e drinks excelentes.",
+    "Atendimento excelente… O show ao vivo é muito agradável. A especialidade do lugar são os drinks… a massa [da pizza] é artesanal.",
+    "Fiz meu aniversário no Terraço e a experiência foi incrível."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 131,
+   "nome": "Laut Gastronomia e Bar",
+   "bairro": "Ingleses",
+   "lat": -27.457174,
+   "lng": -48.381435,
+   "nota": 4.3,
+   "avaliacoes": 261,
+   "preco": 2,
+   "endereco": "Estr. Ver. Onildo Lemos, 1624 - Ingleses do Rio Vermelho",
+   "google_place_id": "ChIJKRQDJEhrJ5URhNlm7BiRcuw",
+   "comentarios": [
+    "One of the best places to eat in town! The food is authentic and absolutely delicious. The owner is also very caring and friendly.",
+    "All in all a good bar/restaurant near the beach. Big portions and delicious. I highly can recommend the caipirinha!",
+    "Almost 2hr wait for pizza and the place was empty."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 132,
+   "nome": "Jack London",
+   "bairro": "Canasvieiras",
+   "lat": -27.43443,
+   "lng": -48.46012,
+   "nota": 4.3,
+   "avaliacoes": 1880,
+   "preco": null,
+   "endereco": "Av. Prof. Milton Leite da Costa, 84 - Canasvieiras",
+   "google_place_id": "ChIJ99KauJdDJ5URVMrsNmdJ6xQ",
+   "comentarios": [
+    "Beautifully decorated club, two areas one playing electronic music and another playing reggaeton and a little national funk. The smoking areas are comfortable.",
+    "Superb place if you are in a mood for some reggaeton and hispanic crowd… Downside is that there is always queue for drinks.",
+    "Expensive entrance fee"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 133,
+   "nome": "Vila Praia Lounge Bar",
+   "bairro": "Canasvieiras",
+   "lat": -27.427548,
+   "lng": -48.461886,
+   "nota": 4.7,
+   "avaliacoes": 95,
+   "preco": 2,
+   "endereco": "R. José Daux, 01 - Canasvieiras",
+   "google_place_id": "ChIJccANljxDJ5URczLd9ED0qEI",
+   "comentarios": [
+    "This is probably the best place to stay on this beach! Service is very polite and efficient and food is very good.",
+    "MELHOR ATENDIMENTO DE CANASVIEIRAS!!!! Bruno, Éric e Federico, nos proporcionaram uma experiência maravilhosa!!!!",
+    "Amazing!!!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 134,
+   "nome": "Boteco O Mané",
+   "bairro": "Canasvieiras",
+   "lat": -27.429192,
+   "lng": -48.459236,
+   "nota": 4.7,
+   "avaliacoes": 2567,
+   "preco": 2,
+   "endereco": "R. Hypólito Gregório Pereira, 593 - Canasvieiras",
+   "google_place_id": "ChIJyZA7DuRDJ5URVP7HyL16U_M",
+   "comentarios": [
+    "I like the place a lot! The atmosphere, the music, the people who works there are so nice and friendly. The food is good, beer is cold.",
+    "I only came for a drink after dinner & to watch the live music. Great place!",
+    "Portions are very large, but the food was quite greasy and heavy compared to other places."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 135,
+   "nome": "Buteco Baah Canas",
+   "bairro": "Canasvieiras",
+   "lat": -27.428336,
+   "lng": -48.458584,
+   "nota": 4.1,
+   "avaliacoes": 498,
+   "preco": null,
+   "endereco": "Av. das Nações, 700 - Canasvieiras",
+   "google_place_id": "ChIJsUqy5KdDJ5URQKgwRv3uKqE",
+   "comentarios": [
+    "Atendimento de primeira, ambiente aconchegante, para toda a família, sem falar do cardápio delicioso.",
+    "Lugar top demais super recomendo, bem atendido, comida maravilhosa, e chopp gelado",
+    "Além de bebida gelada o atendimento é perfeito: desde a recepção à despedida."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 136,
+   "nome": "Mano’s Gastrobar",
+   "bairro": "Canasvieiras",
+   "lat": -27.429024,
+   "lng": -48.459721,
+   "nota": 4.7,
+   "avaliacoes": 1612,
+   "preco": 2,
+   "endereco": "R. Dr. Antonio Prudente de Morais - Canasvieiras",
+   "google_place_id": "ChIJdYWq8l5DJ5URx0-RTMw2Cys",
+   "comentarios": [
+    "The food was really good, but the drinks were even better! They even made me a sangria, even though it wasn't on the menu.",
+    "The place feels welcoming and cozy while offering great music and three seating areas for whatever mood suits you. The servers are beyond attentive and nice.",
+    "The ceviche is delicious. The beef is a little overcooked, so ask for it rare."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 137,
+   "nome": "Giro Floripa",
+   "bairro": "Canasvieiras",
+   "lat": -27.428427,
+   "lng": -48.453656,
+   "nota": 4.8,
+   "avaliacoes": 425,
+   "preco": 2,
+   "endereco": "R. Me. Maria Villac, 1773 - Canasvieiras",
+   "google_place_id": "ChIJB3NrHW9DJ5URTaroeUpHktU",
+   "comentarios": [
+    "Best food in Floripa. The staff are so friendly and welcoming. There's live music, the caipirinhas are delicious.",
+    "Best food in Florianópolis by a mile with the best staff. There's no better spot on the island especially when they have live music.",
+    "Very good sandwiches, small and cozy on a monday, staff very helpful and welcoming!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 138,
+   "nome": "Conteinbeer & Burguer",
+   "bairro": "Canasvieiras",
+   "lat": -27.429944,
+   "lng": -48.455158,
+   "nota": 5.0,
+   "avaliacoes": 203,
+   "preco": 1,
+   "endereco": "R. Apóstolo Paschoal, 978 - Canasvieiras",
+   "google_place_id": "ChIJMz6jYEBDJ5URKc-HftirZ0c",
+   "comentarios": [
+    "Amazing vibe amazing service and amazing servers! 10000% recommended for a good time, good food, good beer and cocktails.",
+    "Highly recommended! The best burgers in Canasvieiras. The guys are really friendly and the service is perfect.",
+    "Maravilhoso, o melhor hambúrguer sem dúvidas, vale muito a pena."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 139,
+   "nome": "Piratas da Praia",
+   "bairro": "Canasvieiras",
+   "lat": -27.427595,
+   "lng": -48.468063,
+   "nota": 4.5,
+   "avaliacoes": 418,
+   "preco": 2,
+   "endereco": "R. João Luís da Silva Brito, 494 - Canasvieiras",
+   "google_place_id": "ChIJda3bOp1DJ5UR7DPl70oE8uA",
+   "comentarios": [
+    "Very beautiful place",
+    "Top d+",
+    "Show"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 140,
+   "nome": "North Pub",
+   "bairro": "Canasvieiras",
+   "lat": -27.428471,
+   "lng": -48.458449,
+   "nota": 4.3,
+   "avaliacoes": 1027,
+   "preco": 2,
+   "endereco": "Av. das Nações, 675 - Canasvieiras",
+   "google_place_id": "ChIJPZKfrBdDJ5URVB76LnUe_E4",
+   "comentarios": [
+    "Show!",
+    "Top.....!!!",
+    "No Quality for the price. Music was terrible and we had to pay for it."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 141,
+   "nome": "Seu Bodega Gastrobar",
+   "bairro": "Canasvieiras",
+   "lat": -27.427691,
+   "lng": -48.457597,
+   "nota": 4.5,
+   "avaliacoes": 787,
+   "preco": 2,
+   "endereco": "Orla de Canasvieiras - R. Antenor Borges, 61",
+   "google_place_id": "ChIJhUxjt8hDJ5URVAo9viSRaAs",
+   "comentarios": [
+    "I found this place randomly after a quick search on Google and honestly, it exceeded all my expectations. Nice food, good caipirinhas, attentive service and very fair prices.",
+    "The food was perfect. The drinks were fantastic. The waiter was a top service, he spoke three languages.",
+    "Staff friendly and very fast service."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 142,
+   "nome": "Open Lounge Jurerê In",
+   "bairro": "Jurerê",
+   "lat": -27.438283,
+   "lng": -48.501415,
+   "nota": 4.7,
+   "avaliacoes": 1250,
+   "preco": 2,
+   "endereco": "Av. dos Salmões, 1200 - Jurerê",
+   "google_place_id": "ChIJvagZnl9EJ5URoUB8DPDWz88",
+   "comentarios": [
+    "Amazing food and atmosphere right next to beach",
+    "Excellent venue for the whole family of all ages. Great atmosphere and service.",
+    "A few food options, they were all average. Cheap and plenty of seating."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 143,
+   "nome": "Vila Jurerê",
+   "bairro": "Jurerê",
+   "lat": -27.441,
+   "lng": -48.4869,
+   "nota": null,
+   "avaliacoes": null,
+   "preco": 2,
+   "endereco": null,
+   "google_place_id": null,
+   "comentarios": [],
+   "no_google": false
+  },
+  {
+   "id": 144,
+   "nome": "Bar do Cris",
+   "bairro": "Jurerê",
+   "lat": -27.439678,
+   "lng": -48.486838,
+   "nota": 4.5,
+   "avaliacoes": 1393,
+   "preco": 2,
+   "endereco": "Alameda César Nascimento, 308 - Jurerê",
+   "google_place_id": "ChIJ-WCchWREJ5URscOAuJ3c3rw",
+   "comentarios": [
+    "Bar do Cris is an amazing experience. Live music with excellent vibe. Good food and beer. Not expensive. Not a club, it's a bar.",
+    "Super cold beer and nice family atmosphere, recommend it",
+    "Our crispy [gouda] is to die for. Delicious little breaded parcels."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 145,
+   "nome": "Cruê Rooftop Bar",
+   "bairro": "Jurerê",
+   "lat": -27.439715,
+   "lng": -48.489121,
+   "nota": 4.7,
+   "avaliacoes": 88,
+   "preco": null,
+   "endereco": "Alameda César Nascimento, 549 - Jurerê",
+   "google_place_id": "ChIJlXa31FlFJ5UREsg841gcxcM",
+   "comentarios": [
+    "The vibe and the view are fantastic. Service is good.",
+    "Que lugar agradável! Nunca tinha ido num bar/restaurante com piscina… A vista do espaço é linda mesmo a noite.",
+    "Nice atmosphere, bad food, salmon bruschettas had weird taste."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 146,
+   "nome": "300 Cosmo Beach Club",
+   "bairro": "Jurerê",
+   "lat": -27.437248,
+   "lng": -48.50157,
+   "nota": 4.3,
+   "avaliacoes": 1882,
+   "preco": 4,
+   "endereco": "Av. dos Salmões, 1232 - Jurerê",
+   "google_place_id": "ChIJg7Ish_VEJ5URQN-rI4b6NEc",
+   "comentarios": [
+    "Probably the best beach club in Floripa. You pay for the chair and that amount is credited toward food and drinks… it's a premium spot for Floripa.",
+    "300 is my favorite place to come in Jurerê. I love the service it's so friendly and fun… at night is when the party really starts.",
+    "Nice restaurant next to the beach… The prices here are sky high."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 147,
+   "nome": "Rose Sunset Bar",
+   "bairro": "Santo Antônio de Lisboa",
+   "lat": -27.511701,
+   "lng": -48.516051,
+   "nota": 4.7,
+   "avaliacoes": 546,
+   "preco": 2,
+   "endereco": "Caminho dos Açores, 2069 - Santo Antônio de Lisboa",
+   "google_place_id": "ChIJ390bC4xHJ5URzIRa52OJsAY",
+   "comentarios": [
+    "Wonderful experience. Such a tranquil and cozy beach side bar. I had a few drinks while waiting for the sunset, which was spectacular.",
+    "We came in late, so the only food available was some skewers (which were really good)… We were treated so well.",
+    "Pretty standard Brazilian bar experience here. Food hits the spot and tastes good, but don't expect perfect service."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 148,
+   "nome": "Villa do Porto",
+   "bairro": "Santo Antônio de Lisboa",
+   "lat": -27.507436,
+   "lng": -48.519893,
+   "nota": 4.6,
+   "avaliacoes": 4269,
+   "preco": null,
+   "endereco": "R. Quinze de Novembro, 123 - Santo Antônio de Lisboa",
+   "google_place_id": "ChIJxYh8tFhGJ5URyBxFOzX1hC0",
+   "comentarios": [
+    "Amazing seafood restaurant located at a traditional house from the Santo Antonio neighborhood. Outside, they have an unparalleled view of the sea.",
+    "A wonderful restaurant in a historic building, but of course it's better to sit on the embankment. Great selection of oysters.",
+    "Great spot along the water and a perfect spot to enjoy the town. Very friendly staff with great service."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 149,
+   "nome": "Freguesia Bar",
+   "bairro": "Santo Antônio de Lisboa",
+   "lat": -27.50799,
+   "lng": -48.519408,
+   "nota": 4.4,
+   "avaliacoes": 4433,
+   "preco": 3,
+   "endereco": "R. Quinze de Novembro, 179 - Santo Antônio de Lisboa",
+   "google_place_id": "ChIJ_X8FsFhGJ5URl0BsGpwql34",
+   "comentarios": [
+    "This was the best meal we had during our visit to Floripa, the service was impeccable, and the location was spectacular.",
+    "Perfect delicious oysters for a fair price and great beer. Try the ceviche as well!",
+    "Great spot to enjoy local delicious seafood — we sat right on the beach enjoying fabulous views."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 150,
+   "nome": "Tonho Boteco",
+   "bairro": "Santo Antônio de Lisboa",
+   "lat": -27.507987,
+   "lng": -48.51942,
+   "nota": 4.3,
+   "avaliacoes": 989,
+   "preco": 2,
+   "endereco": "R. Quinze de Novembro, 181 - Santo Antônio de Lisboa",
+   "google_place_id": "ChIJ0bkupVhGJ5URRKVPuF2N-5I",
+   "comentarios": [
+    "Amazing service with a great view. The Baião de dois tasted amazing.",
+    "Great boteco, highly recommend the Feijoada!",
+    "I liked this place, the environment was really cool, and we had a good time, live music and the food was good."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 151,
+   "nome": "Gambarzeira",
+   "bairro": "Santo Antônio de Lisboa",
+   "lat": -27.507678,
+   "lng": -48.518897,
+   "nota": 4.6,
+   "avaliacoes": 513,
+   "preco": 2,
+   "endereco": "R. Cônego Serpa, 68 - Santo Antônio de Lisboa",
+   "google_place_id": "ChIJYTtCplhGJ5URownSc1xaWTI",
+   "comentarios": [
+    "Há mais de 25 anos de portas abertas, o Gambarzeira é o boteco mais raiz da região… Cerveja sempre geladíssima, e um pastel bem sequinho e recheado.",
+    "A wonderful evening of live music in a great place.",
+    "Really friendly service!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 152,
+   "nome": "Seu Antônio",
+   "bairro": "Santo Antônio de Lisboa",
+   "lat": -27.506809,
+   "lng": -48.520971,
+   "nota": 4.4,
+   "avaliacoes": 606,
+   "preco": 3,
+   "endereco": "Rod. Gilson da Costa Xavier, 51 - Santo Antônio de Lisboa",
+   "google_place_id": "ChIJNWq8BEZHJ5URAnRWKsaMUPM",
+   "comentarios": [
+    "What an incredible spot right on the water. The service was outstanding and attentive from start to finish. The food was absolutely next level.",
+    "Great location and amazing food.",
+    "Very expensive and extremely disappointing outright bad food. It's pretty and the staff are very accommodating."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 153,
+   "nome": "Corner Oyster",
+   "bairro": "Santo Antônio de Lisboa",
+   "lat": -27.508718,
+   "lng": -48.518886,
+   "nota": 4.2,
+   "avaliacoes": 305,
+   "preco": 2,
+   "endereco": "R. XV de Novembro, 240 - Santo Antônio de Lisboa",
+   "google_place_id": "ChIJueEmnVhGJ5URfj5FI5mv_gk",
+   "comentarios": [
+    "We went there off season, the oysters were great, the price was great also for Santo Antonio, with some shade from the trees too",
+    "Careful if you're a gringo — they tried to tack on a couple things into our bill.",
+    "Top"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 154,
+   "nome": "Feeling Lounge",
+   "bairro": "Santo Antônio de Lisboa",
+   "lat": -27.515323,
+   "lng": -48.51507,
+   "nota": 4.6,
+   "avaliacoes": 1211,
+   "preco": null,
+   "endereco": "Caminho dos Açores, 1677 - Santo Antônio de Lisboa",
+   "google_place_id": "ChIJF2TW0sRHJ5URcHR1KkKR0XE",
+   "comentarios": [
+    "Great place for sunset drink and quick bite to eat. Lovely service and wonderful views… The music is quite nice too with a live DJ.",
+    "It is an extraordinary place, you can see the best sunset in the world, having a drink and eating something delicious.",
+    "Beautiful spot with nice chill ambience, great food and Aperol"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 155,
+   "nome": "Fim de Tarde",
+   "bairro": "Santo Antônio de Lisboa",
+   "lat": -27.507885,
+   "lng": -48.518744,
+   "nota": 4.3,
+   "avaliacoes": 80,
+   "preco": 2,
+   "endereco": "R. Cônego Serpa, 84 - Santo Antônio de Lisboa",
+   "google_place_id": "ChIJ5Uu6FCVHJ5UR1QsutUGYWCE",
+   "comentarios": [
+    "Local simples, com atendimento cordial, com refeições e porções honestas, saborosas a um custo adequado. O pastel de camarão estava incrível.",
+    "É o lugar com o melhor preço de St Antônio de Lisboa… um macarrão com camarão que saiu R$45.",
+    "Comida caseira muito gostosa, arroz feijão bem temperados, peixe bem gostoso."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 156,
+   "nome": "Essencial Samba Raiz",
+   "bairro": "Santo Antônio de Lisboa",
+   "lat": -27.502389,
+   "lng": -48.513927,
+   "nota": 4.5,
+   "avaliacoes": 275,
+   "preco": null,
+   "endereco": "R. Manoel João Martins, 1167 - Santo Antônio de Lisboa",
+   "google_place_id": "ChIJtXpCqWtHJ5UR51U5ronVUYk",
+   "comentarios": [
+    "Lugar bacana para um bom samba… Lugar bastante espaçoso. No subsolo mesas de sinuca e redes. Em cima, mesas, bar, e a música ao vivo.",
+    "Muitoooooo bom adoro… pra mim é a melhor casa de samba de Floripa.",
+    "Amo esse lugar, samba raiz e pessoas ótimas!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 157,
+   "nome": "ARMADA Cervejeira",
+   "bairro": "Centro",
+   "lat": -27.595567,
+   "lng": -48.544727,
+   "nota": 4.6,
+   "avaliacoes": 187,
+   "preco": 3,
+   "endereco": "Tv. Olindina Alves Pereira, 36 - Centro",
+   "google_place_id": "ChIJjRHz5nw5J5URQgRZt7fNEII",
+   "comentarios": [
+    "Wide range of high quality and unique craft beers at one counter and delicious pizzas freshly made at the other, under one roof with seating upstairs and on a balcony.",
+    "Super good pizza, and nice place to grab a beer with friends.",
+    "Se você gosta de um bom chopp artesanal, a Cervejaria Armada é parada obrigatória."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 158,
+   "nome": "Patty’s Pub & Lounge",
+   "bairro": "Centro",
+   "lat": -27.584118,
+   "lng": -48.545546,
+   "nota": 4.9,
+   "avaliacoes": 89,
+   "preco": 3,
+   "endereco": "Av. Jorn. Rubéns de Arruda Ramos, 2568 - Centro",
+   "google_place_id": "ChIJC8_Dw1w5J5URO6Sh1NRtu_8",
+   "comentarios": [
+    "Lugar espetacular! Comida gostosa e atendimento excelente! … o lugar tem uma vista linda e aconchegante à beira-mar.",
+    "Conheci ontem através do Floripa em Dobro e adorei! O risoto estava incrivelmente gostoso, a carne desmanchando e veio no ponto perfeito.",
+    "Lugar maravilhoso, atendimento excelente e comida muito saborosa! Preço justo."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 159,
+   "nome": "Cité Rooftop",
+   "bairro": "Centro",
+   "lat": -27.587443,
+   "lng": -48.542437,
+   "nota": 4.6,
+   "avaliacoes": 218,
+   "preco": 4,
+   "endereco": "R. Ângelo La Porta, 53 - Ático - Centro",
+   "google_place_id": "ChIJH0ZvIKc5J5URlHnpaXLg528",
+   "comentarios": [
+    "A cosy space with panoramic views, delicious food, both unique and standard cocktails and great live music.",
+    "It's an outstanding place to enjoy the sunset with your partner and friends. The food, drinks and music are absolutely amazing",
+    "My favorite restaurant to visit when I'm in Florianopolis. Amazing service, food, parking and vibes."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 160,
+   "nome": "The Roof (balada)",
+   "bairro": "Centro",
+   "lat": -27.583278,
+   "lng": -48.544507,
+   "nota": 4.1,
+   "avaliacoes": 194,
+   "preco": 4,
+   "endereco": "Av. Beira Mar Norte, 2746 - Centro",
+   "google_place_id": "ChIJ0bYRTxE4J5URy2i31AJbABo",
+   "comentarios": [
+    "Very nice place",
+    "I was looking forward to attending this party… only to discover that they were hosting a \"Sertanejo\" night.",
+    "Literally a ripoff/golpe. Promoters show you one menu then they charge you off another."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 161,
+   "nome": "Boteco do Rei",
+   "bairro": "Agronômica",
+   "lat": -27.581645,
+   "lng": -48.540152,
+   "nota": 5.0,
+   "avaliacoes": 73,
+   "preco": 2,
+   "endereco": "R. João Carvalho, 366 - Agronômica",
+   "google_place_id": "ChIJSzLdIvI5J5URzFd0VKwfZRQ",
+   "comentarios": [
+    "Barzinho familiar, simples, descontraído, com roda de samba aos sábados, petiscos frescos, cerveja geladíssima e com preço justo… na laje da casa do Rei, com uma vista sensacional da Beira Mar.",
+    "Samba de primeira !! Local lindo e ótimo atendimento!!",
+    "Uma vista incrível!!! E pra que gosta de um bom samba e cerveja gelada, este é o lugar."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 162,
+   "nome": "Koxixos Beer",
+   "bairro": "Agronômica",
+   "lat": -27.573222,
+   "lng": -48.539651,
+   "nota": 4.4,
+   "avaliacoes": 4450,
+   "preco": 2,
+   "endereco": "Av. Gov. Irineu Bornhausen, 3933 - Agronômica",
+   "google_place_id": "ChIJs1gUcHE4J5URFmDMErZDiBg",
+   "comentarios": [
+    "Great view, cold beer, and a good selection of bar food. Highly recommend for sunsets",
+    "Cool place for a chill Sunday afternoon hangout… Great view of the ocean and a really good breeze later in the evening.",
+    "A good place to eat and drink and watch the world go by."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 163,
+   "nome": "Rancho do Pescador",
+   "bairro": "Agronômica",
+   "lat": -27.571135,
+   "lng": -48.536271,
+   "nota": 4.8,
+   "avaliacoes": 38,
+   "preco": 2,
+   "endereco": "Agronômica",
+   "google_place_id": "ChIJ6TmIgHQ4J5URP36DQ7p8iSM",
+   "comentarios": [
+    "Durante o dia é o local de trabalho da galera mas a noite rola uma festinha 10/10. Espaço legal, música boa e cerveja barata.",
+    "Lugar único na beira mar, com música boa num ambiente diferenciado e rústico, com pescadores e chão de sambaqui!",
+    "Experiência maravilhosa e atendimento perfeito."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 164,
+   "nome": "Container Bar Pantanal",
+   "bairro": "Pantanal",
+   "lat": -27.601076,
+   "lng": -48.516804,
+   "nota": 4.3,
+   "avaliacoes": 678,
+   "preco": 1,
+   "endereco": "R. Dep. Antônio Edu Vieira, 1837 - Pantanal",
+   "google_place_id": "ChIJZz7V6wA5J5URPvUimRhdTME",
+   "comentarios": [
+    "Spend good time with friends",
+    "The bar closes too early!",
+    "Been a customer for years, though lately the bar has become an obnoxious place, crowded on the sidewalks…"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 165,
+   "nome": "TCC Bar",
+   "bairro": "Pantanal",
+   "lat": -27.601822,
+   "lng": -48.516919,
+   "nota": 3.4,
+   "avaliacoes": 24,
+   "preco": 1,
+   "endereco": "R. Dep. Antônio Edu Vieira, 1740 - Pantanal",
+   "google_place_id": "ChIJwfKOLeQ5J5UReY7iaEQ4OhA",
+   "comentarios": [
+    "Melhor bar universitário da região! Ótima comida, cerveja sempre gelada, música boa, atendimento sempre atencioso e simpático.",
+    "O local possui lanche, espetinho, choripan, super caprichoso… Tem mesa de sinuca, tem música e tem tv pra transmitir jogo ao vivo.",
+    "A comida demorou uma hora para chegar, eles estavam super desorganizados."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 166,
+   "nome": "Meu Escritório Bar",
+   "bairro": "Pantanal",
+   "lat": -27.601822,
+   "lng": -48.516919,
+   "nota": 4.0,
+   "avaliacoes": 2691,
+   "preco": 1,
+   "endereco": "R. Dep. Antônio Edu Vieira, 1740 - 2º andar - Pantanal",
+   "google_place_id": "ChIJuxegwQA5J5URlqPEN6aau0g",
+   "comentarios": [
+    "Fun atmosphere, with a college crowd (near the university). Casual, simple decor, basic beer selection. Occasional promotions like 2 for 1 caipirinhas.",
+    "Nice and fun bar in Floripa. Friendly service and good caipirinha (for a great price).",
+    "Inexpensive food and lots of it. Noisy environment as it's next to a busy road. Popular with students and young people."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 167,
+   "nome": "Nyx Bar e Hamburgueria",
+   "bairro": "Carvoeira",
+   "lat": -27.603558,
+   "lng": -48.52856,
+   "nota": 4.9,
+   "avaliacoes": 461,
+   "preco": 2,
+   "endereco": "R. Professor Milton Sulivan, 51 - Carvoeira",
+   "google_place_id": "ChIJb3N90JM5J5UR6pzUGpoBUpo",
+   "comentarios": [
+    "Wonderful experience at Nyx! … the place was very, very well arranged. Service was top notch from everyone we interacted with.",
+    "Simplesmente o melhor lugar para sair da rotina em todos os sentidos. Ambiente confortável, dinâmico, com atendimento impecável e seguro para mulheres.",
+    "Adorei o lugar, atendimento maravilhoso, comida boa, lugar super divertido."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 168,
+   "nome": "Seu Melo Restaurante Bar",
+   "bairro": "João Paulo",
+   "lat": -27.567252,
+   "lng": -48.515021,
+   "nota": 4.7,
+   "avaliacoes": 42,
+   "preco": 1,
+   "endereco": "Rod. João Paulo, 598 - João Paulo",
+   "google_place_id": "ChIJ96P-lQg5J5URrkzuUfjOmoA",
+   "comentarios": [
+    "O bairro João Paulo estava carente de um restaurante servindo uma boa comida caseira, num ambiente aconchegante, com bom serviço e preço justo. Os pratos de peixes são os meus favoritos.",
+    "Comida super gostosa, bem temperadinha. Tudo muito limpo e organizado. Buffet a kilo e livre.",
+    "Gostei e voltarei! A melhor bananinha à milanesa que já comi."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 169,
+   "nome": "Köhler Pub",
+   "bairro": "Sambaqui",
+   "lat": -27.490346,
+   "lng": -48.531405,
+   "nota": 4.9,
+   "avaliacoes": 186,
+   "preco": 2,
+   "endereco": "Rod. Gilson da Costa Xavier, 2242 - Sambaqui",
+   "google_place_id": "ChIJkyel_HZGJ5URHlN52tz-vZI",
+   "comentarios": [
+    "Melhor pub da ilha!! Comida show e chopes maravilhosos, isso sem falar no atendimento dos donos Carol e Rafa.",
+    "Os petiscos deles são muito deliciosos (a pizza com massa caseira de cevada é o carro chefe), chopp artesanal de autoria própria sensacional.",
+    "Lugar cheio de charme, aconchegante, ótimo cardápio… A batata flambada e o chopp tavam sensacionais!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 170,
+   "nome": "Estação 128",
+   "bairro": "Sambaqui",
+   "lat": -27.493522,
+   "lng": -48.526665,
+   "nota": 5.0,
+   "avaliacoes": 13,
+   "preco": 2,
+   "endereco": "Rod. Gilson da Costa Xavier, 1662 - Sambaqui",
+   "google_place_id": "ChIJn19evOdHJ5UROFE-j6QUxIg",
+   "comentarios": [
+    "Lugar super aconchegante e conceito, comidas maravilhosas, cachacinha de brinde, e o atendimento impecável.",
+    "Minha experiência foi maravilhosa, opções variadas, tudo fresco e muito bem feito… em um ambiente agradável e com linda vista!!!",
+    "Comida super gostosa e farta, ótimo atendimento, ambiente aconchegante e fofo."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 171,
+   "nome": "Recanto da Tia",
+   "bairro": "Sambaqui",
+   "lat": -27.490009,
+   "lng": -48.537681,
+   "nota": 4.6,
+   "avaliacoes": 52,
+   "preco": 2,
+   "endereco": "Rod. Gilson da Costa Xavier, 2909 - Sambaqui",
+   "google_place_id": "ChIJWcDVUHVGJ5URtL5lAQCGU3Q",
+   "comentarios": [
+    "Tem coisa melhor do que comer um petisco crocante, frito na hora, com o pé na areia? Comida deliciosa, feita com capricho pela simpática tia.",
+    "Local especial, nada de sofisticação e o atendimento é incrível, assim como as porções bem servidas e as cervejas geladas.",
+    "Nice fish and cold beer. Good service and very fair prices!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 172,
+   "nome": "Botequim das Flores",
+   "bairro": "Sambaqui",
+   "lat": -27.494322,
+   "lng": -48.525432,
+   "nota": 4.5,
+   "avaliacoes": 936,
+   "preco": 2,
+   "endereco": "Rod. Gilson da Costa Xavier, 1520 - Sambaqui",
+   "google_place_id": "ChIJ_UeGMHtGJ5URJynSsyPCC8M",
+   "comentarios": [
+    "Great food with really good price and nice service from the staff",
+    "Good location. Fish plates always consistent. Friendly service.",
+    "A lovely setting for alfresco dining. The tables are right beside the sea."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 173,
+   "nome": "Boteco da Kombi",
+   "bairro": "Daniela",
+   "lat": -27.44704,
+   "lng": -48.524682,
+   "nota": 4.8,
+   "avaliacoes": 135,
+   "preco": 2,
+   "endereco": "R. das Papoulas, 100 - Daniela",
+   "google_place_id": "ChIJyTW1fABFJ5URJNxcj7r6vDU",
+   "comentarios": [
+    "A beautiful, very clean, and welcoming place, located near the beach… The food is exquisite, very varied, of excellent quality, and with generous portions.",
+    "Foi maravilhosa a recepção e atendimento!! Comida com temperos de casa e muita qualidade em carnes e legumes.",
+    "Péssima experiência… carne dura, prato muito simples e fraco pelo valor cobrado de 44,99 reais."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 174,
+   "nome": "Ratones Craft Beer",
+   "bairro": "Ponta das Canas",
+   "lat": -27.405375,
+   "lng": -48.426043,
+   "nota": 4.8,
+   "avaliacoes": 2181,
+   "preco": 2,
+   "endereco": "Av. Luiz Boiteux Piazza, 5076 - Sl 7 - Ponta das Canas",
+   "google_place_id": "ChIJQRf8RN1DJ5URV45WCNvI60k",
+   "comentarios": [
+    "Amazing place, the atmosphere is great, super chill vibe, the beers that they have are super good, also they have cocktails that are same good quality as beers.",
+    "I stayed at an Airbnb for two weeks in the same complex and my partner and I went to the bar most days of our stay because we loved it! Great music Thursday to Sunday, really great beers.",
+    "One of the best burgers and beers in Florianópolis. Cool, relaxing place!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 175,
+   "nome": "Bar Moon",
+   "bairro": "Cachoeira do Bom Jesus",
+   "lat": -27.425767,
+   "lng": -48.447271,
+   "nota": 4.4,
+   "avaliacoes": 1880,
+   "preco": 2,
+   "endereco": "R. Clorinda Ventimiglia, 560 - Cachoeira do Bom Jesus",
+   "google_place_id": "ChIJLVR5Cq9DJ5URG7FoHv7Tsl4",
+   "comentarios": [
+    "This was my favorite hangout during the day, you get a table right on the beach, the drink specials are incredible… they have a special two for one all day.",
+    "Really good place. Good food, good service!",
+    "We took a table literally in the sand and the water kept our feet cool… Prices were average for beach restaurants."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 176,
+   "nome": "Green Island Sports Bar (Sapiens)",
+   "bairro": "Cachoeira do Bom Jesus",
+   "lat": -27.431586,
+   "lng": -48.442125,
+   "nota": 4.9,
+   "avaliacoes": 173,
+   "preco": 1,
+   "endereco": "Av. Luiz Boiteux Piazza, 1302 - Cachoeira do Bom Jesus",
+   "google_place_id": "ChIJGYP2XgBDJ5URyUASDMf6xTo",
+   "comentarios": [
+    "Já fui como cliente algumas vezes e amei! Cada experiência que tive lá, atendimento, drinks e os jogos que pude assistir, superaram minhas expectativas.",
+    "O chopp muito delicioso com ótimo preço",
+    "O Green Island Sports Bar é uma excelente opção para quem busca um lugar descontraído e animado para beber no Passeio Sapiens."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 177,
+   "nome": "Santo Lua Restobar",
+   "bairro": "Cachoeira do Bom Jesus",
+   "lat": -27.425477,
+   "lng": -48.446589,
+   "nota": 4.4,
+   "avaliacoes": 427,
+   "preco": 2,
+   "endereco": "R. das Buganvílias, 123 - Cachoeira do Bom Jesus",
+   "google_place_id": "ChIJQczhv0xDJ5URCtIvWJJaJZ4",
+   "comentarios": [
+    "Love this place! Small restaurant that offers a few beach umbrellas on the sand, great cocktails, and good quality meals. It has the Jurerê vibe without the Jurerê crowds and snobs.",
+    "Perfect day in the beach with a good service",
+    "Nice ocean view, parking is behind restaurant."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 178,
+   "nome": "Buono Beach",
+   "bairro": "Cachoeira do Bom Jesus",
+   "lat": -27.425734,
+   "lng": -48.447547,
+   "nota": 4.8,
+   "avaliacoes": 1436,
+   "preco": 3,
+   "endereco": "R. Clorinda Ventimiglia, 180 - Cachoeira do Bom Jesus",
+   "google_place_id": "ChIJW3qTLstDJ5URNds3g95YfBE",
+   "comentarios": [
+    "Lovely spot on the beach. You can eat inside or outside. The staff is friendly and attentive. They have clean bathrooms too.",
+    "We had the best jumbo prawns since we arrived in Florianopolis. Awesome.",
+    "This restaurant is amazing! The food is outstanding… location with the beautiful ocean view right on the sand."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 179,
+   "nome": "Skullashu Beer Tap",
+   "bairro": "Rio Vermelho",
+   "lat": -27.504441,
+   "lng": -48.423696,
+   "nota": 4.8,
+   "avaliacoes": 136,
+   "preco": 2,
+   "endereco": "Rod. João Gualberto Soares, 8126 - São João do Rio Vermelho",
+   "google_place_id": "ChIJidzVDNJBJ5UR_0udiBbJ9KM",
+   "comentarios": [
+    "The best craft beer in the region! Excellent service and amazing food. I highly recommend",
+    "This place was amazing. Went here 3 nights in the row. Amazing atmosphere with a great beer and live music. 10/10.",
+    "What a wonderful place! … hospitality, positive vibes, and delicious beer."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 180,
+   "nome": "Resenha Bar e Petiscaria",
+   "bairro": "Rio Vermelho",
+   "lat": -27.502917,
+   "lng": -48.423398,
+   "nota": 4.5,
+   "avaliacoes": 15,
+   "preco": 1,
+   "endereco": "Rod. João Gualberto Soares - São João do Rio Vermelho",
+   "google_place_id": "ChIJPcS_bS5BJ5URE1S_B2sHtnA",
+   "comentarios": [
+    "Highly recommended! Very good caipirinha. And we didn't get food but it looked great!",
+    "Pedimos uma tábua M para dois. Valeu muito a pena, bom preço e bem feito.",
+    "Lugar perfeito para vir com a família!!! A atendimento é incrível, os funcionários também."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 181,
+   "nome": "Gela Guela",
+   "bairro": "Lagoa da Conceição",
+   "lat": -27.609615,
+   "lng": -48.443781,
+   "nota": 4.7,
+   "avaliacoes": 322,
+   "preco": 2,
+   "endereco": "Av. das Rendeiras, 2096 - Lagoa da Conceição",
+   "google_place_id": "ChIJ7eQ4uV8_J5URtDSZCj26U10",
+   "comentarios": [
+    "Beer was cheap so what could go wrong. At least the girl singing and playing guitar was pleasant to listen to.",
+    "Show incredible amazing wonderful",
+    "Top..."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 182,
+   "nome": "Recanto da Lagoa Gastro Bar",
+   "bairro": "Lagoa da Conceição",
+   "lat": -27.609562,
+   "lng": -48.444519,
+   "nota": 4.7,
+   "avaliacoes": 263,
+   "preco": 3,
+   "endereco": "Av. das Rendeiras, 2016 - Lagoa da Conceição",
+   "google_place_id": "ChIJ9YFDdGI_J5UR9AUr7ezgTls",
+   "comentarios": [
+    "Delicious. The food was fab. The ceviche really yummy… The restaurant is very modern, it has an upstairs area so that you can look onto the water.",
+    "Great service, great food — any complaint would be impossible. Highly recommended.",
+    "Nice spot for a quick meal… 2 options for vegans."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 183,
+   "nome": "Ponto 16",
+   "bairro": "Costa da Lagoa",
+   "lat": -27.542931,
+   "lng": -48.460098,
+   "nota": 4.9,
+   "avaliacoes": 46,
+   "preco": 2,
+   "endereco": "Servidão Caminho Costa da Lagoa, 177 - Costa da Lagoa",
+   "google_place_id": "ChIJ42XNoH8_J5URxh4__1lDHxE",
+   "comentarios": [
+    "Para mim, um dos melhores lugares para ir em Floripa, visual incrível da lagoa, ótimos frutos do mar, simples e aconchegante. É possível fazer a trilha da costa da lagoa (1hr) até o Ponto 16.",
+    "Excelente comida, preços razoáveis. Muito bom. Acesso por trilha e de barco.",
+    "O ambiente é maravilhoso, na beira da lagoa, com sombras das árvores e comida deliciosa."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 184,
+   "nome": "Bar do Boni Praia Mole",
+   "bairro": "Praia Mole",
+   "lat": -27.60411,
+   "lng": -48.434694,
+   "nota": 4.5,
+   "avaliacoes": 354,
+   "preco": 2,
+   "endereco": "Rod. Jorn. Manoel de Menezes - Praia Mole",
+   "google_place_id": "ChIJ9wy09_c_J5UR0Frw_wuAxUg",
+   "comentarios": [
+    "Such a nice place, good drinks and good food.",
+    "Awesome waiter and service. Bar do Boni. Highly recommended",
+    "They put the sound so loud they just disturb the atmosphere of the whole beach!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 185,
+   "nome": "Bar do Deca",
+   "bairro": "Praia Mole",
+   "lat": -27.599098,
+   "lng": -48.430508,
+   "nota": 4.0,
+   "avaliacoes": 993,
+   "preco": null,
+   "endereco": "Rod. Jorn. Manoel de Menezes, s/n - Praia Mole",
+   "google_place_id": "ChIJ12s60Xs-J5URAzutVJhIYEE",
+   "comentarios": [
+    "Bar do Deca is an iconic part of Florianópolis's gay culture and a must-visit for anyone traveling to the city.",
+    "Very fun and easygoing place for all with a beautiful beach literal steps from the club!",
+    "Good drinks with a great view. The service isn't great and it takes a while till you get your drinks."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 186,
+   "nome": "Barraco da Mole",
+   "bairro": "Praia Mole",
+   "lat": -27.602723,
+   "lng": -48.433563,
+   "nota": 4.3,
+   "avaliacoes": 1235,
+   "preco": null,
+   "endereco": "Praia Mole",
+   "google_place_id": "ChIJyxW1NHk-J5URJo-hbtLVL_8",
+   "comentarios": [
+    "Get the coconut with alcohol it is incredible. Right next to the beach so super good ocean view.",
+    "Great location. Nice tomato salad. Tasty garlic prawns. Tourist prices.",
+    "Great view but our order wasn't delivered for more than an hour."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 187,
+   "nome": "Shey Joaquina",
+   "bairro": "Joaquina",
+   "lat": -27.6285,
+   "lng": -48.447541,
+   "nota": 4.8,
+   "avaliacoes": 506,
+   "preco": 2,
+   "endereco": "Av. Pref. Acácio Garibaldi São Thiago, 2410 - Joaquina",
+   "google_place_id": "ChIJpV2AmiU9J5URtpN5tifVgBg",
+   "comentarios": [
+    "Very nice restaurant with an excellent view on the beach. Staff is very nice, friendly and helpful. Quality is excellent. Risotto was a dream.",
+    "The finest food and service ever, I would give it 10 stars if I could!",
+    "Beautiful decor, atmosphere… Great service!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 188,
+   "nome": "Barra Beach Bar",
+   "bairro": "Barra da Lagoa",
+   "lat": -27.573941,
+   "lng": -48.424476,
+   "nota": 4.1,
+   "avaliacoes": 268,
+   "preco": 2,
+   "endereco": "Servidão João Januário do Nascimento, 53B - Barra da Lagoa",
+   "google_place_id": "ChIJ1XE_WE8-J5UREhk7ltn_FjM",
+   "comentarios": [
+    "Typical local beachfront restaurant. Nothing making it outstanding. Well-priced menu.",
+    "Mesas e cadeiras na areia sem consumação mínima. Garçons atenciosos. Comida ficou pronta rápido. Gostamos do custo benefício.",
+    "Top"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 189,
+   "nome": "Recantinho Bar & Restaurante",
+   "bairro": "Barra da Lagoa",
+   "lat": -27.575463,
+   "lng": -48.422428,
+   "nota": 4.6,
+   "avaliacoes": 806,
+   "preco": 3,
+   "endereco": "Pte. Pênsil Canal da Barra - Barra da Lagoa",
+   "google_place_id": "ChIJD5bZXUY-J5URVpOMfo7PaOY",
+   "comentarios": [
+    "Easily the best seafood meal I had in Brazil. The house special swordfish platter was amazing. The view from the patio was also great.",
+    "This is a beautiful family run fish restaurant on the canal… they serve the best calamari I have ever tried.",
+    "Big portions, lovely view of the river, and very friendly staff."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 190,
+   "nome": "Castrum Brew Pub",
+   "bairro": "Abraão",
+   "lat": -27.606277,
+   "lng": -48.592804,
+   "nota": 4.9,
+   "avaliacoes": 126,
+   "preco": 2,
+   "endereco": "R. Joaquim Fernandes de Oliveira, 153 - Abraão",
+   "google_place_id": "ChIJtfDlr9w3J5URDxLkHI9MRsY",
+   "comentarios": [
+    "Cervejaria diferenciada na Grande Florianópolis, muito aconchegante, pessoal simpático, ótimos chops, muito bem decorada… música ao vivo nas sextas e sábados.",
+    "Excelente atendimento. Os drinks são muito bem feitos, barman manda muito bem. Sem contar as cervejas.",
+    "Cerveja feita no próprio local! Katia e seu filho Leandro, proprietários, me fizeram sentir em casa!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 191,
+   "nome": "Ministério da Cerveja",
+   "bairro": "Abraão",
+   "lat": -27.611253,
+   "lng": -48.59313,
+   "nota": 4.7,
+   "avaliacoes": 61,
+   "preco": 2,
+   "endereco": "R. João Meirelles, 694 - Abraão",
+   "google_place_id": "ChIJWbB6TbE3J5URDRSjKtGA3Ts",
+   "comentarios": [
+    "Um ótimo Dominó, cervejas diversas sempre estupidamente geladas, a famosa Costela na brasa do Ministro Chef Juca.",
+    "Lugar passou por uma reforma, ficou maravilhoso, aconchegante, vários ambientes, amei a decoração. Tem barris de cachaça pra você degustar.",
+    "Show!"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 192,
+   "nome": "Bar do Ori",
+   "bairro": "Abraão",
+   "lat": -27.606776,
+   "lng": -48.594384,
+   "nota": 4.7,
+   "avaliacoes": 5444,
+   "preco": 1,
+   "endereco": "R. João Meirelles, 1153 - Abraão",
+   "google_place_id": "ChIJywtm-7U3J5URncGv9gr8m2Q",
+   "comentarios": [
+    "Get a meatball, grab a beer and watch the game",
+    "It's a very good place in Florianópolis - Brasil",
+    "Bar top"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 193,
+   "nome": "Snap Bar Floripa",
+   "bairro": "Abraão",
+   "lat": -27.610239,
+   "lng": -48.59331,
+   "nota": 5.0,
+   "avaliacoes": 466,
+   "preco": 1,
+   "endereco": "R. João Meirelles, 804 - Abraão",
+   "google_place_id": "ChIJgcvvgI83J5URC3L9XuFAajI",
+   "comentarios": [
+    "Great service and awesome place to watch live games! 100% recommend",
+    "Fomos acompanhadas pelo nosso pet e não poderíamos ter sido melhor recebidas… os hambúrgueres estavam exatamente no ponto que pedimos.",
+    "Ambiente super legal, o pessoal que nos atendeu foram todos super atenciosos… hambúrguer saboroso, batata frita certinha."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 194,
+   "nome": "Sultan Hookah Bar",
+   "bairro": "Abraão",
+   "lat": -27.608128,
+   "lng": -48.593657,
+   "nota": 4.9,
+   "avaliacoes": 14,
+   "preco": null,
+   "endereco": "R. João Meirelles, 1022 - Lj 04 - Abraão",
+   "google_place_id": "ChIJd3ySWdQ3J5URGjKypwRQJ88",
+   "comentarios": [
+    "Ambiente super aconchegante! … Tem caipirinha gelada, narguilé com seção de rocha e, pra quem curte futebol, rola transmissão dos jogos.",
+    "Ambiente agradável com cerveja gelada, caipirinha muito bem feita além de ótimos frequentadores!",
+    "Very attentive staff"
+   ],
+   "no_google": true
+  },
+  {
+   "id": 195,
+   "nome": "Alameda do Samba",
+   "bairro": "Coqueiros",
+   "lat": -27.599281,
+   "lng": -48.574365,
+   "nota": 4.6,
+   "avaliacoes": 110,
+   "preco": 2,
+   "endereco": "R. Antônio Gomes Soares, 80 - Coqueiros",
+   "google_place_id": "ChIJnSaey443J5URnLwMVzgFGvU",
+   "comentarios": [
+    "Preço acessível, sempre tem boas bandas de pagode, bom atendimento dos garçons, são rápidos e atenciosos.",
+    "Lugar bem animado, ambiente agradável… Os preços são razoáveis (cerveja relativamente cara), petisco acessível!",
+    "Reduto da torcida organizada Fla-Florípa… Ambiente totalmente rubro-negro."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 196,
+   "nome": "Bolha’s",
+   "bairro": "Coqueiros",
+   "lat": -27.612987,
+   "lng": -48.583812,
+   "nota": 4.5,
+   "avaliacoes": 270,
+   "preco": 2,
+   "endereco": "Coqueiros",
+   "google_place_id": "ChIJxfdtqaQ3J5URElsoOdytRgQ",
+   "comentarios": [
+    "Great little place. Friendly, great service. The best chicken hearts on the planet!",
+    "Comida de qualidade, espera de em torno de 20-30min. Tudo muito bom e bem servido. Altas vista de frente pro mar.",
+    "Atendimento do garçom impecável, valor justo, localização ótima."
+   ],
+   "no_google": true
+  },
+  {
+   "id": 197,
+   "nome": "Lisboa 48",
+   "bairro": "Santo Antônio de Lisboa",
+   "lat": -27.507897,
+   "lng": -48.519469,
+   "nota": 4.7,
+   "avaliacoes": 2888,
+   "preco": 3,
+   "endereco": "R. Quinze de Novembro, 171 - Santo Antônio de Lisboa",
+   "google_place_id": "ChIJuwxH_txHJ5UR2JMFaJQOUmE",
+   "comentarios": [
+    "uma delícia!! … there is english menu and english speaking staff available which is such a relief sometimes and the food that we got was amazing",
+    "Amazing views + food! Despite the long wait… they were one of the few that had the best prices and options.",
+    "Great Brazil sea food. Nice restaurant with nice atmosphere. They also had live music."
+   ],
+   "no_google": true
+  }
+ ]
+}
