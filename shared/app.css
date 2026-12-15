@@ -93,3 +93,12 @@ button.link{background:none;border:0;padding:0;margin:0;color:var(--mut);font:in
 .crow button{margin:0;flex:1 1 auto;padding:11px 16px;font-size:.92rem}
 .crow button:disabled{opacity:.45;cursor:not-allowed}
 #cs_terms{display:block;text-align:center;margin-top:10px;font-size:.82rem;color:var(--mut)}
+
+#mapsearch{position:relative;z-index:1200;padding:0 10px 8px;background:var(--card);border-bottom:1px solid var(--mut)}
+#sq{width:100%;box-sizing:border-box;margin:0;padding:10px 12px;border-radius:10px;background:var(--bg);color:var(--fg);border:1px solid var(--mut);font:.95rem system-ui,sans-serif}
+#sres{position:absolute;left:10px;right:10px;top:100%;margin:2px 0 0;padding:0;list-style:none;max-height:50vh;overflow:auto;background:var(--card);border:1px solid var(--mut);border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.4);font-family:system-ui,sans-serif}
+#sres li{padding:10px 12px;cursor:pointer;display:flex;flex-direction:column;gap:2px;border-bottom:1px solid var(--mut)}
+#sres li:last-child{border-bottom:0}
+#sres li:hover{background:rgba(255,255,255,.08)}
+#sres li small{color:var(--mut)}
+#sres li.none{color:var(--mut);cursor:default}
