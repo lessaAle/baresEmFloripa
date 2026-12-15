@@ -1,0 +1,1039 @@
+{
+ "fonte": "Google Maps (Places)",
+ "coletado_em": "2026-12-15",
+ "cidade": "São José",
+ "idiomas": [
+  "pt",
+  "en",
+  "es"
+ ],
+ "escala_preco": "1 = barato … 4 = muito caro; null = o Google não informa",
+ "nota_traducao": "Comentários do Google reduzidos a trechos e traduzidos para pt/en/es (tradução assistida; pode conter imprecisões).",
+ "bares": [
+  {
+   "id": 1,
+   "nome": "Boteco da Hora",
+   "bairro": "Kobrasol",
+   "lat": -27.59531,
+   "lng": -48.6175,
+   "nota": 4.6,
+   "avaliacoes": 30,
+   "preco": 1,
+   "endereco": "R. Airton Schaeffer, 201 - Kobrasol, São José - SC",
+   "google_place_id": "ChIJEwMb_35JJ5URVVaVBPc1qFs",
+   "comentarios": [
+    {
+     "pt": "Ambiente familiar, gente conhecida da região, comida e petiscos de elogiar!",
+     "en": "Family atmosphere, locals from the area, the food and snacks deserve praise!",
+     "es": "Ambiente familiar, gente conocida de la zona, ¡la comida y los bocadillos merecen elogios!"
+    },
+    {
+     "pt": "Sempre fui muito bem atendido, cerveja muito gelada e comida no capricho.",
+     "en": "I've always been very well served, very cold beer and carefully made food.",
+     "es": "Siempre me atendieron muy bien, cerveza muy helada y comida con esmero."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 2,
+   "nome": "ORI Boteco Kobrasol",
+   "bairro": "Kobrasol",
+   "lat": -27.59004,
+   "lng": -48.61275,
+   "nota": 4.4,
+   "avaliacoes": 1107,
+   "preco": 2,
+   "endereco": "Av. Lédio João Martins, 1274 - Kobrasol, São José - SC",
+   "google_place_id": "ChIJs64wEgBJJ5URtC4wzBXCkZU",
+   "comentarios": [
+    {
+     "pt": "Lugar muito bom, ótimo custo-benefício, comida sempre muito boa e cerveja bem gelada.",
+     "en": "A very good place, excellent value, always very good food and cold beer.",
+     "es": "Muy buen lugar, excelente relación calidad-precio, comida siempre muy buena y cerveza bien helada."
+    },
+    {
+     "pt": "Aquele lugar que dá gosto de ir, mas é sempre super lotado: vá em horário fora do pico.",
+     "en": "One of those places you love to go, but it's always packed: go off-peak.",
+     "es": "Ese lugar al que da gusto ir, pero siempre está lleno: ve fuera de hora pico."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 3,
+   "nome": "Boteco do Aurino",
+   "bairro": "Campinas",
+   "lat": -27.60206,
+   "lng": -48.61373,
+   "nota": 4.0,
+   "avaliacoes": 65,
+   "preco": 2,
+   "endereco": "Spotmarkt - Av. Presidente Kennedy, 861 - Campinas, São José - SC",
+   "google_place_id": "ChIJN6Pqi7E3J5URQdBa0Fbbysw",
+   "comentarios": [
+    {
+     "pt": "Ótima opção para quem está no Spotmarkt: ambiente descontraído e atendimento acolhedor.",
+     "en": "A great option if you're at Spotmarkt: relaxed atmosphere and welcoming service.",
+     "es": "Gran opción si estás en Spotmarkt: ambiente relajado y atención acogedora."
+    },
+    {
+     "pt": "A baguete de costela é incrível, grande e muito bem preparada. Atendimento rápido.",
+     "en": "The rib baguette is amazing, big and very well made. Fast service.",
+     "es": "La baguete de costilla es increíble, grande y muy bien preparada. Atención rápida."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 4,
+   "nome": "Bar Ilustríssimo",
+   "bairro": "Kobrasol",
+   "lat": -27.59203,
+   "lng": -48.61426,
+   "nota": 4.8,
+   "avaliacoes": 1382,
+   "preco": 2,
+   "endereco": "R. Brasilpinho, 168 - Kobrasol, São José - SC",
+   "google_place_id": "ChIJqwglK99JJ5URNaJIWUFMxIg",
+   "comentarios": [
+    {
+     "pt": "Lugar perfeito para vários tipos de chope. A equipe se esforça para atender quem fala pouco português.",
+     "en": "A perfect place for many kinds of draft beer. The staff goes out of their way to help people who speak little Portuguese.",
+     "es": "Lugar perfecto para varios tipos de chopp. El equipo se esfuerza por atender a quien habla poco portugués."
+    },
+    {
+     "pt": "Mil opções de cerveja do mundo todo. Peça a coxinha de costela ou o bolinho de feijoada!",
+     "en": "A thousand beer options from all over the world. Order the rib coxinha or the feijoada fritter!",
+     "es": "Mil opciones de cerveza de todo el mundo. ¡Pide la coxinha de costilla o el bolinho de feijoada!"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 5,
+   "nome": "Bar Imbuiá - Raízes do Brasil",
+   "bairro": "Kobrasol",
+   "lat": -27.59179,
+   "lng": -48.61215,
+   "nota": 4.9,
+   "avaliacoes": 431,
+   "preco": 2,
+   "endereco": "R. Adhemar da Silva, 1100 - Kobrasol, São José - SC",
+   "google_place_id": "ChIJOdrm7RRJJ5URtNYWAv-XD9Y",
+   "comentarios": [
+    {
+     "pt": "A comida é deliciosa, com opções diferenciadas, e os drinks autorais são sensacionais. Ambiente bonito.",
+     "en": "The food is delicious with unusual options, and the signature drinks are sensational. Beautiful place.",
+     "es": "La comida es deliciosa, con opciones diferentes, y los tragos de autor son sensacionales. Lugar bonito."
+    },
+    {
+     "pt": "Atendimento maravilhoso e música boa. Vale a pena conhecer!",
+     "en": "Wonderful service and good music. Worth a visit!",
+     "es": "Atención maravillosa y buena música. ¡Vale la pena conocer!"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 6,
+   "nome": "O Boêmio Food Park",
+   "bairro": "Kobrasol",
+   "lat": -27.59281,
+   "lng": -48.61405,
+   "nota": 4.5,
+   "avaliacoes": 294,
+   "preco": 3,
+   "endereco": "R. Koesa, 115 - Kobrasol, São José - SC",
+   "google_place_id": "ChIJr4RrBO5JJ5URgDOhReJwog8",
+   "comentarios": [
+    {
+     "pt": "Um dos melhores food parks da região, no coração do Kobrasol, com vários restaurantes e bares.",
+     "en": "One of the best food parks in the area, in the heart of Kobrasol, with several restaurants and bars.",
+     "es": "Uno de los mejores food parks de la zona, en el corazón de Kobrasol, con varios restaurantes y bares."
+    },
+    {
+     "pt": "Chopp geladinho e batata frita nota 10. Música ao vivo, mas pode ficar alta.",
+     "en": "Cold draft beer and 10/10 fries. Live music, though it can get loud.",
+     "es": "Chopp bien frío y papas fritas de diez. Música en vivo, aunque puede sonar fuerte."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 7,
+   "nome": "Chefia's Boteko",
+   "bairro": "Campinas",
+   "lat": -27.60034,
+   "lng": -48.61152,
+   "nota": 4.1,
+   "avaliacoes": 120,
+   "preco": 1,
+   "endereco": "R. Elizeu di Bernardi, 50 - Campinas, São José - SC",
+   "google_place_id": "ChIJH7aG93E3J5URQaUffIyaJqw",
+   "comentarios": [
+    {
+     "pt": "A batatinha frita é boa de verdade: fininha e crocante. O provolone à milanesa estava ótimo.",
+     "en": "The fries are really good: thin and crispy. The breaded provolone was great.",
+     "es": "Las papas fritas son muy buenas: finitas y crocantes. El provolone empanado estaba muy bueno."
+    },
+    {
+     "pt": "Os preços das porções são altos e o atendimento variou nas avaliações.",
+     "en": "Portion prices are high and service varied across reviews.",
+     "es": "Los precios de las porciones son altos y la atención varió según las reseñas."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 8,
+   "nome": "Canto A Food Bar",
+   "bairro": "Campinas",
+   "lat": -27.59545,
+   "lng": -48.61248,
+   "nota": 4.5,
+   "avaliacoes": 77,
+   "preco": 1,
+   "endereco": "R. Elizeu di Bernardi, 750 - Campinas, São José - SC",
+   "google_place_id": "ChIJ7UL1Fic2J5URUOY470W5JGk",
+   "comentarios": [
+    {
+     "pt": "Atendimento excelente, cerveja trincando e hambúrguer de costela maravilhoso.",
+     "en": "Excellent service, ice-cold beer and a wonderful rib burger.",
+     "es": "Atención excelente, cerveza helada y hamburguesa de costilla maravillosa."
+    },
+    {
+     "pt": "Melhor bar do Campinas: cerveja gelada, lanche reforçado e atendimento 10.",
+     "en": "Best bar in Campinas: cold beer, hearty burgers and 10/10 service.",
+     "es": "El mejor bar de Campinas: cerveza helada, sándwich abundante y atención 10."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 9,
+   "nome": "Meu Jardim Food Park",
+   "bairro": "Kobrasol",
+   "lat": -27.59518,
+   "lng": -48.61252,
+   "nota": 4.7,
+   "avaliacoes": 3696,
+   "preco": 2,
+   "endereco": "R. José Fermínio Novaes, 150 - Kobrasol, São José - SC",
+   "google_place_id": "ChIJLxpEFSc2J5URrdRqCxH0_sg",
+   "comentarios": [
+    {
+     "pt": "Ótimo lugar para tomar uma cerveja regional e comer alguma coisa.",
+     "en": "An excellent spot for a regional beer and a bite.",
+     "es": "Excelente lugar para tomar una cerveza regional y comer algo."
+    },
+    {
+     "pt": "Lugar legal, comida boa e equipe simpática.",
+     "en": "Cool place, nice food and friendly staff.",
+     "es": "Lugar genial, buena comida y personal simpático."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 10,
+   "nome": "Boteco do Toninho",
+   "bairro": "Centro",
+   "lat": -27.61611,
+   "lng": -48.6283,
+   "nota": 4.6,
+   "avaliacoes": 147,
+   "preco": 1,
+   "endereco": "R. Xavier Câmara, 125 - Centro, São José - SC",
+   "google_place_id": "ChIJs5Gmnyc3J5URClUDIR1r_CI",
+   "comentarios": [
+    {
+     "pt": "Chopp gelado com preço maravilhoso. Churrasquinho de qualidade, vinagrete no capricho e farofa.",
+     "en": "Cold draft beer at a wonderful price. Quality skewers, great vinaigrette and farofa.",
+     "es": "Chopp helado a un precio maravilloso. Brochetas de calidad, vinagreta con esmero y farofa."
+    },
+    {
+     "pt": "Ambiente aconchegante e acolhedor, atendimento rápido e gentil.",
+     "en": "Cozy, welcoming place with quick, kind service.",
+     "es": "Ambiente acogedor, atención rápida y amable."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 11,
+   "nome": "Barzim Bar",
+   "bairro": "Barreiros",
+   "lat": -27.57304,
+   "lng": -48.60449,
+   "nota": 4.6,
+   "avaliacoes": 62,
+   "preco": 1,
+   "endereco": "R. Santo Antônio, 20 - Barreiros, São José - SC",
+   "google_place_id": "ChIJffxpgo5JJ5UR9KTS1wHc630",
+   "comentarios": [
+    {
+     "pt": "Atendimento ótimo, boa cerveja e lugar aconchegante, com um clima underground que lembra os barzinhos de Londres.",
+     "en": "Great service, good beer and a cozy place with an underground feel like London's little bars.",
+     "es": "Gran atención, buena cerveza y lugar acogedor, con un aire underground que recuerda los barcitos de Londres."
+    },
+    {
+     "pt": "Gelada sempre trincando, ambiente confortável e estiloso. Ótimo para happy hour.",
+     "en": "Beer always ice-cold, comfortable and stylish place. Great for happy hour.",
+     "es": "Cerveza siempre helada, ambiente cómodo y con estilo. Genial para el happy hour."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 12,
+   "nome": "Boteco do Vizinho",
+   "bairro": "Praia Comprida",
+   "lat": -27.60379,
+   "lng": -48.62717,
+   "nota": 5.0,
+   "avaliacoes": 14,
+   "preco": null,
+   "endereco": "R. Gentil Sandin, 47 - Praia Comprida, São José - SC",
+   "google_place_id": "ChIJ7ZI7yUE3J5URc1MPuvxm4qA",
+   "comentarios": [
+    {
+     "pt": "O melhor ponto de encontro da região! Porções caprichadas e cerveja sempre trincando de gelada.",
+     "en": "The best meeting spot in the area! Generous portions and always ice-cold beer.",
+     "es": "¡El mejor punto de encuentro de la zona! Porciones generosas y cerveza siempre helada."
+    },
+    {
+     "pt": "Ótimo para resenha e tomar uma gelada. Atendimento nota 10.",
+     "en": "Great for hanging out and having a cold one. 10/10 service.",
+     "es": "Genial para charlar y tomar una helada. Atención de diez."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 13,
+   "nome": "No Bar Universitário",
+   "bairro": "Barreiros",
+   "lat": -27.57411,
+   "lng": -48.60449,
+   "nota": 4.5,
+   "avaliacoes": 343,
+   "preco": 2,
+   "endereco": "R. Laudelino Souza Filho, 40 - Barreiros, São José - SC",
+   "google_place_id": "ChIJbV7fV_5JJ5URXxFTDXkbmIQ",
+   "comentarios": [
+    {
+     "pt": "Já frequentei diversas vezes e sempre tive boas experiências.",
+     "en": "I've been many times and always had good experiences.",
+     "es": "Lo he frecuentado varias veces y siempre tuve buenas experiencias."
+    },
+    {
+     "pt": "Bar top, bem popular entre universitários.",
+     "en": "A great bar, very popular with university students.",
+     "es": "Un gran bar, muy popular entre universitarios."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 14,
+   "nome": "Dino's Bar",
+   "bairro": "Forquilhinhas",
+   "lat": -27.60284,
+   "lng": -48.64015,
+   "nota": 4.9,
+   "avaliacoes": 19,
+   "preco": null,
+   "endereco": "R. Manoel Júlio Rocha - Forquilhinhas, São José - SC",
+   "google_place_id": "ChIJD2rKagBKJ5URhe5npNROv20",
+   "comentarios": [
+    {
+     "pt": "Melhor bar de Forquilhinhas! Cerveja sempre gelada.",
+     "en": "Best bar in Forquilhinhas! Beer always cold.",
+     "es": "¡El mejor bar de Forquilhinhas! Cerveza siempre helada."
+    },
+    {
+     "pt": "Gelada trincando, rapaziada gente boa e mesa de sinuca.",
+     "en": "Ice-cold beer, good people and a pool table.",
+     "es": "Helada a punto, gente buena y mesa de billar."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 15,
+   "nome": "Taberna do Paim",
+   "bairro": "Forquilhinhas",
+   "lat": -27.60176,
+   "lng": -48.64107,
+   "nota": 4.8,
+   "avaliacoes": 257,
+   "preco": 2,
+   "endereco": "R. Maria Bernardete Will Vigarini, 95 - Forquilhinhas, São José - SC",
+   "google_place_id": "ChIJpXmh-ABKJ5URqhw5rXMRHzw",
+   "comentarios": [
+    {
+     "pt": "Local top",
+     "en": "Great place",
+     "es": "Gran lugar"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 16,
+   "nome": "AMPLO Bar",
+   "bairro": "Potecas",
+   "lat": -27.59155,
+   "lng": -48.64925,
+   "nota": 4.2,
+   "avaliacoes": 132,
+   "preco": 2,
+   "endereco": "R. Kiliano Hames, 420 - Potecas, São José - SC",
+   "google_place_id": "ChIJnRSxNQBLJ5URgYHBgB138zU",
+   "comentarios": [
+    {
+     "pt": "Ambiente amplo, com som ao vivo, espaço kids, gastronomia e bebidas. Preço bom e muito agradável.",
+     "en": "A spacious place with live music, a kids' area, food and drinks. Good prices and very pleasant.",
+     "es": "Ambiente amplio, con música en vivo, espacio kids, gastronomía y bebidas. Buen precio y muy agradable."
+    },
+    {
+     "pt": "Em dias lotados o atendimento pode ficar desorganizado.",
+     "en": "On packed nights the service can get disorganized.",
+     "es": "En días llenos la atención puede desorganizarse."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 17,
+   "nome": "Guerreiro's Bar e Sinuca",
+   "bairro": "Forquilhinhas",
+   "lat": -27.59361,
+   "lng": -48.64045,
+   "nota": 4.6,
+   "avaliacoes": 35,
+   "preco": 1,
+   "endereco": "R. Manoel João Lopes, 123 - Forquilhinhas, São José - SC",
+   "google_place_id": "ChIJc9ZgOR1KJ5URerLIvyVx9zw",
+   "comentarios": [
+    {
+     "pt": "Bar top! Muito bem atendido, cerveja super gelada e mesa de sinuca excelente. Espaço para churrasco.",
+     "en": "A great bar! Very well served, super cold beer and an excellent pool table. Barbecue area.",
+     "es": "¡Un gran bar! Muy buena atención, cerveza súper helada y excelente mesa de billar. Espacio para asado."
+    },
+    {
+     "pt": "Ótimo ambiente entre amigos, bom para conversar.",
+     "en": "Great atmosphere among friends, good for chatting.",
+     "es": "Gran ambiente entre amigos, bueno para conversar."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 18,
+   "nome": "Vilarejo Food Park",
+   "bairro": "Forquilhinhas",
+   "lat": -27.5979,
+   "lng": -48.63581,
+   "nota": 4.6,
+   "avaliacoes": 426,
+   "preco": 2,
+   "endereco": "R. Vitório José Luís, 414 - Forquilhinhas, São José - SC",
+   "google_place_id": "ChIJ2XBXsoxJJ5URYGVXHinOAYk",
+   "comentarios": [
+    {
+     "pt": "Local ótimo! Boa música ao vivo.",
+     "en": "Great place! Good live music.",
+     "es": "¡Lugar excelente! Buena música en vivo."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 19,
+   "nome": "Boteco do Miranda",
+   "bairro": "Areias",
+   "lat": -27.55902,
+   "lng": -48.62989,
+   "nota": 4.7,
+   "avaliacoes": 19,
+   "preco": 1,
+   "endereco": "R. da Independência, 1614 - Areias, São José - SC",
+   "google_place_id": "ChIJLxgpeQ5JJ5URzDJKmlZymy0",
+   "comentarios": [
+    {
+     "pt": "Ambiente sensacional, atendimento nota 1000, cerveja gelada, valores acessíveis e música ao vivo de qualidade.",
+     "en": "A sensational place, top-notch service, cold beer, affordable prices and quality live music.",
+     "es": "Ambiente sensacional, atención de primera, cerveza helada, precios accesibles y música en vivo de calidad."
+    },
+    {
+     "pt": "Comida boa, prato feito de respeito com feijão tropeiro feito na hora. Toda a família envolvida.",
+     "en": "Good food, a proper plate with feijão tropeiro made fresh. The whole family is involved.",
+     "es": "Buena comida, un plato como se debe con feijão tropeiro hecho al momento. Toda la familia participa."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 20,
+   "nome": "Marcelo Bar & Conveniência",
+   "bairro": "Ipiranga",
+   "lat": -27.57022,
+   "lng": -48.63275,
+   "nota": 5.0,
+   "avaliacoes": 42,
+   "preco": 1,
+   "endereco": "R. Duque de Caxias, 2002 - Ipiranga, São José - SC",
+   "google_place_id": "ChIJ55pDKh9JJ5UR3n1wQdK-RuM",
+   "comentarios": [
+    {
+     "pt": "Lugar incrível, muito confortável, ambiente familiar e de boas pessoas. Atendimento top.",
+     "en": "An incredible, very comfortable place with a family atmosphere and good people. Great service.",
+     "es": "Lugar increíble, muy cómodo, ambiente familiar y gente buena. Atención excelente."
+    },
+    {
+     "pt": "Salgados muito bem servidos e com muito sabor, e variedade de produtos.",
+     "en": "Savory snacks generously served and full of flavor, plus a wide variety of products.",
+     "es": "Salados muy bien servidos y con mucho sabor, y variedad de productos."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 21,
+   "nome": "Bar do Bira",
+   "bairro": "Roçado",
+   "lat": -27.59229,
+   "lng": -48.62406,
+   "nota": 5.0,
+   "avaliacoes": 21,
+   "preco": 1,
+   "endereco": "R. Lindolfo Jásper - Roçado, São José - SC",
+   "google_place_id": "ChIJR995dgZJJ5URcewMdlbTVIo",
+   "comentarios": [
+    {
+     "pt": "Ótimo atendimento, cerveja gelada da melhor qualidade e tira-gostos deliciosos. Ambiente agradável.",
+     "en": "Great service, top-quality cold beer and delicious bar snacks. Pleasant place.",
+     "es": "Excelente atención, cerveza helada de la mejor calidad y picadas deliciosas. Ambiente agradable."
+    },
+    {
+     "pt": "Bom local para fazer amizade. Ambiente familiar.",
+     "en": "A good place to make friends. Family atmosphere.",
+     "es": "Buen lugar para hacer amistades. Ambiente familiar."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 22,
+   "nome": "Boteco Bela Elite",
+   "bairro": "Bela Vista",
+   "lat": -27.56992,
+   "lng": -48.61464,
+   "nota": 5.0,
+   "avaliacoes": 9,
+   "preco": 1,
+   "endereco": "R. Águas Mornas, 91 - Bela Vista, São José - SC",
+   "google_place_id": "ChIJY0oWk5VJJ5URp6hdqdPOnkM",
+   "comentarios": [
+    {
+     "pt": "Ambiente top para curtir boa música e fazer amizade. Petiscos ótimos, cerveja trincando e caipira muito gostosa.",
+     "en": "A great place to enjoy good music and make friends. Great snacks, ice-cold beer and a delicious caipira.",
+     "es": "Ambiente genial para disfrutar buena música y hacer amigos. Excelentes picadas, cerveza helada y caipira muy rica."
+    },
+    {
+     "pt": "Som ao vivo, carne na pedra e atendimento ótimo.",
+     "en": "Live music, meat on the stone and great service.",
+     "es": "Música en vivo, carne en piedra y gran atención."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 23,
+   "nome": "Point Beer",
+   "bairro": "Serraria",
+   "lat": -27.53603,
+   "lng": -48.62681,
+   "nota": 4.6,
+   "avaliacoes": 72,
+   "preco": 1,
+   "endereco": "Rod. BR-101, km 200 - Serraria, São José - SC",
+   "google_place_id": "ChIJtSqxemJJJ5URNNJusXzC8sg",
+   "comentarios": [
+    {
+     "pt": "Muito top a banda. Lugar limpo e ambiente bom.",
+     "en": "The band is great. Clean place and good atmosphere.",
+     "es": "La banda es genial. Lugar limpio y buen ambiente."
+    },
+    {
+     "pt": "O atendimento teve críticas em algumas avaliações.",
+     "en": "Service drew criticism in some reviews.",
+     "es": "La atención recibió críticas en algunas reseñas."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 24,
+   "nome": "Villa's Chopps",
+   "bairro": "Serraria",
+   "lat": -27.53198,
+   "lng": -48.63262,
+   "nota": 4.7,
+   "avaliacoes": 915,
+   "preco": 2,
+   "endereco": "R. José Zimermann, 136 - Serraria, São José - SC",
+   "google_place_id": "ChIJYdN9wlBJJ5UROPjfhOVOIGo",
+   "comentarios": [
+    {
+     "pt": "Lugar incrível!",
+     "en": "Amazing place!",
+     "es": "¡Lugar increíble!"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 25,
+   "nome": "Bar JL Amigos de Copo",
+   "bairro": "Serraria",
+   "lat": -27.54216,
+   "lng": -48.62687,
+   "nota": 4.8,
+   "avaliacoes": 29,
+   "preco": 1,
+   "endereco": "R. Wenceslau Evaristo Silva, 79 - Serraria, São José - SC",
+   "google_place_id": "ChIJ4YAsN2hJJ5URKO5j_DMTBWg",
+   "comentarios": [
+    {
+     "pt": "Adoro o ambiente, pessoas acolhedoras e de muito respeito.",
+     "en": "I love the place, welcoming and very respectful people.",
+     "es": "Me encanta el lugar, gente acogedora y muy respetuosa."
+    },
+    {
+     "pt": "Simples, mas com atendimento excelente. Muito hospitaleiro.",
+     "en": "Simple but with excellent service. Very hospitable.",
+     "es": "Sencillo, pero con atención excelente. Muy hospitalario."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 26,
+   "nome": "Casarão Beira Mar",
+   "bairro": "Praia Comprida",
+   "lat": -27.60478,
+   "lng": -48.62295,
+   "nota": 4.6,
+   "avaliacoes": 243,
+   "preco": 2,
+   "endereco": "R. Joaquim Vaz, 1671 - Praia Comprida, São José - SC",
+   "google_place_id": "ChIJAZU9-WE3J5URtlpwb4JkD1I",
+   "comentarios": [
+    {
+     "pt": "Ambiente familiar e aconchegante, atendimento nota dez. Música ao vivo com o cantor Edinho.",
+     "en": "A cozy family atmosphere, 10/10 service. Live music with singer Edinho.",
+     "es": "Ambiente familiar y acogedor, atención de diez. Música en vivo con el cantante Edinho."
+    },
+    {
+     "pt": "O local é pequeno, mas seguro, limpo e com boa música.",
+     "en": "The place is small, but safe, clean and with good music.",
+     "es": "El lugar es pequeño, pero seguro, limpio y con buena música."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 27,
+   "nome": "Gallery Bar (Santa Villa)",
+   "bairro": "Praia Comprida",
+   "lat": -27.60716,
+   "lng": -48.62685,
+   "nota": 4.4,
+   "avaliacoes": 34,
+   "preco": 2,
+   "endereco": "R. Constancio Krumel, 2154 - Praia Comprida, São José - SC",
+   "google_place_id": "ChIJp-ieeQ43J5URY6mkUN-sBvo",
+   "comentarios": [
+    {
+     "pt": "Ambiente vibrante e acolhedor, atendimento ágil e simpático, grande variedade de drinks.",
+     "en": "A vibrant, welcoming place with quick, friendly service and a wide variety of drinks.",
+     "es": "Ambiente vibrante y acogedor, atención ágil y simpática, gran variedad de tragos."
+    },
+    {
+     "pt": "Caipirinha generosa e drinks muito bem feitos. Funciona dentro do Santa Villa.",
+     "en": "Generous caipirinha and very well made drinks. Located inside Santa Villa.",
+     "es": "Caipirinha generosa y tragos muy bien hechos. Funciona dentro de Santa Villa."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 28,
+   "nome": "Street Garden Rooftop",
+   "bairro": "Praia Comprida",
+   "lat": -27.60614,
+   "lng": -48.62401,
+   "nota": 5.0,
+   "avaliacoes": 13,
+   "preco": null,
+   "endereco": "R. José da Costa Vaz, 20 - Praia Comprida, São José - SC",
+   "google_place_id": "ChIJBwC3VNg3J5URFFVutHRcxI4",
+   "comentarios": [
+    {
+     "pt": "Ambiente top, vista linda, atendimento top!",
+     "en": "Great atmosphere, beautiful view, great service!",
+     "es": "¡Gran ambiente, linda vista, gran atención!"
+    },
+    {
+     "pt": "Melhor bar para se divertir com os amigos! Música boa, ambiente bom.",
+     "en": "The best bar to have fun with friends! Good music, good atmosphere.",
+     "es": "¡El mejor bar para divertirse con amigos! Buena música, buen ambiente."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 29,
+   "nome": "Bar Seu José - Choperia",
+   "bairro": "Praia Comprida",
+   "lat": -27.60716,
+   "lng": -48.62685,
+   "nota": 4.5,
+   "avaliacoes": 23,
+   "preco": 1,
+   "endereco": "R. Constancio Krumel, 2134 - Praia Comprida, São José - SC",
+   "google_place_id": "ChIJV40p8eo3J5URZ89qxdJAVJQ",
+   "comentarios": [
+    {
+     "pt": "Melhor chopp de vinho de São José, atendimento muito bom e chopp gelado.",
+     "en": "The best wine draft in São José, very good service and cold draft beer.",
+     "es": "El mejor chopp de vino de São José, muy buena atención y chopp helado."
+    },
+    {
+     "pt": "Atendimento excelente, chopp gelado e várias opções. Preço justo!",
+     "en": "Excellent service, cold draft and many options. Fair price!",
+     "es": "Atención excelente, chopp helado y varias opciones. ¡Precio justo!"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 30,
+   "nome": "Bar do Bé",
+   "bairro": "Praia Comprida",
+   "lat": -27.6044,
+   "lng": -48.62758,
+   "nota": 4.8,
+   "avaliacoes": 156,
+   "preco": 1,
+   "endereco": "R. Gentil Sandin, 321 - Praia Comprida, São José - SC",
+   "google_place_id": "ChIJV1rtYBs2J5URhVY1MeDZ3Yk",
+   "comentarios": [
+    {
+     "pt": "Almôndega top",
+     "en": "Great meatballs",
+     "es": "Albóndigas excelentes"
+    },
+    {
+     "pt": "Show",
+     "en": "Great",
+     "es": "Excelente"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 31,
+   "nome": "Santa Villa Food Park",
+   "bairro": "Praia Comprida",
+   "lat": -27.60716,
+   "lng": -48.62685,
+   "nota": 4.6,
+   "avaliacoes": 2825,
+   "preco": 2,
+   "endereco": "R. Constancio Krumel, 2154 - Praia Comprida, São José - SC",
+   "google_place_id": "ChIJM-SPeCI3J5URfDvcB5cV2UY",
+   "comentarios": [
+    {
+     "pt": "Bom lugar para ir em família. Os atendentes da área de cerveja foram simpáticos.",
+     "en": "A good place to go as a family. The staff at the beer area were friendly.",
+     "es": "Buen lugar para ir en familia. El personal de la zona de cerveza fue simpático."
+    },
+    {
+     "pt": "Muitas opções de comida e bebida, com música ao vivo.",
+     "en": "Lots of food and drink options, with live music.",
+     "es": "Muchas opciones de comida y bebida, con música en vivo."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 32,
+   "nome": "Bar Tropeiro Velho",
+   "bairro": "Forquilhas",
+   "lat": -27.58998,
+   "lng": -48.65473,
+   "nota": 4.4,
+   "avaliacoes": 36,
+   "preco": 2,
+   "endereco": "R. Vidal Vicente de Andrade, 10 - Forquilhas, São José - SC",
+   "google_place_id": "ChIJeaFUVFpLJ5URSq3RTDqZ50A",
+   "comentarios": [
+    {
+     "pt": "Ambiente campestre, bom para fazer assado. Cerveja boa e barata.",
+     "en": "A countryside setting, good for a barbecue. Good, cheap beer.",
+     "es": "Ambiente campestre, bueno para hacer asado. Cerveza buena y barata."
+    },
+    {
+     "pt": "Bar raiz, hospitaleiro. Melhor cerveja gelada, com preço justo.",
+     "en": "A down-to-earth, hospitable bar. The coldest beer at a fair price.",
+     "es": "Bar de raíz, hospitalario. La cerveza más helada, a precio justo."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 33,
+   "nome": "Bar Espaço Recanto",
+   "bairro": "Centro",
+   "lat": -27.61027,
+   "lng": -48.62701,
+   "nota": 4.7,
+   "avaliacoes": 1356,
+   "preco": 1,
+   "endereco": "R. Tereza Bianchini, 70 - Centro, São José - SC",
+   "google_place_id": "ChIJ-ZHBQRA2J5URPQoPwQOWGIY",
+   "comentarios": [
+    {
+     "pt": "Lugar legal e cerveja gelada. As batatas fritas estavam ótimas e a coleção de cachaças é excelente.",
+     "en": "A nice place with cold beer. The fries were great and the cachaça collection is excellent.",
+     "es": "Lugar agradable y cerveza helada. Las papas fritas estaban muy buenas y la colección de cachaças es excelente."
+    },
+    {
+     "pt": "A música ao vivo pode ficar alta, e faltam mais opções de cerveja.",
+     "en": "The live music can get loud, and it could use more beer options.",
+     "es": "La música en vivo puede sonar fuerte y faltan más opciones de cerveza."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 34,
+   "nome": "Boteco Raiz",
+   "bairro": "Fazenda Santo Antônio",
+   "lat": -27.61973,
+   "lng": -48.63914,
+   "nota": 4.2,
+   "avaliacoes": 25,
+   "preco": 2,
+   "endereco": "R. Antônio Alfredo da Silva, 700 - Fazenda Santo Antônio, São José - SC",
+   "google_place_id": "ChIJB04bAxE1J5URICtueo2RJrw",
+   "comentarios": [
+    {
+     "pt": "Ambiente super agradável, bebidas ótimas, karaokê, música ao vivo, sinuca e boa conversa.",
+     "en": "A super pleasant place, great drinks, karaoke, live music, pool and good conversation.",
+     "es": "Ambiente súper agradable, bebidas geniales, karaoke, música en vivo, billar y buena conversación."
+    },
+    {
+     "pt": "Ambiente familiar e comida muito saborosa. O som pode ficar alto demais para conversar.",
+     "en": "Family atmosphere and very tasty food. The sound can be too loud to talk.",
+     "es": "Ambiente familiar y comida muy sabrosa. El sonido puede estar demasiado alto para conversar."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 35,
+   "nome": "Cervejaria Teoria do Caos",
+   "bairro": "Barreiros",
+   "lat": -27.5797,
+   "lng": -48.61187,
+   "nota": 4.8,
+   "avaliacoes": 247,
+   "preco": 2,
+   "endereco": "R. Francisco Pedro Machado, 333 - Barreiros, São José - SC",
+   "google_place_id": "ChIJodSzzgFJJ5URiPyTvMSzrvQ",
+   "comentarios": [
+    {
+     "pt": "Ótimas cervejas artesanais com muita variedade. O sistema é de autoatendimento e a IPA de tangerina é a favorita.",
+     "en": "Great craft beers with lots of variety. It's self-service and the tangerine IPA is a favorite.",
+     "es": "Excelentes cervezas artesanales con mucha variedad. Es autoservicio y la IPA de mandarina es la favorita."
+    },
+    {
+     "pt": "Ambiente familiar, limpo e espaçoso, com música ao vivo que nunca é alta demais. Porções grandes.",
+     "en": "A family-friendly, clean and spacious place with live music that is never too loud. Big portions.",
+     "es": "Ambiente familiar, limpio y espacioso, con música en vivo que nunca es demasiado alta. Porciones grandes."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 36,
+   "nome": "Julius Bar",
+   "bairro": "Areias",
+   "lat": -27.55418,
+   "lng": -48.62796,
+   "nota": 4.6,
+   "avaliacoes": 14,
+   "preco": 1,
+   "endereco": "R. João Manuel da Silva, 1368 - Areias, São José - SC",
+   "google_place_id": "ChIJU_9jNABJJ5URiO_Xfx33zI0",
+   "comentarios": [
+    {
+     "pt": "Melhor local para tomar uma gelada e jogar uma sinuca. Proprietários e funcionários top.",
+     "en": "The best place for a cold one and a game of pool. Great owners and staff.",
+     "es": "El mejor lugar para tomar una helada y jugar al billar. Dueños y personal excelentes."
+    },
+    {
+     "pt": "Todo fim de semana tem evento grátis. Há reclamações de moradores sobre o barulho.",
+     "en": "There's a free event every weekend. Some neighbors complain about the noise.",
+     "es": "Cada fin de semana hay un evento gratis. Hay quejas de vecinos por el ruido."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 37,
+   "nome": "Bar da Galega",
+   "bairro": "Areias",
+   "lat": -27.55619,
+   "lng": -48.61973,
+   "nota": 4.3,
+   "avaliacoes": 201,
+   "preco": 2,
+   "endereco": "R. Santa Clara, 332 - Areias, São José - SC",
+   "google_place_id": "ChIJLZYOO3VJJ5URNiRwoKvzZGw",
+   "comentarios": [
+    {
+     "pt": "Top",
+     "en": "Great",
+     "es": "Genial"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 38,
+   "nome": "Bar Tutubarão",
+   "bairro": "Areias",
+   "lat": -27.55959,
+   "lng": -48.62931,
+   "nota": 4.6,
+   "avaliacoes": 176,
+   "preco": 1,
+   "endereco": "R. São Pedro, 1527 - Areias, São José - SC",
+   "google_place_id": "ChIJ5VJiJXhJJ5URoc3yFzde_7Y",
+   "comentarios": [
+    {
+     "pt": "Top",
+     "en": "Great",
+     "es": "Genial"
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 39,
+   "nome": "Arena Food Premium",
+   "bairro": "Sertão do Maruim",
+   "lat": -27.59735,
+   "lng": -48.67803,
+   "nota": 4.8,
+   "avaliacoes": 163,
+   "preco": 2,
+   "endereco": "SC-281 - Sertão do Maruim, São José - SC",
+   "google_place_id": "ChIJZaZWGMRLJ5URBuVZ9qH8Cz4",
+   "comentarios": [
+    {
+     "pt": "Lugar com comida maravilhosa e cerveja extremamente gelada! Atendimento top e espaço kids.",
+     "en": "A place with wonderful food and extremely cold beer! Great service and a kids' area.",
+     "es": "Lugar con comida maravillosa y cerveza extremadamente helada. Gran atención y espacio kids."
+    },
+    {
+     "pt": "O som fica muito alto e atrapalha a conversa nas mesas.",
+     "en": "The sound gets very loud and makes it hard to talk at the tables.",
+     "es": "El sonido está muy alto y dificulta conversar en las mesas."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 40,
+   "nome": "Cervejaria UNIKA Kplatz",
+   "bairro": "Campinas",
+   "lat": -27.60034,
+   "lng": -48.61152,
+   "nota": 4.8,
+   "avaliacoes": 89,
+   "preco": 2,
+   "endereco": "R. Elizeu di Bernardi, 50 - Campinas, São José - SC",
+   "google_place_id": "ChIJp9TfJzE3J5URUel7t0e0iAw",
+   "comentarios": [
+    {
+     "pt": "Cervejas excelentes, principalmente as sour. Atendimento atencioso e ambiente bonito.",
+     "en": "Excellent beers, especially the sours. Attentive service and a nice place.",
+     "es": "Cervezas excelentes, sobre todo las sour. Atención atenta y ambiente bonito."
+    },
+    {
+     "pt": "Vale sentar no balcão, pedir uma e trocar uma ideia com os atendentes. Pena que é cara.",
+     "en": "Worth sitting at the counter, ordering one and chatting with the staff. A shame it's pricey.",
+     "es": "Vale la pena sentarse en la barra, pedir una y charlar con los atendentes. Lástima que es cara."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 41,
+   "nome": "Cervejaria 4PZ",
+   "bairro": "Flor de Nápolis",
+   "lat": -27.60498,
+   "lng": -48.63914,
+   "nota": 4.8,
+   "avaliacoes": 65,
+   "preco": null,
+   "endereco": "R. Gerônimo Medeiros, 217 - Flor de Nápolis, São José - SC",
+   "google_place_id": "ChIJIRxB1fm22JQRquC_91w9cRk",
+   "comentarios": [
+    {
+     "pt": "A melhor cerveja artesanal da região, com sabor e aroma diferenciados.",
+     "en": "The best craft beer in the area, with distinctive flavor and aroma.",
+     "es": "La mejor cerveza artesanal de la zona, con sabor y aroma diferenciados."
+    },
+    {
+     "pt": "Cerveja excelente, atendimento personalizado. Vale muito a pena conhecer.",
+     "en": "Excellent beer, personalized service. Well worth a visit.",
+     "es": "Cerveza excelente, atención personalizada. Vale mucho la pena conocer."
+    }
+   ],
+   "no_google": false
+  },
+  {
+   "id": 42,
+   "nome": "Nefasta Cervejaria Artesanal",
+   "bairro": "Fazenda Santo Antônio",
+   "lat": -27.61897,
+   "lng": -48.64393,
+   "nota": 4.8,
+   "avaliacoes": 61,
+   "preco": null,
+   "endereco": "R. Waldemar Silveira de Souza, 92 - Fazenda Santo Antônio, São José - SC",
+   "google_place_id": "ChIJO-hE9uM1J5URpR9wJlTrx34",
+   "comentarios": [
+    {
+     "pt": "Excelente atendimento, cerveja artesanal maravilhosa e ambiente limpo, aconchegante e amigável.",
+     "en": "Excellent service, wonderful craft beer and a clean, cozy, friendly place.",
+     "es": "Atención excelente, cerveza artesanal maravillosa y ambiente limpio, acogedor y amigable."
+    },
+    {
+     "pt": "Local amplo, preço justo. Em algumas noites tem música ao vivo e promoções de cerveja em dobro.",
+     "en": "A spacious place at a fair price. Some nights have live music and two-for-one beer deals.",
+     "es": "Local amplio, precio justo. Algunas noches hay música en vivo y promociones de cerveza doble."
+    }
+   ],
+   "no_google": false
+  }
+ ]
+}
